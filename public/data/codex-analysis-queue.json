@@ -1,21 +1,11 @@
 {
-  "generatedAt": "2026-11-29T11:01:22.842Z",
+  "generatedAt": "2026-11-29T19:16:11.650Z",
   "counts": {
-    "PENDING": 496,
+    "PENDING": 497,
     "ANALYZED": 0,
     "SKIPPED": 0
   },
   "items": [
-    {
-      "id": "66949157c03aee583030e5ca88ddbd84f618516d46c6c8123c6454020b7cd19a",
-      "commodity": "COPPER",
-      "importance": "HIGH",
-      "title": "A strike at Highland Valley Copper, federal funding for aluminum production and Capstone’s plan to double copper production in Chile",
-      "reasonForCodexReview": "HIGH importance; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "Canadian Institute of Mining, Metallurgy",
-      "publishedAt": "2026-10-30T18:13:45.000Z"
-    },
     {
       "id": "c7c6ab4ba888c9425391eea37483afd3cbb192e5ce3527718a59ddf4bf7298e6",
       "commodity": "COPPER",
@@ -175,6 +165,16 @@
       "codexStatus": "PENDING",
       "source": "코인리더스",
       "publishedAt": "2026-11-27T10:04:17.000Z"
+    },
+    {
+      "id": "910585d36ca6d07506472ca5d19a53b59677462d1a503541b1b89f83bd2a4e96",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "공급 부족 속 제한된 상승 가능성을 보이는 구리 양극 RC, 단기 시장 역학이 변화할 가능성은 낮음 【SMM 분석】",
+      "reasonForCodexReview": "HIGH importance; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "Shanghai Metals Market",
+      "publishedAt": "2026-11-28T07:47:08.000Z"
     },
     {
       "id": "7e1a12214c4a5fbf00d404af06f5d95d420fbcde190c27f0e0a0ec6c5665539b",
@@ -497,16 +497,6 @@
       "publishedAt": "2026-11-22T17:09:18.000Z"
     },
     {
-      "id": "66396604788dceae44eba72c3a8cb60dca38591e65d0086249b797a5eea97cc4",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Chile's Cochilco raises copper price forecasts for 2026, 2027",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "TradingView",
-      "publishedAt": "2026-10-30T17:42:46.000Z"
-    },
-    {
       "id": "095f398a70aeffd9ee1bf8a28a21bb85bbd9b016d14b84b7b7b251c992087766",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -645,16 +635,6 @@
       "codexStatus": "PENDING",
       "source": "Bloomberg.com",
       "publishedAt": "2026-11-27T14:00:00.000Z"
-    },
-    {
-      "id": "0047f8b612fe2fb79f6f3928417a444bf51b94dc6d5275f40464f12b5ca6e3db",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "Headlines: AG on Senate seat, aluminum smelter opposition & Haunted Stillwater Oklahoma",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "KOSU",
-      "publishedAt": "2026-10-30T11:22:00.000Z"
     },
     {
       "id": "c3a9c9d6c172d841dbaaea578161add5122ff1c66b004df8328c668d1e4bd00a",
@@ -1447,14 +1427,24 @@
       "publishedAt": "2026-11-28T00:01:31.000Z"
     },
     {
-      "id": "62cba37c5c2d3b4e9d08f95fa6a0582cc3816f497b760d1b2b1939fcb6b404dd",
+      "id": "f2547c4949df0fdbd301d513316256959ba42084cc804880b25b45f6cb34b2ee",
       "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "Meet Resolution Copper’s Mine Rescue Team",
+      "title": "Copper Price Outlook 2027: Analysts Cut Annual Average To $11,750",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "Exchange Rates UK",
+      "publishedAt": "2026-11-29T14:45:00.000Z"
+    },
+    {
+      "id": "59db9c4f642336ec6fb9b340538d80d6c38ad799b861eade81c5de0bf2e7379a",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper Scrap Market Plunges, Supply Tightens Amid Falling Prices and Narrowing Spreads",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "Resolution Copper mine",
-      "publishedAt": "2026-10-30T18:09:25.000Z"
+      "source": "Shanghai Metals Market",
+      "publishedAt": "2026-11-29T14:01:00.000Z"
     },
     {
       "id": "fdde759d942a8a89ac5d3af123cbb48175d84e25e3154ada92c1669f9f90316e",
@@ -1585,16 +1575,6 @@
       "codexStatus": "PENDING",
       "source": "TradingView",
       "publishedAt": "2026-11-19T12:15:51.000Z"
-    },
-    {
-      "id": "d86ff4f90be9ba9aff518563712595017ffbf5ccf439165e6ff288154fca4505",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "[기획①] 구리건원지구 1만 4,600호…구리의 미래, 주택 공급인가 자족도시인가",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "내외뉴스통신",
-      "publishedAt": "2026-10-30T13:09:19.000Z"
     },
     {
       "id": "641aa3bb464919b09dbba30a7bf2e4989300b2ffb6829f7a649f80a07e2ed404",
@@ -2047,24 +2027,14 @@
       "publishedAt": "2026-11-27T04:38:18.000Z"
     },
     {
-      "id": "fd4b8d9524258ddccbd660e702a43388c5cf5b078ce23949a93ceebb281b566e",
-      "commodity": "TIN",
-      "importance": "MEDIUM",
-      "title": "Tin Prices Surge as Congo Conflict and Indonesia Cuts Squeeze Chip Supply",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Startup Fortune",
-      "publishedAt": "2026-10-30T16:50:20.000Z"
-    },
-    {
-      "id": "3b517fce1204d97f6ac6f9c958ad4be22a60130726658d5672127f61d2af264c",
+      "id": "6c1a8392c22ca40af052d005852e552084aef0c470c11582c7a9d1232d5138f2",
       "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "Chile Cut Its Copper Output Outlook For 2026",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "title": "BHP’s $26 billion bet on copper as demand set to surge 30 per cent",
+      "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "Finimize",
-      "publishedAt": "2026-10-30T19:01:24.000Z"
+      "source": "News24",
+      "publishedAt": "2026-11-29T18:01:04.000Z"
     },
     {
       "id": "693c1ee7679f7aa1db2679bd5f31f4f266c31562ad0e6f1a04651390d0f4a61b",
@@ -4457,6 +4427,26 @@
       "publishedAt": "2026-11-29T10:32:00.000Z"
     },
     {
+      "id": "6e3ca672ec56b3415785140d40a5f09b3a1834931ba1d8134d84244a19be96e9",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper Sulfate Activator Market Forecast to 2035 on Electronics Plating Demand - News and Statistics",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "IndexBox",
+      "publishedAt": "2026-11-29T15:31:05.000Z"
+    },
+    {
+      "id": "686de8aa518c6570cdb3538610feaca2e00ef1a4134226e8a13ab1cfb8bc4077",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Chassell vs Copper Island - Boys Middle School Basketball 11/30/2026 | Watch Live & On Demand",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "NFHS Network",
+      "publishedAt": "2026-11-29T13:26:10.000Z"
+    },
+    {
       "id": "258fe740c7b983b10ca6d95b88f80cb1c134c3764ec102f9b8be768d39dc1c2f",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -4795,6 +4785,26 @@
       "codexStatus": "PENDING",
       "source": "Simply Wall St",
       "publishedAt": "2026-11-29T04:12:56.000Z"
+    },
+    {
+      "id": "974ce8d00f58b70d3f5e94f6f118114f81f9184e0c51fca5faf4be9ad6eca38c",
+      "commodity": "TIN",
+      "importance": "MEDIUM",
+      "title": "알파민 리소스(TSXV:AFM) 주가, 주석 생산량 업데이트 이후 공정가치보다 낮게 거래될 전망",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Simply Wall St",
+      "publishedAt": "2026-11-29T06:10:59.000Z"
+    },
+    {
+      "id": "4041fbd66a178a5df930932bd8f61334491feee1d5b3bbf60a88a96cd5a59f70",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "DRC's Copper Exports Top 1 Million Tons in a Quarter for First Time, While Cobalt Exports Hit Pause",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-11-29T08:55:00.000Z"
     },
     {
       "id": "bd35d38825abe920f59cc131ed70d38c76608e762df953e71fe5616ef7aa120f",
