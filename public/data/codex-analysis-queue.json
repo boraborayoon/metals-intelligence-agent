@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-02T11:20:47.284Z",
+  "generatedAt": "2026-12-03T13:52:10.996Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
     "SKIPPED": 0
   },
   "items": [
+    {
+      "id": "f891dcbc97efa6ba50c099c3eed4cbdd6a9f5496bb48582f144fd19481846202",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "Lundin Mining, BHP Sanction Stage 1 of Vicuna Copper-Gold-Silver Project",
+      "reasonForCodexReview": "HIGH importance; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "marketscreener.com",
+      "publishedAt": "2026-12-03T10:55:21.000Z"
+    },
     {
       "id": "c7c6ab4ba888c9425391eea37483afd3cbb192e5ce3527718a59ddf4bf7298e6",
       "commodity": "COPPER",
@@ -237,16 +247,6 @@
       "publishedAt": "2026-11-27T21:35:06.000Z"
     },
     {
-      "id": "5315538d305413d7a0a1ab844f02caee49168d83074c8b35cbdfff7034b32d02",
-      "commodity": "COPPER",
-      "importance": "HIGH",
-      "title": "Mitsui Kinzoku raises ultrathin copper foil capacity target for third time as optical demand surges",
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "digitimes",
-      "publishedAt": "2026-11-03T09:05:55.000Z"
-    },
-    {
       "id": "8283d8fa186e6e6cce960197bff6565480bbd5e1d22a8f5cf89bc504c6a38327",
       "commodity": "COPPER",
       "importance": "HIGH",
@@ -297,14 +297,34 @@
       "publishedAt": "2026-11-26T10:20:00.000Z"
     },
     {
-      "id": "c87a5183edc429789158663c48c2729bad46df78861e82582c96e98c2053e44e",
+      "id": "d65e02e248238fb996e829e2069b728aad1b2967622e3091403f5684aca23cce",
       "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "USW strike at Highland Valley Copper enters second week with no plans to return to bargaining",
-      "reasonForCodexReview": "Material event taxonomy; High-impact event requires evidence review",
+      "importance": "HIGH",
+      "title": "구리 가격 반등해도 공급 증가에 상승폭 제한될 듯—ANZ By Investing.com",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
       "codexStatus": "PENDING",
-      "source": "CFJC Today Kamloops",
-      "publishedAt": "2026-11-02T18:53:34.000Z"
+      "source": "Investing.com 한국어",
+      "publishedAt": "2026-12-03T04:29:00.000Z"
+    },
+    {
+      "id": "5324445d87eaf20982c7373c0473e85772cf7280ab1eed9b0b0cd7693e16fa06",
+      "commodity": "ALUMINUM",
+      "importance": "HIGH",
+      "title": "[글로벌 리스크 예측] 캐나다 알루미늄 40~50% 관세 유지 확률 하루 새 18%p 하락…44%",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "코인리더스",
+      "publishedAt": "2026-12-02T23:05:28.000Z"
+    },
+    {
+      "id": "531a7f30b39585bc4d29b119a7d8e9444210f2ca9ef25071aba5326a257f5c55",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "U.S. copper stockpiles surge due to trade restrictions and demand growth",
+      "reasonForCodexReview": "HIGH importance; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "10/12 Industry Report",
+      "publishedAt": "2026-12-02T20:56:40.000Z"
     },
     {
       "id": "a9e2b832614b61d70b1c65f974f2b7525117c15bd2d0742c0bbda2dc7b846de7",
@@ -447,16 +467,6 @@
       "publishedAt": "2026-11-24T12:26:29.000Z"
     },
     {
-      "id": "d679119471c6f654a29f07e142af2167bfd8f780f8de9648f39c9e6d1918cd49",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BofA Securities Adjusts Southern Copper Price Target to $179 From $203",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Moomoo",
-      "publishedAt": "2026-11-03T13:26:40.000Z"
-    },
-    {
       "id": "e32370a586136651be0ba2930a5b60a1210f6f1acb0fa2e540b202415c44ac8f",
       "commodity": "MOLYBDENUM",
       "importance": "MEDIUM",
@@ -475,16 +485,6 @@
       "codexStatus": "PENDING",
       "source": "Simply Wall St",
       "publishedAt": "2026-11-22T17:09:18.000Z"
-    },
-    {
-      "id": "c87c8d10e67b2682ad909e142e02f7bf36c09f8db658630dd0afd1684644e0f3",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "CEO.CA's Inside the Boardroom: Gold Producer to Scale Molybdenum & Copper Supply Next to China: Erdene Resource Development",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "TMX Newsfile",
-      "publishedAt": "2026-11-03T13:30:00.000Z"
     },
     {
       "id": "567da577ba4ab7a04469c60c76c13fa233227ec3c834ca067b9efef47b3f9865",
@@ -617,34 +617,14 @@
       "publishedAt": "2026-12-02T09:38:37.000Z"
     },
     {
-      "id": "bc808930fe6770ffe1f9b74c1b1de252b70b66884d19cf1ddde099a4e29b76e5",
+      "id": "601f7c6c6dc397f2ba2d29892ace77fc9c8a8e905fdbae472226e49ca7b3d4b6",
       "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "Copper Price November 3 2026",
+      "title": "Chile's Collahuasi copper mine says it has regained environmental authorisation for its desalination plant following regulatory approval",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "Robinhood",
-      "publishedAt": "2026-11-02T19:17:39.000Z"
-    },
-    {
-      "id": "27329e400bd5fb85589f0721f7d93a1db0b586dff6029b49ee249a31019cf16d",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Copper price leans lower – Forecast today – 3-11-2026",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Economies.com",
-      "publishedAt": "2026-11-03T05:00:00.000Z"
-    },
-    {
-      "id": "8040b10b582be176bd2ac5cf0cf9f81e397f67d939d78c6626f16905441cc5fb",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "Vedanta Aluminium Aims for 1 Million MT Bauxite Output from Sijimali in FY2027 Amid Record Production",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Shanghai Metals Market",
-      "publishedAt": "2026-11-03T01:25:00.000Z"
+      "source": "Newsquawk",
+      "publishedAt": "2026-12-03T12:21:22.000Z"
     },
     {
       "id": "d2ddfec56a24fb61d7a1ed7af4f4964e5a42081cecd0e919f1476a6feeb5c63f",
@@ -1467,16 +1447,6 @@
       "publishedAt": "2026-12-01T20:37:13.000Z"
     },
     {
-      "id": "9f541aec422f6e356f02bf8d560513be19665203f884d4e094fcf610660d7603",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Inventory and copper prices both decline, suppliers actively hold prices firm [SMM South China spot copper]",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "Shanghai Metals Market",
-      "publishedAt": "2026-11-03T02:59:00.000Z"
-    },
-    {
       "id": "cde2208930f5f6b2d7d1054024b102a88d81b703d04331f323164db092daa821",
       "commodity": "TIN",
       "importance": "MEDIUM",
@@ -1607,24 +1577,14 @@
       "publishedAt": "2026-12-01T21:06:28.000Z"
     },
     {
-      "id": "aeb01a6783294811656eb6a7add7a28048a39e7b75e09a44362257a37c6b9b3b",
-      "commodity": "TIN",
+      "id": "01de97ef6ddc3f9a318fb3ac9ea0b93173560f56c5d68d2e9415335fe63f3400",
+      "commodity": "MOLYBDENUM",
       "importance": "MEDIUM",
-      "title": "[SMM Tin Midday Review] Geopolitical expectations fluctuate; with macro pressure, low inventory support remains limited for now, and tin prices continue to decline",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "Shanghai Metals Market",
-      "publishedAt": "2026-11-03T04:07:00.000Z"
-    },
-    {
-      "id": "083be3cf1eaf69b01ab6ca1a1a16d69e604d65fb5e5a03a65a27791e6387265c",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "ROI-Copper concentrate pricing slips into the shadows: Andy Home",
+      "title": "China's Jinduicheng Molybdenum buys 35% stake in Jincang Mining for 2.43 billion yuan, gaining access to 799-million-tonne molybdenum deposit",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "Devdiscourse",
-      "publishedAt": "2026-11-03T01:00:24.000Z"
+      "source": "finance.biggo.com",
+      "publishedAt": "2026-12-03T10:55:00.000Z"
     },
     {
       "id": "9ca0a3e8133ef6d2c066d506a3c087a7c16524d7e448fb9cafd078d4f2b59c80",
@@ -2087,34 +2047,34 @@
       "publishedAt": "2026-12-02T08:21:27.000Z"
     },
     {
-      "id": "27eadb6031f2d434565a6682c13d4b853b43c303e012a3ae796614db290a0b75",
+      "id": "8fa28368f66c3ce4cf67240099c94cd7c7109747e96e858a1dc32ad382fe86fd",
       "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "China's Copper Import Premium Tops $200, Highest Since 2017",
+      "title": "BHP, Lundin Mining approve $8.7B Argentina copper project (BHP:NYSE)",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "Cryptonews.net",
-      "publishedAt": "2026-11-02T15:37:57.000Z"
+      "source": "Seeking Alpha",
+      "publishedAt": "2026-12-03T12:27:37.000Z"
     },
     {
-      "id": "435d359175b9fa945401f825eab3286931122e5f6d743043f6de5ced404cb600",
-      "commodity": "TIN",
-      "importance": "MEDIUM",
-      "title": "PT Timah posts record profits as Q3 production holds steady",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Freddie Mitchell",
-      "publishedAt": "2026-11-02T13:49:27.000Z"
-    },
-    {
-      "id": "0b0dc25907e9d3fa56c9d0d22db34d740ad17323612fe46bda449494b87848a5",
+      "id": "9ee64b54d011864f32b12f7fd16abd429725ad21e41e009fe67a5077ab9260b1",
       "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "Chile copper outlook worsens as price forecast rises",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "title": "BHP approves $4.3bn investment in Argentina copper-gold project targeting 2030 production",
+      "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "The Northern Miner",
-      "publishedAt": "2026-11-02T19:21:35.000Z"
+      "source": "Proactive financial news",
+      "publishedAt": "2026-12-03T07:54:00.000Z"
+    },
+    {
+      "id": "b175423eb9f7858076a2c77d82777402fdfa2a1ef25de4bb5ab1e255e90f0e8b",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "BHP and Lundin Greenlight $8.7 Billion Argentine Copper Mine",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-03T07:50:00.000Z"
     },
     {
       "id": "f4222b11ee0f31ffc0aae127f59fb3820e614d958f36cb9799da155502a6716e",
@@ -2125,26 +2085,6 @@
       "codexStatus": "PENDING",
       "source": "Proactive financial news",
       "publishedAt": "2026-11-03T15:06:00.000Z"
-    },
-    {
-      "id": "40bb200071f1d041af77c00000bbbcc1833a10b459ec0d8924c8717f893474ab",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "DRC launches probe into illegal mining following massive copper and cobalt seizures",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "MiningMX",
-      "publishedAt": "2026-11-03T11:11:49.000Z"
-    },
-    {
-      "id": "299c0866408201bbac6ef7bd21f535c553b341404fbba16b4539ae7a07da3bbd",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "ACG to Acquire 100% of Blue Moon Norway, Including the Construction-Stage Nussir Copper Mine, to Create a High-Growth European Copper Company",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "BeBeez International",
-      "publishedAt": "2026-11-03T08:19:11.000Z"
     },
     {
       "id": "8952bd5fb20cf1dcb47492ef66365ca9844489398c7a306e28e53176f424c02c",
@@ -2685,6 +2625,16 @@
       "codexStatus": "PENDING",
       "source": "Finimize",
       "publishedAt": "2026-12-02T05:44:30.000Z"
+    },
+    {
+      "id": "78d0bc2ba7b7621a64494e74bd073b1c12ce30dfadd576dfcad184d7034d20d8",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper chugs higher on tight China supply, tech rebound",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "marketscreener.com",
+      "publishedAt": "2026-12-03T08:33:25.000Z"
     },
     {
       "id": "31a437a9583f65b24938af4a5221c074c4e393ebf36969d3b57333f66cc896a5",
@@ -4907,104 +4857,154 @@
       "publishedAt": "2026-12-01T17:10:00.000Z"
     },
     {
-      "id": "2003503ace3b46a3e0516a812f58aa1ae70ba3b199fa756290a9bbd6e1a3995b",
+      "id": "c12dcd5e07d22fd86665036dd5de8b61b17647799cd0254db3da373e6e0bc931",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "BHP, Lundin Greenlight $8.7 Billion First Phase of Argentina Copper-Gold Project",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-03T12:55:00.000Z"
+    },
+    {
+      "id": "7b6c74ce4e6f3d6b76191f28cdc183431d0ae35b4dc30e59a65a4b6b7f49ac74",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "LH, 서울 인접 구리 갈매역세권 125필지 공급…5년 무이자 분납 적용",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "베타뉴스",
+      "publishedAt": "2026-12-03T12:54:56.000Z"
+    },
+    {
+      "id": "0eb3c9755f29f9f67732a15defa73e509600e24b3d63a4353478f2ac25595ec6",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "BHP’s $13b copper bet comes with a brutal warning for Australia",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "AFR",
+      "publishedAt": "2026-12-03T12:31:05.000Z"
+    },
+    {
+      "id": "852047aba58c9a74f0937079a3ed030ca64be0cdb8997460306a23641cc9cff3",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "AIC Mines’ Brumby copper-gold hits: resource and design notes for mine planners",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Geomechanics.io",
+      "publishedAt": "2026-12-03T12:16:52.000Z"
+    },
+    {
+      "id": "1f8bcdd571f0ac54bd60fb1b8d10836ef6a502669b14bab2d7c61b3558bcdc12",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Lundin, BHP greenlight costlier US$8.7-billion investment in Argentina copper project",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "The Globe and Mail",
+      "publishedAt": "2026-12-03T12:07:36.000Z"
+    },
+    {
+      "id": "6f083cd3ef35448e6c4f328969ed1274cc3112eb53e4ccc2214bfbfec16b74b6",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "BHP approves Vicuña Stage 1 copper project and investment",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Nasdaq",
+      "publishedAt": "2026-12-03T11:49:00.000Z"
+    },
+    {
+      "id": "e11fb193565e647da0b11419caf7ffc4718bc06004c8d56d1b7591ed87da35e4",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper rises as tech rebound, Asia stock outflows point to tight supply",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "TradingView",
+      "publishedAt": "2026-12-03T11:48:34.000Z"
+    },
+    {
+      "id": "f69f16edb119ea939f7b17fade828b1f8cf8ae58bc7416eea484b73557d126af",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "美 구리 수입 약 50% 급감, 선적 중국으로 전환",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "IDNFinancials",
+      "publishedAt": "2026-12-03T10:20:00.000Z"
+    },
+    {
+      "id": "0fa944e0f4baa27f860f596aafa20d363ab5f90afac4ae6e830a50d7c239dbbb",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
-      "title": "Indonesia's October aluminium exports surged 31% on month",
+      "title": "Tekna Signs Long-Term Titanium and Aluminum Powder Supply Agreement with Safran",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "3D Printing Industry",
+      "publishedAt": "2026-12-03T10:14:28.000Z"
+    },
+    {
+      "id": "f33a59d1b25f7588d5790dc3df9bdb4dfefc47aa03008f6a8ec41c7a72f2e497",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "BHP approves $8.7 billion Vicuña copper project",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "grafa.com",
+      "publishedAt": "2026-12-03T09:14:32.000Z"
+    },
+    {
+      "id": "09b30e8966c42181e34bbe95d6e8f8df6a8881b8e04723bddb1739c651d250c7",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "BHP Group Approves $4.3 Billion Investment in Argentina Copper-Gold Project",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "marketscreener.com",
+      "publishedAt": "2026-12-03T08:49:19.000Z"
+    },
+    {
+      "id": "b00e7e0d454d9a04ba9ba6088aee45f469236260ce27059b513961a87da2434d",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Great Southern Copper Raises £850,000 Via Placing & Subscription At 1.5 Pence Per Share",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
       "source": "TradingView",
-      "publishedAt": "2026-12-01T06:23:00.000Z"
+      "publishedAt": "2026-12-03T08:32:32.000Z"
     },
     {
-      "id": "492400147cb09b4a42bb33fbcdc87f42d3b3f3801402a52801335880e0d95faf",
+      "id": "c463801be96afbe9362e20da3911cb5418cd51048c8fc71d19e335cd6fe1e3e4",
       "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "Chile Approves $587M Marimaca Copper Project for Early Construction Works",
+      "title": "Great Southern Copper Targets £750,000 Fundraise to Expand Chilean Drilling Programmes",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "https://megaproject.com/",
-      "publishedAt": "2026-12-02T06:11:48.000Z"
+      "source": "Yahoo Finance UK",
+      "publishedAt": "2026-12-03T08:13:59.000Z"
     },
     {
-      "id": "258fe740c7b983b10ca6d95b88f80cb1c134c3764ec102f9b8be768d39dc1c2f",
+      "id": "aa176ddde2e2eeb7894a3ddc0f196f6ed1f38666b58739d6d6697790de434366",
       "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "Viscaria Secures Deals for Copper Concentrate Handling Facility in Norway",
+      "title": "Aurubis' Hamburg copper smelter to shut for 50-day maintenance in mid-2027",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "www.marketscreener.com",
-      "publishedAt": "2026-11-20T15:18:16.000Z"
+      "source": "Mining Weekly",
+      "publishedAt": "2026-12-03T06:59:00.000Z"
     },
     {
-      "id": "a2e7acd4534ef2d8d185bc5582ee6e0fceb8770111a6dfbbdf7f4454d4313259",
-      "commodity": "MOLYBDENUM",
-      "importance": "MEDIUM",
-      "title": "【Flash | Tianjin Molybdenum Oxide Transactions Pull Back】",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Shanghai Metals Market",
-      "publishedAt": "2026-11-20T21:28:00.000Z"
-    },
-    {
-      "id": "82c100090ecf209ae326705dbf87a076332dbfb1ef863565aa2876bf27fb40e8",
+      "id": "3691d19f321e79a231dea344c42c37d4ebc35a2cfbf188fbb1e69974bfef013e",
       "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "BHP unveils $17.4 billion plan to double South Australian copper output by 2040",
+      "title": "AI 데이터센터가 끌어올린 구리 수요…풍산·이구산업도 펄펄 끓는다",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "BusinessLine",
-      "publishedAt": "2026-11-23T04:43:54.000Z"
-    },
-    {
-      "id": "254d679f98583d7aefdcb1a3fea4dbd82cbd112a65cf2136d88eed7391a42e59",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BHP, 2040년까지 남호주 구리 생산량 두 배로 확대 계획… 주가 상승",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Investing.com 한국어",
-      "publishedAt": "2026-11-23T04:07:00.000Z"
-    },
-    {
-      "id": "52385e80c4394bc94f91924b016968bc6fa213697988e5c5a8149247c82f92e9",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BHP plans up to USD17.4b spend to double SA copper output",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Capital Brief",
-      "publishedAt": "2026-11-23T02:31:00.000Z"
-    },
-    {
-      "id": "aa4617fdff4281ec6b14815bd9ae6d60a8e3ae4ba7cac603460343e09a156a70",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Codelco turns to private capital as debt, falling output and copper prices intensify pressure",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Latin Times",
-      "publishedAt": "2026-11-23T16:22:32.000Z"
-    },
-    {
-      "id": "8b08b2fb0be7392b530ac1717143c4eca4feeaa923988872298c53f933e19a25",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BHP bets $17.4 billion on doubling South Australian copper output",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Mining.com",
-      "publishedAt": "2026-11-23T14:57:16.000Z"
-    },
-    {
-      "id": "2a8102c6232e84fb1c238321bb31c53cf968bae65c613e3da95f686fbf076442",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Weekly Recap: Q4 sales forecast and 2027 copper cathode marketing",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "TradingView",
-      "publishedAt": "2026-11-23T11:00:00.000Z"
+      "source": "핀포인트뉴스",
+      "publishedAt": "2026-12-03T06:12:40.000Z"
     }
   ]
 }
