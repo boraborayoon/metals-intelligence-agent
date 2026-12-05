@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:27:33.605Z",
+  "generatedAt": "2026-12-05T00:12:46.630Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -45,16 +45,6 @@
       "codexStatus": "PENDING",
       "source": "Yahoo Finance UK",
       "publishedAt": "2026-11-24T12:30:00.000Z"
-    },
-    {
-      "id": "b1666d1b896d228d461c34bd5ffcaa370d40fa44576a29034f2b8b9984955235",
-      "commodity": "COPPER",
-      "importance": "HIGH",
-      "title": "LUN: Record copper prices boosted cash generation as Caserones weather cut production guidance",
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "TradingView",
-      "publishedAt": "2026-11-04T22:47:06.000Z"
     },
     {
       "id": "0227ecac992dc698416c001ce5f76aff0f5fee19d60095435a3745ebf3f60d9b",
@@ -175,6 +165,16 @@
       "codexStatus": "PENDING",
       "source": "Shanghai Metals Market",
       "publishedAt": "2026-11-28T07:47:08.000Z"
+    },
+    {
+      "id": "ce978a10a93f4b49e43855510d719e96641ebb57cae6ec92f03bcdcb1b56a245",
+      "commodity": "TIN",
+      "importance": "HIGH",
+      "title": "U.S. Steel looking to bring tin mills jobs back after government imposes 329% tariff on foreign in mill products",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "nwitimes.com",
+      "publishedAt": "2026-12-04T21:45:00.000Z"
     },
     {
       "id": "7e1a12214c4a5fbf00d404af06f5d95d420fbcde190c27f0e0a0ec6c5665539b",
@@ -575,26 +575,6 @@
       "codexStatus": "PENDING",
       "source": "Newsquawk",
       "publishedAt": "2026-12-03T12:21:22.000Z"
-    },
-    {
-      "id": "c4167c0ba5379517de2b3425c09aa1f0370614e8f951d53c9b82570f8ad8705e",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "How The AI Stock Selloff Is Hurting Copper Price",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "BeInCrypto",
-      "publishedAt": "2026-11-04T20:59:00.000Z"
-    },
-    {
-      "id": "70f2f06b6b2f8cfe46049f90d20e8da80d0e0f4eda98284d5dd97a28692ca886",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Copper Price November 5 2026",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Robinhood",
-      "publishedAt": "2026-11-04T19:17:51.000Z"
     },
     {
       "id": "a9830ced8409e18c47fbf8410cab0f2e142466f8dc9be04d1512edf6875ff382",
@@ -1495,16 +1475,6 @@
       "codexStatus": "PENDING",
       "source": "finance.biggo.com",
       "publishedAt": "2026-12-03T10:55:00.000Z"
-    },
-    {
-      "id": "8213baea77af39839bba461b6430e9b1dd5b79f9762438ecf216b20313f1e157",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Canada's Lundin Mining Q3 revenue up on copper prices; cuts FY copper production forecast on severe weather",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "TradingView",
-      "publishedAt": "2026-11-04T22:42:45.000Z"
     },
     {
       "id": "1ef26c6e9c555432fb5c6d776279108950ecad97e4f7d6c48964b04113bef581",
@@ -4987,6 +4957,16 @@
       "publishedAt": "2026-12-04T08:01:51.000Z"
     },
     {
+      "id": "7ae3a664c83d087b4698ab21f458744c7593568ffb5185d7eb682da00f8f56aa",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper Basin vs McMinn Central - Girls Varsity Basketball 12/04/2026 | Watch Live & On Demand",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "NFHS Network",
+      "publishedAt": "2026-12-04T22:34:13.000Z"
+    },
+    {
       "id": "c28b9867ee4c2d4029769dae6b5245fe7e10648b615828e796a82b6b523dc205",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -5005,6 +4985,26 @@
       "codexStatus": "PENDING",
       "source": "Nasdaq",
       "publishedAt": "2026-12-03T11:49:00.000Z"
+    },
+    {
+      "id": "a64b7f9d13ecb5f431825bb312f4dfb76f3ff9234e00b2b100045423c07fa685",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper Canyon vs Camelback - Boys Varsity Basketball 01/12/2027 | Live & On Demand",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "NFHS Network",
+      "publishedAt": "2026-12-04T17:35:15.000Z"
+    },
+    {
+      "id": "7ce10efaf1528ceec028e687904a5f64fef64c1e23489953e76c4f7f7319da22",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "FOIL: Revenue doubled as demand recovery and higher-value copper foil drove a sharp profit rebound",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "TradingView",
+      "publishedAt": "2026-12-04T11:27:24.000Z"
     }
   ]
 }

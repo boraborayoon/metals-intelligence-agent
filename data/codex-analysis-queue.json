@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:27:33.605Z",
+  "generatedAt": "2026-12-05T00:12:46.630Z",
   "items": [
     {
       "id": "f891dcbc97efa6ba50c099c3eed4cbdd6a9f5496bb48582f144fd19481846202",
@@ -161,44 +161,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-11-24T18:21:17.493Z",
       "updatedAt": "2026-11-24T18:21:17.493Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "b1666d1b896d228d461c34bd5ffcaa370d40fa44576a29034f2b8b9984955235",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "LUN: Record copper prices boosted cash generation as Caserones weather cut production guidance",
-      "summary": "LUN: Record copper prices boosted cash generation as Caserones weather cut production guidance TradingView",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPU1BycnNCbEw4bzUxYlFCX3RxTEFVRHMtTzBsTVpIcHI4ZUc3Uktyc2tPRWl6ckJjTGY5YldINjY1V2tqSzNZT3NZTnUtRkxBbGhnRW1BMkhTbGMtVktrZ1lLXzhpdmVqc0cxLUhWdEg2NE5LUER3UERHa21EOUNYdEphQTI3WDFRdE5tM1VhTVl0NmxUalhlVWNEV28wRGZMMVZjbjFCeW1HQVFpeE9VTFdGZ2oyYXhwVmpBcGJrNkFVWUhOQlVmNW1BRGs2Tng5WnpOeGluOTd1c1RvQnlEOUp6OHlEMVdPb2Z0VGhhWjdxWHNsZ2d3LVlqYm1PME5QRXFJZXhSZw?oc=5",
-      "publishedAt": "2026-11-04T22:47:06.000Z",
-      "priority": 49,
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "ruleAnalysis": {
-        "importance": "HIGH",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Production Guidance",
-        "categories": [
-          "PRICE",
-          "PRODUCTION",
-          "GUIDANCE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "LUN: Record copper prices boosted cash generation as Caserones weather cut production guidance TradingView",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-05T02:31:27.387Z",
-      "updatedAt": "2026-11-05T02:31:27.387Z",
       "analyzedAt": null
     },
     {
@@ -647,6 +609,43 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-11-29T19:16:11.650Z",
       "updatedAt": "2026-11-29T19:16:11.650Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "ce978a10a93f4b49e43855510d719e96641ebb57cae6ec92f03bcdcb1b56a245",
+      "commodity": "TIN",
+      "subCommodity": null,
+      "title": "U.S. Steel looking to bring tin mills jobs back after government imposes 329% tariff on foreign in mill products",
+      "summary": "U.S. Steel looking to bring tin mills jobs back after government imposes 329% tariff on foreign in mill products nwitimes.com",
+      "source": "nwitimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa05CckVJX1Itd3hZM3FtZ3Zxd1FKcDdRVzJVZVRmTVBBVUt0RFlsampodTRLQ1M1UGt2amQzSm1GSnRSc3dVeUhxQ2MyWUtPbkJxY2FlODB5STBoUEpMTjBza0RXVzE1ZEE5LU4zVWF4Y3kxUFhGOHFzd2dlT1JIMklRQkxpQnpR?oc=5",
+      "publishedAt": "2026-12-04T21:45:00.000Z",
+      "priority": 49,
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF",
+          "POLICY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "U.S. Steel looking to bring tin mills jobs back after government imposes 329% tariff on foreign in mill products nwitimes.com",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-05T00:12:46.630Z",
+      "updatedAt": "2026-12-05T00:12:46.630Z",
       "analyzedAt": null
     },
     {
@@ -2243,78 +2242,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-03T13:52:10.996Z",
       "updatedAt": "2026-12-03T13:52:10.996Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "c4167c0ba5379517de2b3425c09aa1f0370614e8f951d53c9b82570f8ad8705e",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "How The AI Stock Selloff Is Hurting Copper Price",
-      "summary": "How The AI Stock Selloff Is Hurting Copper Price BeInCrypto",
-      "source": "BeInCrypto",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iZjNieU9tNDZoeENXbExNdUFpRmQxdUVjakg5c1A2cF9Pckpvd0NFcnFNYkI2RjlyNEpXRlQ5Y0hfUUJ5TGxYckdLQ1dkd2htaGN3ZEQ2MlJ1VE9DY09kT21QNzNSZVlCREhv?oc=5",
-      "publishedAt": "2026-11-04T20:59:00.000Z",
-      "priority": 38,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "How The AI Stock Selloff Is Hurting Copper Price BeInCrypto",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-04T22:14:23.151Z",
-      "updatedAt": "2026-11-04T22:14:23.151Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "70f2f06b6b2f8cfe46049f90d20e8da80d0e0f4eda98284d5dd97a28692ca886",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Copper Price November 5 2026",
-      "summary": "Copper Price November 5 2026 Robinhood",
-      "source": "Robinhood",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMmVSd3J4RmpQU1ZQalNpbTZ1d00wajFoRmJDbUlXWHUxOWRnRXpRUXY5T2VtRGlQM1RVdHhOZjIwV1JVeENKVXFxNjlOYlpwSTFZaVF3RWVNTlpwZGFXNlBPWTNjbVlwRGtIVVhFWkJPbnBzaU1KbGtQWkxHdGFEbnl0QzdjM0FGV2kzeHF0STNPamc5OHZNaE9UWlcyVDVMMi16Xw?oc=5",
-      "publishedAt": "2026-11-04T19:17:51.000Z",
-      "priority": 38,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Copper Price November 5 2026 Robinhood",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-04T22:14:23.151Z",
-      "updatedAt": "2026-11-04T22:14:23.151Z",
       "analyzedAt": null
     },
     {
@@ -5676,44 +5603,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-03T13:52:10.996Z",
       "updatedAt": "2026-12-03T13:52:10.996Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "8213baea77af39839bba461b6430e9b1dd5b79f9762438ecf216b20313f1e157",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Canada's Lundin Mining Q3 revenue up on copper prices; cuts FY copper production forecast on severe weather",
-      "summary": "Canada's Lundin Mining Q3 revenue up on copper prices; cuts FY copper production forecast on severe weather TradingView",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZmYzMWlJNWRwYXQtUlR2d3BUeUw0eUhYNXA0NGktQ21CWmY1NnFBMkxHdFM2dWtUNmFOUGh3Z2NUaFpFYlV0N1RxcXJxcWdrUjVfUzBzUkN3eFRBaFZKaC1ZR0RXaXNoVnpqN0xkS0JLSVJMY3N4MDVJQzJBTUNRYllsVmdrZjBRMVVSQWlUaDJMTUpXdkNkOVR6ZF9ycE9tb2VzeWhRRnNxakhZQmllSzQ5NXNRRTVpd3NnVC13U3pEZFYwR2tfYTlOS2JWU01GV1FpVC1Rd2ZhQkJobWhxcC04bGplQW1JMDdrRDc4WkxXbWdXV2c1Z203OTFhdVRuelZvZTllYw?oc=5",
-      "publishedAt": "2026-11-04T22:42:45.000Z",
-      "priority": 36,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Production",
-        "categories": [
-          "PRICE",
-          "MINE",
-          "PRODUCTION"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Canada's Lundin Mining Q3 revenue up on copper prices; cuts FY copper production forecast on severe weather TradingView",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-05T02:31:27.387Z",
-      "updatedAt": "2026-11-05T02:31:27.387Z",
       "analyzedAt": null
     },
     {
@@ -18500,7 +18389,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-04T17:27:33.605Z",
-      "updatedAt": "2026-12-04T17:27:33.605Z",
+      "updatedAt": "2026-12-05T00:12:46.630Z",
       "analyzedAt": null
     },
     {
@@ -18536,7 +18425,43 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-04T17:27:33.605Z",
-      "updatedAt": "2026-12-04T17:27:33.605Z",
+      "updatedAt": "2026-12-05T00:12:46.630Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "7ae3a664c83d087b4698ab21f458744c7593568ffb5185d7eb682da00f8f56aa",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Copper Basin vs McMinn Central - Girls Varsity Basketball 12/04/2026 | Watch Live & On Demand",
+      "summary": "Copper Basin vs McMinn Central - Girls Varsity Basketball 12/04/2026 | Watch Live & On Demand NFHS Network",
+      "source": "NFHS Network",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1p2QWFzdEEzWXVocG1UaWJId1VuOG1DbnZUZUhVMTR0SDVFSnlhaC1TOWRtZVp3bVFuWThHUTZYdXFIYXZ5YW1aY2pjWWt5WTFvZjdZTVM1VEtNblFaSXNRSnZFSWlhOG8yWjByYnhMbXE5UlpnQUtqY3N1R1V2ak82Rms5RUdfbkhaWm1BVjc?oc=5",
+      "publishedAt": "2026-12-04T22:34:13.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Demand",
+        "categories": [
+          "DEMAND"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper Basin vs McMinn Central - Girls Varsity Basketball 12/04/2026 | Watch Live & On Demand NFHS Network",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-05T00:12:46.630Z",
+      "updatedAt": "2026-12-05T00:12:46.630Z",
       "analyzedAt": null
     },
     {
@@ -18611,6 +18536,79 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-03T13:52:10.996Z",
       "updatedAt": "2026-12-04T08:38:18.698Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "a64b7f9d13ecb5f431825bb312f4dfb76f3ff9234e00b2b100045423c07fa685",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Copper Canyon vs Camelback - Boys Varsity Basketball 01/12/2027 | Live & On Demand",
+      "summary": "Copper Canyon vs Camelback - Boys Varsity Basketball 01/12/2027 | Live & On Demand NFHS Network",
+      "source": "NFHS Network",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNV3BSdlFiRXBDUFhpVDF5UjZwTW9SM0Zjc0FoRUxIZ20tZEx1dGRRbFlmRklhaTdUNTlITm5VRUtOeTFqTExLUUt3czlDYTA3SFF4cmhHUXhHanc2aC0xd1Z3cndaTUlHcWFydUNEVjQzRWtsdld3ZHJhSm5vQ0pUald6OXN5S2Y1UHZfQ2dxMlRKSDI4NnBCNnk3bEVXS21XN2tHdFZJVTlWeVVkTGRTMlpubC1uU2doVjNUU1NsUmNfaUsybjBpQlE2Z3gyaHJPS0dCMnI3Y1pHanVxQzExR245QXo1RURBaDc4NWcxbFc1d2FmLVpsYmJNMU12dlVEbTdFdVlqOHdVNm5Mc24zd1RaOGVnUC05V0FscEN2TXFtUDl4dXFXM3BvSDFoaWMtd1E?oc=5",
+      "publishedAt": "2026-12-04T17:35:15.000Z",
+      "priority": 30,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Demand",
+        "categories": [
+          "DEMAND"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper Canyon vs Camelback - Boys Varsity Basketball 01/12/2027 | Live & On Demand NFHS Network",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-05T00:12:46.630Z",
+      "updatedAt": "2026-12-05T00:12:46.630Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "7ce10efaf1528ceec028e687904a5f64fef64c1e23489953e76c4f7f7319da22",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "FOIL: Revenue doubled as demand recovery and higher-value copper foil drove a sharp profit rebound",
+      "summary": "FOIL: Revenue doubled as demand recovery and higher-value copper foil drove a sharp profit rebound TradingView",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZDhqVHJNRHllTzc2SDZUZEF1cjhZRGNBdGIyNnY3ajBtTnBzX0RPUlpJVXJkbmNkdFNSRWFwMjlVZGtZSmk5ZTNjRVhSSWpTZFNxR1R4RVNua3Nha0xhZGcxeUJMUzhubE5TeFN4eUR3bGdpaS1rUG1xMjZhVXNkZHNrQ0plSWYtZ2g0ZEpmQ3hjbVYzUVBsbi12Yk8ydmJxQ0lidzQwLTVkMFl6QTJBaklHU1JLME1xMG9NQnVINXk2cC1ZLTRsSDdNR0pESnZiVlJOM3JNN3ZDaklMZklwWGxJWG94WkNSYWVYQ2ZwZGtIX3JQQW13ZGVCbnFGTTVfbmlwUHRSTFEtYzZO?oc=5",
+      "publishedAt": "2026-12-04T11:27:24.000Z",
+      "priority": 30,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Demand",
+        "categories": [
+          "DEMAND",
+          "EARNINGS"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "FOIL: Revenue doubled as demand recovery and higher-value copper foil drove a sharp profit rebound TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-05T00:12:46.630Z",
+      "updatedAt": "2026-12-05T00:12:46.630Z",
       "analyzedAt": null
     }
   ]
