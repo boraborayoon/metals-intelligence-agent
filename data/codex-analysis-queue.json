@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:59:41.784Z",
+  "generatedAt": "2026-12-09T12:48:36.588Z",
   "items": [
     {
       "id": "f891dcbc97efa6ba50c099c3eed4cbdd6a9f5496bb48582f144fd19481846202",
@@ -245,44 +245,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-08T14:30:54.705Z",
       "updatedAt": "2026-12-08T14:30:54.705Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "14db255f659c7dd2a990b3f04c4fd4d5b9bc2903a194b733ec22748ef0c2b988",
-      "commodity": "ALUMINUM",
-      "subCommodity": null,
-      "title": "Saudi Arabian Mining Company (Maaden): Revenue rose 11%, but EBITDA fell 24%; Aluminum and Gold set records as capex guidance fell $1bn",
-      "summary": "Saudi Arabian Mining Company (Maaden): Revenue rose 11%, but EBITDA fell 24%; Aluminum and Gold set records as capex guidance fell $1bn TradingView",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxORXFOOVpkYl9JSHNsTmR0U1gzaHRMMkFPMFk4ZUNHeDJLSVBzemxaNVhGVTlqNTBzLXBucUNRRzlSS1ZJSU5sZ09yWDBBVDJmTHd0a0pDci1KaVRGLWRLdEpnOTZSUEd3VTNBdVVpUzFQdks5b1lrcWk4VWZRamNHRTc1bWdzelVhTWxfOFlLbGpfdmNBVjhpNC1pdk5zYkptNU1WRFIydUlQb1V5eUVBc3NKOTlHYm45cnJWX09RWnMtbFZFaGlQbmJMU2ZjeFJRblJ4cTVnWVZIakpuRG5jUEpFTHVYaVhlZnM1UTNsTWVycjFfWHBXNFJreEdoOXliQndvX3dBQjFqQUlDQi1uVlREVWpMaVFGUHhsbmwwWldCT3FGWmtnNXpqTi1OUTlSTnFlQQ?oc=5",
-      "publishedAt": "2026-11-09T06:27:09.000Z",
-      "priority": 49,
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
-      "ruleAnalysis": {
-        "importance": "HIGH",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Production Guidance",
-        "categories": [
-          "MINE",
-          "COMPANY",
-          "GUIDANCE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Saudi Arabian Mining Company (Maaden): Revenue rose 11%, but EBITDA fell 24%; Aluminum and Gold set records as capex guidance fell $1bn TradingView",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-09T09:49:58.698Z",
-      "updatedAt": "2026-11-09T09:49:58.698Z",
       "analyzedAt": null
     },
     {
@@ -841,6 +803,44 @@
       "analyzedAt": null
     },
     {
+      "id": "8afa8a525b0eed471577d955de2fdfc6ec11852dfa16e533839b32db58fe49aa",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "구리 가격, 매수세에 힘입어 보합세 유지…장중 변동성은 제한적",
+      "summary": "구리 가격, 매수세에 힘입어 보합세 유지…장중 변동성은 제한적 Traders Union",
+      "source": "Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUnZJVkZ2VExzQTN0NnI0NC05MUZvbS1obEZxdUQ2THByT3JNWm9xNTFfVFhRUG5wcGpkc05GMDV3a2RINGJlX0pCa3IwZkdvSlJVdWRtcTdmdTdLVXpnSmw2Mkd2eWNEcEVmNWI2QncwNUpXYVpBUmNHc09LU1BlMVBaZl9yM21EZnpSU2Z5azVCUUU2aUdRZEtR?oc=5",
+      "publishedAt": "2026-12-09T09:23:43.000Z",
+      "priority": 49,
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Regulation",
+        "categories": [
+          "PRICE",
+          "TRADE",
+          "REGULATION"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "구리 가격, 매수세에 힘입어 보합세 유지…장중 변동성은 제한적 Traders Union",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-09T12:48:36.588Z",
+      "updatedAt": "2026-12-09T12:48:36.588Z",
+      "analyzedAt": null
+    },
+    {
       "id": "7e1a12214c4a5fbf00d404af06f5d95d420fbcde190c27f0e0a0ec6c5665539b",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -1340,49 +1340,6 @@
         "region": "Unclear",
         "regions": [],
         "summary": "Alphamin strikes deal to supply new US smelter with Bisie tin MiningMX",
-        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
-        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
-        "keyEvidence": [
-          "strike"
-        ],
-        "confidence": "MEDIUM",
-        "timeHorizon": "IMMEDIATE",
-        "signals": [
-          "Supply Tightening",
-          "Supply Disruption",
-          "Price Increase Risk"
-        ],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-09T20:45:44.396Z",
-      "updatedAt": "2026-11-09T20:45:44.396Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "e965b46a2377e9e253fecc90c856254c258846b05ea9d5270171d83be8d8ba23",
-      "commodity": "MOLYBDENUM",
-      "subCommodity": null,
-      "title": "【Flash | Highland Valley Strike Risk Spreads to Molybdenum Concentrate Logistics】",
-      "summary": "【Flash | Highland Valley Strike Risk Spreads to Molybdenum Concentrate Logistics】 Shanghai Metals Market",
-      "source": "Shanghai Metals Market",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZkxVYjZEUzg4UDVsRkhxc19DQzByRGtZREhNUlRZdGNJak9tNC1DeEtGYWQ4YzRJOGNNd0lBV3cycmxIdjdyT0VBRkZTbjhXNlRWaGdZTmdubndDTC1HajdJV29fdDFCNDNmWkt2OXJ4R3dlemJpUDZmTVh6T2haUkFwNG5Ra1Flczk1N3BLNWlpZW5meko3U0l2MFY1bVkyY1Nmc3lSakNCaHhiUFJPbTNTYl9uejBCa25nQl9ZY2t0RDI2eGNYRW9jTTZkemZ6ZWM0VjNuSnJaNmxBanRoRGE3S0lCdkU?oc=5",
-      "publishedAt": "2026-11-09T06:51:00.000Z",
-      "priority": 42,
-      "reasonForCodexReview": "Material event taxonomy; High-impact event requires evidence review",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Bullish",
-        "procurementImpact": "NEGATIVE",
-        "category": "Labor Disruption",
-        "categories": [
-          "STRIKE",
-          "LOGISTICS"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "【Flash | Highland Valley Strike Risk Spreads to Molybdenum Concentrate Logistics】 Shanghai Metals Market",
         "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
         "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
         "keyEvidence": [
@@ -2238,14 +2195,14 @@
       "analyzedAt": null
     },
     {
-      "id": "9ff24e7b07cb6b37b8799d23120a6a91939dc630e473c01041627242dd70681d",
+      "id": "2a093410d4ebb338966bab2c2693b858df5ba632af1bdaddb8097210d9837fa6",
       "commodity": "COPPER",
       "subCommodity": null,
-      "title": "Rio Tinto, 유타 구리 광산에 29억 달러 투자…운영 기간 2041년까지 연장",
-      "summary": "Rio Tinto, 유타 구리 광산에 29억 달러 투자…운영 기간 2041년까지 연장 Investing.com 한국어",
-      "source": "Investing.com 한국어",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85eVJNelVHdWJOU3ZwUHhRbWt0M0JYX2NiZTg1OGQ5c3NkLUpOdjdMc19TM3duTVVsQ282S0k2N0ZvaHdfbFkyREJ6dk1KRXdDQmlnUmlmZk1ZTHJlYmJCbkozUTM2ZC1FMl9wZlI0YnY?oc=5",
-      "publishedAt": "2026-12-08T22:39:00.000Z",
+      "title": "Rio Tinto, 구리 광산 수명 연장에 US$2.9 billion 투자",
+      "summary": "Rio Tinto, 구리 광산 수명 연장에 US$2.9 billion 투자 IDNFinancials",
+      "source": "IDNFinancials",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTHZxYXFHd2tzU2FNTkU1MEViVEV3VFNxTnRjUWRNekgybWZIVXQzU21KV3kwYVRSQmxlMnNrNVkwOUN0SmxXNHltZWVoLWxERjYwMkE4dFBQajRyNFctS3VxT1ZPMkwzNXNEQ1ZNVWZWc0dPMUtpS3NHUUxkS1YwWnFMT1RQMkVIVm83R2UtM2tlQTViYkRfUGVWemYxMV9QMnRldjlMU2tmS0paczJEQ2VVTlBJRVpDVzdoNi1iNWk4ajA0c3d1MkR1SV9DNjJRRGI1ZVNScmpKcFctdzB3LXFFTFdTQ2k5TmNFTDRxTUVGeXpHM0dOLVBuT1ltRjMt?oc=5",
+      "publishedAt": "2026-12-09T09:40:00.000Z",
       "priority": 40,
       "reasonForCodexReview": "Rule direction is unclear",
       "ruleAnalysis": {
@@ -2254,12 +2211,11 @@
         "procurementImpact": "UNCLEAR",
         "category": "Mine",
         "categories": [
-          "MINE",
-          "FX"
+          "MINE"
         ],
         "region": "Unclear",
         "regions": [],
-        "summary": "Rio Tinto, 유타 구리 광산에 29억 달러 투자…운영 기간 2041년까지 연장 Investing.com 한국어",
+        "summary": "Rio Tinto, 구리 광산 수명 연장에 US$2.9 billion 투자 IDNFinancials",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
@@ -2270,48 +2226,8 @@
       },
       "codexAnalysis": null,
       "codexStatus": "PENDING",
-      "queuedAt": "2026-12-09T00:59:41.784Z",
-      "updatedAt": "2026-12-09T00:59:41.784Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "635022fd7f2f35fe577e93768bbac0be5e4fe443029227b7e64ef576c3343592",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Copper Price Forecast: China’s Tight Supply Lifts Prices Before US CPI",
-      "summary": "Copper Price Forecast: China’s Tight Supply Lifts Prices Before US CPI FXEmpire",
-      "source": "FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHh3Qmk5WE1qcms2dHYzWnVfME5STW90Q19xMG52ZVMwT1VINGZNNmRZazMtWENVSFdBdktFYUtYaFBmZUJHWUl2VThzc05jQnFhcG1oV203Ri1sNDEyZnY0eVZOY011eEJXb1pRZVlvdWZVcGlFaWY3MVMtTWU5bEN2MTlhWm44cGJSTW1jSFpuRkNmcTNJWWk5QWxpMFQ5OFQwUGVLWmd3T0pDZnZhUWR4LUhZVFNtS0lj?oc=5",
-      "publishedAt": "2026-11-09T09:44:33.000Z",
-      "priority": 39,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply",
-        "categories": [
-          "PRICE",
-          "SUPPLY",
-          "CHINA"
-        ],
-        "region": "China",
-        "regions": [
-          "China"
-        ],
-        "summary": "Copper Price Forecast: China’s Tight Supply Lifts Prices Before US CPI FXEmpire",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-09T09:49:58.698Z",
-      "updatedAt": "2026-11-09T09:49:58.698Z",
+      "queuedAt": "2026-12-09T12:48:36.588Z",
+      "updatedAt": "2026-12-09T12:48:36.588Z",
       "analyzedAt": null
     },
     {
@@ -2697,79 +2613,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-08T14:30:54.705Z",
       "updatedAt": "2026-12-08T14:30:54.705Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "0bd2b0bead8ec9004030ebee04a27a24890b9c2c2e4da0916914ede1042eea2c",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Copper price recovers some losses– Forecast today – 9-11-2026",
-      "summary": "Copper price recovers some losses– Forecast today – 9-11-2026 Economies.com",
-      "source": "Economies.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdVo3YjdPVjBxeGpza3FFNmJZOHJ5SkViS3JjLURZTDAxaE90STJBVTNNM0JWQWNoZ2ticjFNNFlTcVRUYkVJMEF1VXU1NTJ2dWZOX1g5b3dYcklLQ3pPSVNQSUFaYlJHUEJubnI4VlROZnZvbmFGQ25kYS1acWpaLVgtZVBFeHN2d0lsUzN3MVo0YkZ0dmh1OC13WnpUSHFabFpHRV9ZTDFzVnMtUHBELW13ZkFSVFBuajBhX3FLUWxsWC1Gd28yMUQ4VzZjam93cW5UUA?oc=5",
-      "publishedAt": "2026-11-09T05:21:00.000Z",
-      "priority": 38,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Copper price recovers some losses– Forecast today – 9-11-2026 Economies.com",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-09T09:49:58.698Z",
-      "updatedAt": "2026-11-09T09:49:58.698Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "2fbe042bd5a7d0d13a83d9b556fe47b6e2d2c0f6b0e0cb23e2ebb73af5a2368b",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "What Does Freeport’s Decision Say About the Future of US Copper Supply?",
-      "summary": "What Does Freeport’s Decision Say About the Future of US Copper Supply? The Assay",
-      "source": "The Assay",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONHlMNmQ1WVRVa1JQdXVxT0JaOFJPQ1BvV0tUVUJ1RENrTTFUcTJjcERzenRTNnJaRzl2dEdhRzE2VmxnSGZIdU00VndmVkpIWXhEWmdHV1ROVTVCYjNENEFkLUNWMlB4VXhXZE8zNVlaNFZXcUZUMTJsZ3FtSkh5UWNRYUlmbDNMdmxhZ3hkeEw4d1NnYU5oLUl0LTlDVkhCT2VMUFFjQQ?oc=5",
-      "publishedAt": "2026-11-09T04:35:13.000Z",
-      "priority": 38,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply",
-        "categories": [
-          "SUPPLY",
-          "LOGISTICS"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "What Does Freeport’s Decision Say About the Future of US Copper Supply? The Assay",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-09T09:49:58.698Z",
-      "updatedAt": "2026-11-09T09:49:58.698Z",
       "analyzedAt": null
     },
     {
@@ -5484,45 +5327,6 @@
       "analyzedAt": null
     },
     {
-      "id": "6aa2ef2988726516399c51af0ea881dc24523de43d0832aef6b68e65618560e2",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "AI발 구리 수요 확대...美, 광산부터 제련까지 공급망 확충",
-      "summary": "AI발 구리 수요 확대...美, 광산부터 제련까지 공급망 확충 www.ebn.co.kr",
-      "source": "www.ebn.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1TDhPYnpKdEtyb1ZxOXRtLUZTZWFubXpQNFVrRENLU2lMalhybzVWRkF3RkRCcXZ5b2RpUnRrWDNleDFkc0lYb1hTQjBieDNHckxtVzB6d2o2QVVxTzZmbTFJdW5IdXlU?oc=5",
-      "publishedAt": "2026-12-08T23:12:42.000Z",
-      "priority": 38,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Demand",
-        "categories": [
-          "SUPPLY",
-          "DEMAND",
-          "MINE",
-          "SMELTER"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "AI발 구리 수요 확대...美, 광산부터 제련까지 공급망 확충 www.ebn.co.kr",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-09T00:59:41.784Z",
-      "updatedAt": "2026-12-09T00:59:41.784Z",
-      "analyzedAt": null
-    },
-    {
       "id": "1d7cd8d22005eec0fe5fec1bc887de97aa4da0567ccc44c004d45e33fc6f3898",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -5556,6 +5360,48 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-09T00:59:41.784Z",
       "updatedAt": "2026-12-09T00:59:41.784Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "715b49517b87c931c2ca7e2bcade4c35a6b8d058dc50892f113fecdc91e16d8b",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Aruma Resources expands Tillex copper-silver strike to 360 metres in Canada",
+      "summary": "Aruma Resources expands Tillex copper-silver strike to 360 metres in Canada Proactive financial news",
+      "source": "Proactive financial news",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNG9YQmNMZ1lpU2RoeGNYdUVOeW9VMWhockRNa0JqaUxDSHA1YXI5TThEUllLdUl0dUlrZHRJRDBicGJZNk1OTXRRMGMzZDE4WmxicHdZeWdoVzU3Q3U0QXpCd3ZSRE5wWnhEVjRaeF81bVVxbXBtRTdseWhhNHNMVm1jWGpwR2VSNDlmcWJxSXVEb2lTaVF3QW1Ccm9uUUEyUW5jdl9ESHJLSHFEY3pBN29OLTl2YU1VckdRbFNjVm5KcURlRWl3a2U2UWxocWpWbFp0aDk5NEFFVDdNaFJn?oc=5",
+      "publishedAt": "2026-12-08T23:17:00.000Z",
+      "priority": 38,
+      "reasonForCodexReview": "Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Labor Disruption",
+        "categories": [
+          "STRIKE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Aruma Resources expands Tillex copper-silver strike to 360 metres in Canada Proactive financial news",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "strike"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk"
+        ],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-09T12:48:36.588Z",
+      "updatedAt": "2026-12-09T12:48:36.588Z",
       "analyzedAt": null
     },
     {
@@ -6130,27 +5976,28 @@
       "analyzedAt": null
     },
     {
-      "id": "8afb48beaa93bef697b02af151aee28ec3c6d668cf33145af6985e7682972fbb",
+      "id": "9ff24e7b07cb6b37b8799d23120a6a91939dc630e473c01041627242dd70681d",
       "commodity": "COPPER",
       "subCommodity": null,
-      "title": "Thieves steal 4 copper cathode plates from moving truck – Zambia",
-      "summary": "Thieves steal 4 copper cathode plates from moving truck – Zambia News Diggers!",
-      "source": "News Diggers!",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQWNCNHlmRi05YzNwazVfZXJJYmVMaV9vb2hjQzNCcmhqdktnVmpQUFFzNXJBRU1pMDJTNmVDTl9Rby1XN1JyY1poMjJCWlZKdms5bXMyZlhOYWRBQ2V5X3gwUEFtckM0OVNady0yTVJXU3hIc3R4bUNiaHNkTjNTbXRaaGFJVW1uWjBVX2dpQzZvdFJidGtqdzJB?oc=5",
-      "publishedAt": "2026-11-09T05:10:39.000Z",
+      "title": "Rio Tinto, Utah 구리 광산 수명 2041년까지 연장에 29억 달러 투자",
+      "summary": "Rio Tinto, Utah 구리 광산 수명 2041년까지 연장에 29억 달러 투자 Investing.com 한국어",
+      "source": "Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85eVJNelVHdWJOU3ZwUHhRbWt0M0JYX2NiZTg1OGQ5c3NkLUpOdjdMc19TM3duTVVsQ282S0k2N0ZvaHdfbFkyREJ6dk1KRXdDQmlnUmlmZk1ZTHJlYmJCbkozUTM2ZC1FMl9wZlI0YnY?oc=5",
+      "publishedAt": "2026-12-08T22:39:00.000Z",
       "priority": 36,
       "reasonForCodexReview": "Rule direction is unclear",
       "ruleAnalysis": {
         "importance": "MEDIUM",
         "marketImpact": "Unclear",
         "procurementImpact": "UNCLEAR",
-        "category": "General",
+        "category": "Mine",
         "categories": [
-          "COMPANY"
+          "MINE",
+          "FX"
         ],
         "region": "Unclear",
         "regions": [],
-        "summary": "Thieves steal 4 copper cathode plates from moving truck – Zambia News Diggers!",
+        "summary": "Rio Tinto, Utah 구리 광산 수명 2041년까지 연장에 29억 달러 투자 Investing.com 한국어",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
@@ -6161,8 +6008,8 @@
       },
       "codexAnalysis": null,
       "codexStatus": "PENDING",
-      "queuedAt": "2026-11-09T09:49:58.698Z",
-      "updatedAt": "2026-11-09T09:49:58.698Z",
+      "queuedAt": "2026-12-09T00:59:41.784Z",
+      "updatedAt": "2026-12-09T12:48:36.588Z",
       "analyzedAt": null
     },
     {
@@ -7771,6 +7618,42 @@
       "analyzedAt": null
     },
     {
+      "id": "37c3c3601c69a22c2b645faaa7a731c2c0d2f28fe1dac2cc743c0d2f53013e6f",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply",
+      "summary": "Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply WSJ",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY1hyMWxTNHBhRVJSRDJMbjBjdUIydEVxd3hPV2pWdUlidFpLa3k3bnlFczZYY3dXcWRmNEJpbHVmWjY0WElFOXlEZkFFUE9HaHYxazZWLU5xMG45R2Ffem13Yi14cTN6eEwxNHBXUUtEaDdObEFkNEhGdlE2Ty1Tb1N5U29qTXpWcGhCNzBTeWtndE5pOGFTdlNOVUk3NHc?oc=5",
+      "publishedAt": "2026-12-09T04:29:00.000Z",
+      "priority": 36,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply",
+        "categories": [
+          "SUPPLY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply WSJ",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-09T12:48:36.588Z",
+      "updatedAt": "2026-12-09T12:48:36.588Z",
+      "analyzedAt": null
+    },
+    {
       "id": "dd04f5e641420c6817166f5349d438ecee5f175151099f75dbb6778df262196e",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -7913,47 +7796,6 @@
           "China"
         ],
         "summary": "China's copper concentrate imports slump 11% in October as smelter woes deepen TradingView",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-10T11:15:21.231Z",
-      "updatedAt": "2026-11-10T11:15:21.231Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "91bc7505b722f25478f294d545492be4e0e7fd37ab347abb43dcfde48f411625",
-      "commodity": "TIN",
-      "subCommodity": null,
-      "title": "Tin demand tested by record prices",
-      "summary": "Global refined tin use is expected to fall 2.2% in 2026, as a slowdown in China’s solar market, continued macroeconomic weakness and financial pressures associated with record-high tin prices weigh on demand. The International Tin Association (ITA)’s latest Tin Use Study 2026 report, released on Friday 06 November, estimates that refined tin use unexpectedly fell […] The post Tin demand tested by record prices appeared first on International Tin Association.",
-      "source": "Freddie Mitchell",
-      "url": "https://www.internationaltin.org/tin-demand-tested-by-record-prices",
-      "publishedAt": "2026-11-09T11:51:25.000Z",
-      "priority": 35,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Demand",
-        "categories": [
-          "PRICE",
-          "DEMAND",
-          "LOGISTICS",
-          "CHINA"
-        ],
-        "region": "China",
-        "regions": [
-          "China"
-        ],
-        "summary": "Global refined tin use is expected to fall 2.2% in 2026, as a slowdown in China’s solar market, continued macroeconomic weakness and financial pressures associated with record-high tin prices weigh on demand. The International Tin Association (ITA)’s latest Tin Use Study 2026 report, released on Friday 06 November, estimates that refined tin use unexpectedly fell […] The post Tin demand tested by record prices appeared first on International Tin Association.",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
@@ -9680,6 +9522,45 @@
       "analyzedAt": null
     },
     {
+      "id": "6aa2ef2988726516399c51af0ea881dc24523de43d0832aef6b68e65618560e2",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "AI발 구리 수요 확대...美, 광산부터 제련까지 공급망 확충",
+      "summary": "AI발 구리 수요 확대...美, 광산부터 제련까지 공급망 확충 www.ebn.co.kr",
+      "source": "www.ebn.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1TDhPYnpKdEtyb1ZxOXRtLUZTZWFubXpQNFVrRENLU2lMalhybzVWRkF3RkRCcXZ5b2RpUnRrWDNleDFkc0lYb1hTQjBieDNHckxtVzB6d2o2QVVxTzZmbTFJdW5IdXlU?oc=5",
+      "publishedAt": "2026-12-08T23:12:42.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Demand",
+        "categories": [
+          "SUPPLY",
+          "DEMAND",
+          "MINE",
+          "SMELTER"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "AI발 구리 수요 확대...美, 광산부터 제련까지 공급망 확충 www.ebn.co.kr",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-09T00:59:41.784Z",
+      "updatedAt": "2026-12-09T12:48:36.588Z",
+      "analyzedAt": null
+    },
+    {
       "id": "3b47ebb60b352f7ac9f6f3293a47038079a8ff031c211a063c1f436a442421f2",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -9714,116 +9595,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-07T13:31:19.711Z",
       "updatedAt": "2026-12-08T03:12:36.139Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "08aed1416571949740a08afaa94673ed8599b4a9be775f567871c83470e5c2f8",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "삼성증권, 금·은·구리 가격 상승·하락에 투자하는 ETN 6종 상장",
-      "summary": "삼성증권, 금·은·구리 가격 상승·하락에 투자하는 ETN 6종 상장 디지털데일리",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WSUFocXhRb212bXVMZXkzS25HTU8wNE1HbnFpVWVYYWgxazhfS2NoR3oxZUhVOXcwZ2RxdUp5Z2JuUXg5LTc5cjNzbzBhdmY3NTZoOFBhR2E3S0x6cHJzNXpB?oc=5",
-      "publishedAt": "2026-11-09T01:57:52.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "삼성증권, 금·은·구리 가격 상승·하락에 투자하는 ETN 6종 상장 디지털데일리",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-09T01:59:53.297Z",
-      "updatedAt": "2026-11-09T01:59:53.297Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "9d702011bf92a6e53da1cd3d6dd3d02b63f39b2fe4bb0f76c51f9a1740faab31",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Uzbekistan targets 500,000 tons of copper production by 2030",
-      "summary": "Uzbekistan targets 500,000 tons of copper production by 2030 Trend News Agency",
-      "source": "Trend News Agency",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wN1gxOWNETFU5aWJRUGk1MUE3YkdOaVZkVTVIQXhRSlozY0R5Q0k2cWNsZzcxdlZQZGl3SFFmWlc2Q2NaMXphN1U3b190RDFSTkR5YWxvQUtaS0dWbnpR?oc=5",
-      "publishedAt": "2026-11-09T07:16:49.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Production",
-        "categories": [
-          "PRODUCTION"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Uzbekistan targets 500,000 tons of copper production by 2030 Trend News Agency",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-09T09:49:58.698Z",
-      "updatedAt": "2026-11-09T09:49:58.698Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "fa5c5ab14da9a17828e9d90a661fe95352640f85c53ee45f783810bd49ff4b32",
-      "commodity": "TIN",
-      "subCommodity": null,
-      "title": "Tin Prices Stay Elevated as Electronics Demand Meets Concentrate Supply Risk",
-      "summary": "Tin Prices Stay Elevated as Electronics Demand Meets Concentrate Supply Risk kalkine.ca",
-      "source": "kalkine.ca",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNejlLV1lRTF9wUkFjRVl3UzVGTXowUUNlZnJVSWF0VE83UHh0T1AtR3RZeHVOd19INGZ3TkFEM0J4U0JDRlFlelV0VU14cVppT0ZNbWZQU056dFcwTTJ3OXczZmtlWTJqQnZnb1FlQ1o3T0NqNXNyaTFuaEZtU21WTVE2NHNIYVNCdXF5dENxaU95Y25faGVPc1dud2E5LUNrRy1hTnY3cnJvdVBhUkZTTzUwYw?oc=5",
-      "publishedAt": "2026-11-09T05:51:00.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Demand",
-        "categories": [
-          "PRICE",
-          "SUPPLY",
-          "DEMAND"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Tin Prices Stay Elevated as Electronics Demand Meets Concentrate Supply Risk kalkine.ca",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-09T09:49:58.698Z",
-      "updatedAt": "2026-11-09T09:49:58.698Z",
       "analyzedAt": null
     },
     {
@@ -18601,6 +18372,225 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-05T23:17:11.705Z",
       "updatedAt": "2026-12-05T23:17:11.705Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "441ca472c06cadc23d06904c3ee2889f703f15d79b447ebeaad49b4ad6565936",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Copper Rises as Market Eyes Demand Signals From Fed Meeting",
+      "summary": "Copper Rises as Market Eyes Demand Signals From Fed Meeting Bloomberg.com",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVVGNXJ5ajZTU2tRLXNHczJCUGpTVW5mazVtYUxETFluTk01N2x1Q0JIVFhISlp6ak8wRFRiN1M3TGtuRjdUczhvWjZfaGdBTUFHRDVGVmFCMDdaMFBvN0xZQTBHZ2JEeHFHYVdpZXdNOTdpcGIyUk8wSFp3LWhneWV1SkxnWk00dFNTYndINUdHLWNKWE1GYV9aUTdEU3VuUzB3UW9xaHlWdEtZWE5B?oc=5",
+      "publishedAt": "2026-12-09T10:23:48.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Demand",
+        "categories": [
+          "DEMAND"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper Rises as Market Eyes Demand Signals From Fed Meeting Bloomberg.com",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-09T12:48:36.588Z",
+      "updatedAt": "2026-12-09T12:48:36.588Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "f12ffc438c0e396001c95b568ac162c356fca368f13484a7bbc397c6284e521d",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Canadian copper miner Capstone resumes full production at Pinto Valley",
+      "summary": "Canadian copper miner Capstone resumes full production at Pinto Valley Mining Weekly",
+      "source": "Mining Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQjQwWS14OXB0enB5UnpGWFhaQ1RHWG42RmsyWHJWbUpqcE9xQ2cwN2pscU1QZ0x1SllWdDMzc0JWc1BHdnFRc1ZsbkRQVUJYdDBBZ1lhVnpHU3dFUEJNa1poLTJJWHYyTERDY1RaUzRZZ3puekg3UWFUWkZ0MWNIT2h1YV8zN2Q5bmZLdk9Nb0M2UW5TbUFaVVE0aEYycWYyQXpaUU5vQ1Y4RWZxZVZwdDRfbjlVRUZyN3c?oc=5",
+      "publishedAt": "2026-12-09T08:54:00.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Production",
+        "categories": [
+          "MINE",
+          "PRODUCTION"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Canadian copper miner Capstone resumes full production at Pinto Valley Mining Weekly",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-09T12:48:36.588Z",
+      "updatedAt": "2026-12-09T12:48:36.588Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "3b17e0936405db095ace972421e9bc0890662b42ddc94732a273b6e4d5bd431a",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Top Copper Strip Manufacturers for Global Export: Why Mill-Direct Custom Slitting and MTC Matter",
+      "summary": "Top Copper Strip Manufacturers for Global Export: Why Mill-Direct Custom Slitting and MTC Matter EIN News",
+      "source": "EIN News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObE9QVEY4b1FIR0pDdVJVOUQ1d2NWYXdUTUowdnIybEdXRmk0Zk5Gc1MtTEhraG9rMVZENHpfQVM1T1NfNEVhUkNnSDh3N2F3N1lUNVJhd1ZqU0lXVHJITFFWR2hxcWdBSDQ1Zzh2TXYzYkVIR0RUSnh1T19zNDZPN0Y0SG1oVE5fbnJyU1dfZmhWVFlKZ2VMX3FQVWRjSHlybS1LOHU1YkxHa1V4YUJJbHlfVG5nMTI1Ri1sbEE5eVprRUhERTEwdThCMEJyaWN1b0hF?oc=5",
+      "publishedAt": "2026-12-09T08:46:00.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "LOGISTICS",
+          "EXPORT"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Top Copper Strip Manufacturers for Global Export: Why Mill-Direct Custom Slitting and MTC Matter EIN News",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-09T12:48:36.588Z",
+      "updatedAt": "2026-12-09T12:48:36.588Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "b2008cc9b034357a6c10782a3e7939c42fbe1184086dc218cb3636a9956cc00c",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Copper Kings girls open with big win over Red Devils",
+      "summary": "Copper Kings girls open with big win over Red Devils The Mining Gazette",
+      "source": "The Mining Gazette",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQnoyT1A5cHJob21HUjBzSG1RZ2ZVSHZkaVItSGVLaHRyWnV0NktDY251V2hZVGFGWmVWOF9YZ1hrTU9ENkI1ZS1zTXpJbWpKdWJkVTdrMGUyeUhjOUxiNUVUSDBfdFd5bW1YbmtUNXk5TWJrM1Q5dVNtQUtFWmMyOWVQaldNdlFLVEVUWXdoaVI3ajlSckxOSjdBenBjd0kzSFVMZU5ieWh4bVZnVGtUeA?oc=5",
+      "publishedAt": "2026-12-09T06:55:42.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper Kings girls open with big win over Red Devils The Mining Gazette",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-09T12:48:36.588Z",
+      "updatedAt": "2026-12-09T12:48:36.588Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "ee417e9e6cce95e3e1e35872d1743307cfe0277c19d6eecbf219ce8991d29a39",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "리오 틴토, 유타 구리 광산 2041년까지 29억 달러 규모 확장 계획 발표",
+      "summary": "리오 틴토, 유타 구리 광산 2041년까지 29억 달러 규모 확장 계획 발표 TradingView",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BclF0OE9PRTlyaDVYcXM2cVBCQ1NZNWVRYThuaUJYZjRzaHNrRFVOaXMxUVdoTW95OUswYmVvWVFyRUs1U2Nyd1pJOUVoWExKZG9nWFpsSnBxUG8tTVFicndyUmlFZFBzZ3o5ak1DUUNnaDhzeHlv?oc=5",
+      "publishedAt": "2026-12-09T00:03:46.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE",
+          "FX"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "리오 틴토, 유타 구리 광산 2041년까지 29억 달러 규모 확장 계획 발표 TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-09T12:48:36.588Z",
+      "updatedAt": "2026-12-09T12:48:36.588Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "6803204985ac86d4959ce2871d4ea8375ac1b6b08aca9e45a695164b08388932",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "LME aluminium cash bid slips $11.50 as cancelled warrants jump 46.75%",
+      "summary": "LME aluminium cash bid slips $11.50 as cancelled warrants jump 46.75% AL Circle",
+      "source": "AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRmJzVk9JcktEeW9NemVBRkM2S0NOMXpnUGFRX21CX2pWeHdlc1pLUU4zX3lYUzNZOVJVLUlRanhyTTZaTWhwZnVVZDhjNGMxaWlvb29hRzZSeU1wMk1COXBQS0RscXNsc3JEdmpJbUJpU3loNXc5NkZjQVpqb1VBeDdPQVZLRDVwYWl0T0tOVlgwSjA3Skg1cHpOc1ZxUzlaSktXRDdVUQ?oc=5",
+      "publishedAt": "2026-12-09T05:10:07.000Z",
+      "priority": 32,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "LME aluminium cash bid slips $11.50 as cancelled warrants jump 46.75% AL Circle",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-09T12:48:36.588Z",
+      "updatedAt": "2026-12-09T12:48:36.588Z",
       "analyzedAt": null
     }
   ]
