@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:30:54.705Z",
+  "generatedAt": "2026-12-09T00:59:41.784Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -65,26 +65,6 @@
       "codexStatus": "PENDING",
       "source": "LinkedIn",
       "publishedAt": "2026-12-08T11:39:26.000Z"
-    },
-    {
-      "id": "0227ecac992dc698416c001ce5f76aff0f5fee19d60095435a3745ebf3f60d9b",
-      "commodity": "ALUMINUM",
-      "importance": "HIGH",
-      "title": "Aluminium Ice Scoop Beaumont 24oz - Large Capacity, Durable, For Kitchen, Bar, Party, Wedding Scoops For Food",
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "umlconnector.com",
-      "publishedAt": "2026-11-08T23:12:15.000Z"
-    },
-    {
-      "id": "5831c22b01605eaaa5e46f62c6d25d8c5f59c5acdba61d9cbe7a884d61dad4f1",
-      "commodity": "COPPER",
-      "importance": "HIGH",
-      "title": "[구리 가격] 중국 재고 24% 급감…양산항 프리미엄 217.50달러 사상 최고",
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "산업일보",
-      "publishedAt": "2026-11-08T22:44:16.000Z"
     },
     {
       "id": "14db255f659c7dd2a990b3f04c4fd4d5b9bc2903a194b733ec22748ef0c2b988",
@@ -225,6 +205,26 @@
       "codexStatus": "PENDING",
       "source": "MiningMX",
       "publishedAt": "2026-12-08T10:19:19.000Z"
+    },
+    {
+      "id": "6816a88db0103116adf93385b1c7b3b8a808ad72184d77d0c28ba01c82bed8b6",
+      "commodity": "ALUMINUM",
+      "importance": "HIGH",
+      "title": "[글로벌 리스크 예측] 캐나다산 알루미늄 40~50% 관세 유지 확률 45%…하루 새 8%p 하락",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "코인리더스",
+      "publishedAt": "2026-12-08T23:05:56.000Z"
+    },
+    {
+      "id": "3837793390a34faa9c3120e985806d930d89e53d7d15d78c019cbe3fe9ed3f43",
+      "commodity": "ALUMINUM",
+      "importance": "HIGH",
+      "title": "US Midwest Aluminium Premium Plunges 11% as LME Backwardation Forces Destocking, Tariff Relief Looms",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "ChemAnalyst",
+      "publishedAt": "2026-12-08T19:28:57.000Z"
     },
     {
       "id": "7e1a12214c4a5fbf00d404af06f5d95d420fbcde190c27f0e0a0ec6c5665539b",
@@ -547,6 +547,46 @@
       "publishedAt": "2026-12-08T12:08:13.000Z"
     },
     {
+      "id": "a00779295575db247455866cd282f28033291b8662d75aae3314ae4e9d8bec23",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Rio Tinto plans $2.9 billion extension of Utah copper mine through 2041",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "StreetInsider",
+      "publishedAt": "2026-12-09T00:24:18.000Z"
+    },
+    {
+      "id": "2ba0de4f8f3dd49b8fa7aafaf708914c1582319e9fef0bfbdf15f0fd27a153fa",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Rio Tinto Invests $2.9 Billion To Extend Life Of Kennecott Copper Mine",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "TradingView",
+      "publishedAt": "2026-12-08T23:35:40.000Z"
+    },
+    {
+      "id": "706d3abec221fb60606cdbd69b18efdaffc3945b4e05d2438084c902e9e5b8d6",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Rio Tinto invests $2.9B in Kennecott copper mine",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "TradingView",
+      "publishedAt": "2026-12-08T22:45:36.000Z"
+    },
+    {
+      "id": "9ff24e7b07cb6b37b8799d23120a6a91939dc630e473c01041627242dd70681d",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Rio Tinto, 유타 구리 광산에 29억 달러 투자…운영 기간 2041년까지 연장",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Investing.com 한국어",
+      "publishedAt": "2026-12-08T22:39:00.000Z"
+    },
+    {
       "id": "635022fd7f2f35fe577e93768bbac0be5e4fe443029227b7e64ef576c3343592",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -655,16 +695,6 @@
       "codexStatus": "PENDING",
       "source": "FXEmpire",
       "publishedAt": "2026-12-08T08:40:24.000Z"
-    },
-    {
-      "id": "20bffc51165907f91df0a8107774446f5c1d86d8fe771cfca806c7c783db8d66",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "원자재 거래업체 트라피구라, 中 구리 공급난에 물량 확보전…현물 프리미엄 사상 최고",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "더구루",
-      "publishedAt": "2026-11-09T00:08:20.000Z"
     },
     {
       "id": "0bd2b0bead8ec9004030ebee04a27a24890b9c2c2e4da0916914ede1042eea2c",
@@ -1415,6 +1445,26 @@
       "codexStatus": "PENDING",
       "source": "The Business Journals",
       "publishedAt": "2026-12-07T21:40:00.000Z"
+    },
+    {
+      "id": "6aa2ef2988726516399c51af0ea881dc24523de43d0832aef6b68e65618560e2",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "AI발 구리 수요 확대...美, 광산부터 제련까지 공급망 확충",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "www.ebn.co.kr",
+      "publishedAt": "2026-12-08T23:12:42.000Z"
+    },
+    {
+      "id": "1d7cd8d22005eec0fe5fec1bc887de97aa4da0567ccc44c004d45e33fc6f3898",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "US Courts Owner of Canada’s Last Copper Smelter",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "the deep dive",
+      "publishedAt": "2026-12-08T19:35:08.000Z"
     },
     {
       "id": "a8a041e619e9d503b711d3cbe49078a9cbe67200043b686603d864baf692fa55",
@@ -2517,26 +2567,6 @@
       "publishedAt": "2026-12-07T08:56:50.000Z"
     },
     {
-      "id": "3d9e1cd0ca7e8bd229ee8c7f3cfbb31af48b5e79c42427e6372692cbc968e2e4",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Bill that would help Copper World mine faces key Senate vote",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Arizona Daily Star",
-      "publishedAt": "2026-11-08T16:24:00.000Z"
-    },
-    {
-      "id": "a368b632a27c5406c167f64f52e4dce90901d82e68bf77c84bc03f81d68af3f7",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Long road to production for nation’s next copper miner",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Michael West Media",
-      "publishedAt": "2026-11-08T19:13:40.000Z"
-    },
-    {
       "id": "08aed1416571949740a08afaa94673ed8599b4a9be775f567871c83470e5c2f8",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -2545,16 +2575,6 @@
       "codexStatus": "PENDING",
       "source": "디지털데일리",
       "publishedAt": "2026-11-09T01:57:52.000Z"
-    },
-    {
-      "id": "3895d48ead51786dbb0761555e1afafe40739c7eed00cf9f8c7b5db7607ab602",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "11월 알루미늄판 가격 톤당 38만원 인하",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "철강금속신문",
-      "publishedAt": "2026-11-08T23:39:51.000Z"
     },
     {
       "id": "9d702011bf92a6e53da1cd3d6dd3d02b63f39b2fe4bb0f76c51f9a1740faab31",
@@ -4985,26 +5005,6 @@
       "codexStatus": "PENDING",
       "source": "Українські Національні Новини (УНН)",
       "publishedAt": "2026-12-05T20:53:20.000Z"
-    },
-    {
-      "id": "7dc304991b14edd60bdfdee7b8e17a0dad06abdae232d6f28073cb10bb0330d6",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "투자자들이 스틸 다이내믹스(STLD)의 호실적과 알루미늄 생산 확대에 어떻게 반응할까",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Simply Wall St",
-      "publishedAt": "2026-12-05T18:08:55.000Z"
-    },
-    {
-      "id": "86658f6163831aaf69a847cc2ce53c404a19ee8a7c63d771f896a79d504a6279",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Foreign nationals killed in hostage rescue operation at Pakistan gold and copper mine",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Ynetnews",
-      "publishedAt": "2026-12-05T14:55:00.000Z"
     }
   ]
 }
