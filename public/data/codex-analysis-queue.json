@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:48:36.588Z",
+  "generatedAt": "2026-12-10T04:10:45.750Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -267,16 +267,6 @@
       "publishedAt": "2026-11-27T21:35:06.000Z"
     },
     {
-      "id": "8283d8fa186e6e6cce960197bff6565480bbd5e1d22a8f5cf89bc504c6a38327",
-      "commodity": "COPPER",
-      "importance": "HIGH",
-      "title": "Barlow’s Research Roundup: Copper mining stocks are undervalued after sector rout, says Scotiabank analyst",
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "The Globe and Mail",
-      "publishedAt": "2026-11-09T13:12:43.000Z"
-    },
-    {
       "id": "f2ab6523326bb9ef6876a19c33e7e11ff08eb5052a5d35dca5aafe866b3de114",
       "commodity": "COPPER",
       "importance": "HIGH",
@@ -347,14 +337,14 @@
       "publishedAt": "2026-12-02T20:56:40.000Z"
     },
     {
-      "id": "028e7b3c1d05166b66c8e06d58c7217e7cc10612ba3bcefd9174eaed6dbbbf86",
-      "commodity": "TIN",
-      "importance": "MEDIUM",
-      "title": "Alphamin strikes deal to supply new US smelter with Bisie tin",
-      "reasonForCodexReview": "Material event taxonomy; High-impact event requires evidence review",
+      "id": "92d6d91cb1eeac3f72410c95bb21aafa4c16d468a3c9b284723c432030666bce",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "US Refined Copper Imports Surge to Record Levels Ahead of Pending Tariff Decision",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
       "codexStatus": "PENDING",
-      "source": "MiningMX",
-      "publishedAt": "2026-11-09T17:37:11.000Z"
+      "source": "energynews.pro",
+      "publishedAt": "2026-12-09T20:31:49.000Z"
     },
     {
       "id": "ec4ec024af135bd94301c99b0cb01df34e4df1e705166c726520412eaaef4e71",
@@ -507,6 +497,16 @@
       "publishedAt": "2026-12-07T08:33:23.000Z"
     },
     {
+      "id": "588c5a5bb192ef222394f9112ea3c628044374cc8acf65188e00d10f60caf7b2",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Chile regulator probes worker death at Glencore copper smelter",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "marketscreener.com",
+      "publishedAt": "2026-12-10T00:41:30.000Z"
+    },
+    {
       "id": "8314652d25949a69691257e17b587d507099b02933a16681f371cf40402e49a2",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -575,6 +575,16 @@
       "codexStatus": "PENDING",
       "source": "IDNFinancials",
       "publishedAt": "2026-12-09T09:40:00.000Z"
+    },
+    {
+      "id": "0ed25a4966aebc4e2443e2506da0ed956530dc3b4dfd548add3bfc2a2cc30b3a",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Rio Tinto invests $2.9B in Kennecott Copper Mine, extending operations to 2041",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "KSL",
+      "publishedAt": "2026-12-10T04:03:00.000Z"
     },
     {
       "id": "e92828c426b92101f43097b581ff38bdb897b39bb5199032445307ec239262d9",
@@ -675,16 +685,6 @@
       "codexStatus": "PENDING",
       "source": "FXEmpire",
       "publishedAt": "2026-12-08T08:40:24.000Z"
-    },
-    {
-      "id": "07eb263f703ad5bfe390f9f62677d5a8bebfbf0e05d035b10d684d1162d43064",
-      "commodity": "TIN",
-      "importance": "MEDIUM",
-      "title": "Alphamin Allocates Bisie Tin Concentrate to New US Smelter - News and Statistics",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "IndexBox",
-      "publishedAt": "2026-11-09T15:30:51.000Z"
     },
     {
       "id": "55f1a7d646cc38485647b03e3a4871ce73d4131453bf05a5a18183b4b2f8294a",
@@ -1427,14 +1427,24 @@
       "publishedAt": "2026-12-08T23:17:00.000Z"
     },
     {
-      "id": "a8a041e619e9d503b711d3cbe49078a9cbe67200043b686603d864baf692fa55",
+      "id": "588d8eb0b8e0a6fa234ddb9ed1bb8ef39ded10ac68ff008413bd008b23dbd69a",
       "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "BHP, Gomount Holdings ink copper supply deal at CIIE",
+      "title": "Ivanhoe Mines’ second Congo copper mine: project and risk notes for engineers",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "China Daily",
-      "publishedAt": "2026-11-10T03:00:39.000Z"
+      "source": "Geomechanics.io",
+      "publishedAt": "2026-12-10T00:01:29.000Z"
+    },
+    {
+      "id": "379f2912dc5eb331a116c4d07ad8375cfec4a70eba62a1bd9ad4b93b3c9e7a7d",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper price gives up gains after Fed hikes: project pipeline lens for mine planners",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Geomechanics.io",
+      "publishedAt": "2026-12-10T00:00:56.000Z"
     },
     {
       "id": "6ec2026d3b1f036abb753f5f26cb2bb04ff64ee66cb50128fcca8ab4dcb5bd72",
@@ -1585,16 +1595,6 @@
       "codexStatus": "PENDING",
       "source": "Investing.com 한국어",
       "publishedAt": "2026-12-08T22:39:00.000Z"
-    },
-    {
-      "id": "813dd81217bfd1912f39828bf307ca30ccce5d838626fcf9609731f38f1a91fe",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Rio Tinto approves US$144 million investment to advance Resolution Copper project",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Global Mining Review",
-      "publishedAt": "2026-11-09T15:08:21.000Z"
     },
     {
       "id": "276b0e311f13b836c7a04ba8ea5ba74fb8a7dcd57896de0edadd3257e93697ad",
@@ -2037,26 +2037,6 @@
       "publishedAt": "2026-12-09T04:29:00.000Z"
     },
     {
-      "id": "dd04f5e641420c6817166f5349d438ecee5f175151099f75dbb6778df262196e",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Montero Licenses BHP Historical Exploration Data for the Avispa Copper-Molybdenum Project, Chile",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "TMX Newsfile",
-      "publishedAt": "2026-11-09T19:40:00.000Z"
-    },
-    {
-      "id": "93862e5d2280e279846e81bd9cc4a795e38bb3abee78a0fe2cd6f028ec9aacd3",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Fund sellers, China buyers squeeze copper's tariff trade: Andy Home",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "TradingView",
-      "publishedAt": "2026-11-09T23:00:00.000Z"
-    },
-    {
       "id": "d923d626e39716b4c3421cc77f838c6c7d3f06d2aaa9ded16ca61cfa919d4268",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -2065,16 +2045,6 @@
       "codexStatus": "PENDING",
       "source": "IndexBox",
       "publishedAt": "2026-11-10T10:51:35.000Z"
-    },
-    {
-      "id": "602b99d834169a81adb235d1761203585d5ec34d11a2fea09d687317559a3e62",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "China's copper concentrate imports slump 11% in October as smelter woes deepen",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "TradingView",
-      "publishedAt": "2026-11-10T03:40:00.000Z"
     },
     {
       "id": "6d3feaa02f3ba53862f0ee76819bcab9f3ed435c19ad4e60d34e9fad354014fb",
@@ -2517,14 +2487,34 @@
       "publishedAt": "2026-12-04T15:51:52.000Z"
     },
     {
-      "id": "6aa2ef2988726516399c51af0ea881dc24523de43d0832aef6b68e65618560e2",
-      "commodity": "COPPER",
+      "id": "fe1efb272393c3038001cfba85f24ec0d000fe2d091c5c9be815e05df84440d5",
+      "commodity": "ALUMINUM",
       "importance": "MEDIUM",
-      "title": "AI발 구리 수요 확대...美, 광산부터 제련까지 공급망 확충",
+      "title": "Morgan Stanley Adjusts Aluminum Corporation of China's Price Target to HK$8.70",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "www.ebn.co.kr",
-      "publishedAt": "2026-12-08T23:12:42.000Z"
+      "source": "www.marketscreener.com",
+      "publishedAt": "2026-12-10T03:00:25.000Z"
+    },
+    {
+      "id": "6400c59494e1d0564881c72e537616c56e73bf09945c697121cb1dfe2bbd35b0",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "Morgan Stanley Adjusts Aluminum Corporation of China's Price Target to 9.20 Yuan",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "www.marketscreener.com",
+      "publishedAt": "2026-12-10T02:40:08.000Z"
+    },
+    {
+      "id": "d8bda1a5dcb91c3aa9a92420c8abb98dbf1b09fe0d2b9748a2552c096e2bccc9",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Glencore speeds up US$1.8bn Peru copper bet",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "BNamericas",
+      "publishedAt": "2026-12-09T22:37:05.000Z"
     },
     {
       "id": "3b47ebb60b352f7ac9f6f3293a47038079a8ff031c211a063c1f436a442421f2",
@@ -4947,16 +4937,6 @@
       "publishedAt": "2026-12-05T20:53:20.000Z"
     },
     {
-      "id": "441ca472c06cadc23d06904c3ee2889f703f15d79b447ebeaad49b4ad6565936",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Copper Rises as Market Eyes Demand Signals From Fed Meeting",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Bloomberg.com",
-      "publishedAt": "2026-12-09T10:23:48.000Z"
-    },
-    {
       "id": "f12ffc438c0e396001c95b568ac162c356fca368f13484a7bbc397c6284e521d",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -4977,16 +4957,6 @@
       "publishedAt": "2026-12-09T08:46:00.000Z"
     },
     {
-      "id": "b2008cc9b034357a6c10782a3e7939c42fbe1184086dc218cb3636a9956cc00c",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Copper Kings girls open with big win over Red Devils",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "The Mining Gazette",
-      "publishedAt": "2026-12-09T06:55:42.000Z"
-    },
-    {
       "id": "ee417e9e6cce95e3e1e35872d1743307cfe0277c19d6eecbf219ce8991d29a39",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -4997,14 +4967,44 @@
       "publishedAt": "2026-12-09T00:03:46.000Z"
     },
     {
-      "id": "6803204985ac86d4959ce2871d4ea8375ac1b6b08aca9e45a695164b08388932",
-      "commodity": "ALUMINUM",
+      "id": "91f5697c618855beb95ad5550e14073b691d76759ce86477273cb67d875a1070",
+      "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "LME aluminium cash bid slips $11.50 as cancelled warrants jump 46.75%",
+      "title": "Atalaya Mining Copper (LSE:ATYM) Stock Still Looks Below Fair Value",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "AL Circle",
-      "publishedAt": "2026-12-09T05:10:07.000Z"
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-10T00:19:00.000Z"
+    },
+    {
+      "id": "5738913bb146caf8b3f89bc507c9dffd785cd819e2f3207dead4d88ded9b59eb",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Hudbay’s Copper World project: early works and schedule notes for mine planners",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Geomechanics.io",
+      "publishedAt": "2026-12-10T00:08:03.000Z"
+    },
+    {
+      "id": "69197d2685ba9777171093735535542cf1c6483d6ba9f0f32844f5f7f718b81f",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Hudbay’s $2bn Copper World mine: schedule, water and cost risks for engineers",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Geomechanics.io",
+      "publishedAt": "2026-12-10T00:02:44.000Z"
+    },
+    {
+      "id": "010cb76ff9b3419046e2219ed12fff7c4a696c60e38d3d0e63bf5871d5f149eb",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "[중국 특징주] 中 광산 업체 JCHX, 4800억 규모 인니 구리광산 채굴 인프라 수주",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "뉴스핌",
+      "publishedAt": "2026-12-09T23:24:00.000Z"
     }
   ]
 }
