@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T23:49:28.776Z",
+  "generatedAt": "2026-12-14T14:11:19.384Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -65,16 +65,6 @@
       "codexStatus": "PENDING",
       "source": "LinkedIn",
       "publishedAt": "2026-12-08T11:39:26.000Z"
-    },
-    {
-      "id": "c181f1d0d185559a58597bd80c147aeac7a29ac27ae4ed7d6abc551fb21b07de",
-      "commodity": "COPPER",
-      "importance": "HIGH",
-      "title": "Copper Market Liquidity Crisis Looms as Two Investment Banks Diverge Sharply on 2027 Price Outlook",
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "NAI500",
-      "publishedAt": "2026-11-14T08:49:46.000Z"
     },
     {
       "id": "c8c0e5167835c0bdbb16917ec019be96fc8bd60fc3967696b3a3fb153bd80278",
@@ -267,6 +257,16 @@
       "publishedAt": "2026-11-27T21:35:06.000Z"
     },
     {
+      "id": "ab51f37991c59ccee0a2bbd2a3dfa24f6ed2182d7c777b5691455f23510e1b3c",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "중국 구리 제련소, 제련수수료 마이너스 지속에 10% 감산 제안 - 뉴스 및 통계",
+      "reasonForCodexReview": "High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "IndexBox",
+      "publishedAt": "2026-12-14T10:50:29.000Z"
+    },
+    {
       "id": "f0e11cf359fd2ce0c6305b64ff9efcc300bde9f8d3ec6a95aa15898d9017ad11",
       "commodity": "ALUMINUM",
       "importance": "HIGH",
@@ -345,6 +345,16 @@
       "codexStatus": "PENDING",
       "source": "코인리더스",
       "publishedAt": "2026-12-10T10:04:57.000Z"
+    },
+    {
+      "id": "6bfdbe84d7320a5f62d64b6c91ca354b2822a16c47ae4f2fb35c6df7e93ae0a6",
+      "commodity": "ALUMINUM",
+      "importance": "HIGH",
+      "title": "[글로벌 리스크 예측] 알루미늄 50% 관세 유지 48%…하루 새 4%p 밀렸다",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "코인리더스",
+      "publishedAt": "2026-12-14T04:04:46.000Z"
     },
     {
       "id": "b2400a2d8eb0e124b6121814f477e0e92992ce63557ba17e646f3b8469c70a14",
@@ -595,6 +605,16 @@
       "codexStatus": "PENDING",
       "source": "KSL",
       "publishedAt": "2026-12-10T04:03:00.000Z"
+    },
+    {
+      "id": "196461dc710278d8ad2888445f8aee869ee54500bffa071d209791386c61fde2",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Wells Fargo, 구리 공급 증가 전망에 Freeport-McMoRan 투자의견 하향",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Investing.com 한국어",
+      "publishedAt": "2026-12-14T11:21:00.000Z"
     },
     {
       "id": "e92828c426b92101f43097b581ff38bdb897b39bb5199032445307ec239262d9",
@@ -1827,6 +1847,16 @@
       "publishedAt": "2026-12-13T04:45:00.000Z"
     },
     {
+      "id": "80f08ec0a59a0d133e9d244fe2debe01cb490929f88211a6ac6665f9e19492c0",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "Wells Fargo, 알루미늄 전망에 Kaiser Aluminum 투자의견 상향",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Investing.com 한국어",
+      "publishedAt": "2026-12-14T11:27:00.000Z"
+    },
+    {
       "id": "bec118d3ff4308088d6f9e080adb4d5ddf9f2dc7200cf81c7a450898bf486843",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -2185,26 +2215,6 @@
       "codexStatus": "PENDING",
       "source": "The Media Line",
       "publishedAt": "2026-12-07T08:56:50.000Z"
-    },
-    {
-      "id": "cb47655b26c7911208e1d29dab51a3986dfceb2d153bfe8dd77f66eaa1eca984",
-      "commodity": "TIN",
-      "importance": "MEDIUM",
-      "title": "Immersion Tin Final Finishes Market Forecast to 2035: ADAS and Xev Electronics Demand Drives Forward Growth",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "IndexBox",
-      "publishedAt": "2026-11-14T04:46:08.000Z"
-    },
-    {
-      "id": "81ac62e2aa7ffb8de8dd2bb6e64e099b992df69a30de24f50a8a85a068d87a95",
-      "commodity": "TIN",
-      "importance": "MEDIUM",
-      "title": "무전해 주석 최종 표면처리 시장 2035년 전망: ADAS·xEV 전자 수요가 성장 견인",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "IndexBox",
-      "publishedAt": "2026-11-14T04:46:08.000Z"
     },
     {
       "id": "98199d061be49e6c8896fb253ee294c29a870910108c58457c77a0bbe818e78a",
@@ -4667,6 +4677,26 @@
       "publishedAt": "2026-12-13T08:30:00.000Z"
     },
     {
+      "id": "e99a14df4636d74b1743e1fe6f73945a788b0b25f1c0fb67a2ea5f8d23dd3b27",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "캐나다 관세 완화 기대에 미국 알루미늄 비용 하락 - 뉴스 및 통계",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "IndexBox",
+      "publishedAt": "2026-12-14T10:00:56.000Z"
+    },
+    {
+      "id": "bb9b27907376294070a3af454a61dafa4bc829adccfc44178f537822f34625e6",
+      "commodity": "TIN",
+      "importance": "MEDIUM",
+      "title": "탄화발전회사는 호찌민 주석의 옌쯔엉 협동조합 방문 65주년 기념행사에 필요한 전력을 안정적으로 공급했습니다.",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Vietnam.vn",
+      "publishedAt": "2026-12-14T08:40:46.000Z"
+    },
+    {
       "id": "ea99327ca96f877e7a4b4e8457534c315fe67811bfbf45347713d40c0b0a827e",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -4817,6 +4847,36 @@
       "publishedAt": "2026-12-12T02:37:46.000Z"
     },
     {
+      "id": "45b4edc40ec3bf9b8044ec017bd5be8e1a00c658f093abdafce115c2012f7f59",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "리오 틴토, 40억 달러 규모 구리 생산 확대 추진… 120억 달러 자본 확보",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "TradingView",
+      "publishedAt": "2026-12-14T07:20:31.000Z"
+    },
+    {
+      "id": "ae7d2c4a08c2f8f87cfe7123ad0265bf400ccd577f9db78a7f719ba59d2de269",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "美알루미늄 프리미엄 한 달 새 18% 급락…트럼프 관세 완화 기대감",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "더구루",
+      "publishedAt": "2026-12-13T23:54:02.000Z"
+    },
+    {
+      "id": "fbd333def91e7fb0754fc4f7f0c2bfaa6eb636aeb2c26dfe1b119076c64e1371",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "구리, 2주래 최저치..AI 수요 우려와 금리 전망 부담",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "TradingView",
+      "publishedAt": "2026-12-13T22:14:07.000Z"
+    },
+    {
       "id": "91bc7505b722f25478f294d545492be4e0e7fd37ab347abb43dcfde48f411625",
       "commodity": "TIN",
       "importance": "MEDIUM",
@@ -4945,66 +5005,6 @@
       "codexStatus": "PENDING",
       "source": "gCaptain",
       "publishedAt": "2026-12-11T17:11:38.000Z"
-    },
-    {
-      "id": "04d7dd6b00800efacce6d87ff7b9210f573de44740a08ceb89cfddfea8f49b5c",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "람동 알루미늄 회사(TKV)는 2026년 생산 및 사업 계획을 초과 달성했습니다.",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Vietnam.vn",
-      "publishedAt": "2026-12-11T16:02:04.000Z"
-    },
-    {
-      "id": "d0a9a0987d439df8eddc287c23036666eeb077fff870b37ebbb20e0fe3fb375e",
-      "commodity": "TIN",
-      "importance": "MEDIUM",
-      "title": "Tin-based detector shows promise for underwater communication",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Georgia Laurie",
-      "publishedAt": "2026-11-17T08:26:14.000Z"
-    },
-    {
-      "id": "6b9c9f0938f4475e72435f38a6a571b433e305caa55a3c72d62356743ade10ad",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Vicuña details US$8.7bn Argentina plan to Milei, confirms copper exports via Chile's Puerto Ventanas",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "BNamericas",
-      "publishedAt": "2026-12-11T19:21:41.000Z"
-    },
-    {
-      "id": "5bb39f7cd7a18cb134d03171102e12519a4e4738f65085744d47a833e717791f",
-      "commodity": "TIN",
-      "importance": "MEDIUM",
-      "title": "Minsur Q3 production rises as prices boost profits",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Freddie Mitchell",
-      "publishedAt": "2026-11-12T13:47:55.000Z"
-    },
-    {
-      "id": "435d359175b9fa945401f825eab3286931122e5f6d743043f6de5ced404cb600",
-      "commodity": "TIN",
-      "importance": "MEDIUM",
-      "title": "PT Timah posts record profits as Q3 production holds steady",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Freddie Mitchell",
-      "publishedAt": "2026-11-02T13:49:27.000Z"
-    },
-    {
-      "id": "000ff5c4d2f3dfb481a8a026a4688e9bbb17bb7a24389fb616e72536c1c8be80",
-      "commodity": "TIN",
-      "importance": "MEDIUM",
-      "title": "ITA Meets KUST Research Team to explore Industry-Academia Collaboration",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Ajitesh Sharma",
-      "publishedAt": "2026-12-07T09:56:50.000Z"
     }
   ]
 }

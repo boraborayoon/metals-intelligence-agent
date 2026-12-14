@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T23:49:28.776Z",
+  "generatedAt": "2026-12-14T14:11:19.384Z",
   "items": [
     {
       "id": "f891dcbc97efa6ba50c099c3eed4cbdd6a9f5496bb48582f144fd19481846202",
@@ -245,44 +245,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-08T14:30:54.705Z",
       "updatedAt": "2026-12-08T14:30:54.705Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "c181f1d0d185559a58597bd80c147aeac7a29ac27ae4ed7d6abc551fb21b07de",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Copper Market Liquidity Crisis Looms as Two Investment Banks Diverge Sharply on 2027 Price Outlook",
-      "summary": "Copper Market Liquidity Crisis Looms as Two Investment Banks Diverge Sharply on 2027 Price Outlook NAI500",
-      "source": "NAI500",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObGZhSWdkNVpnUkxLSFdPa0M3ZGJtalF2ZmZ0SmJtLTh5NUkxNGI0ckd0MTNOTnJldmhtZjdVWEh4M2RJRUlHUnRlOTBqYmpsQ19TdU9JYkZsNU9aWTc0U3R5YmY2clZJSVkzTVZSUHRya1k0clJ6X1BQZlEzVm03ckZqUUFqZVNtV09XXzV5X0kzbTY5a0lYREcwM1ltQkVOc1o0WXdSaEpTN0Z1YmM3czQ4MVBqM3AwTkJQajlRQ2U1MG1nd3JQempVTQ?oc=5",
-      "publishedAt": "2026-11-14T08:49:46.000Z",
-      "priority": 49,
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
-      "ruleAnalysis": {
-        "importance": "HIGH",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Regulation",
-        "categories": [
-          "PRICE",
-          "REGULATION",
-          "GUIDANCE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Copper Market Liquidity Crisis Looms as Two Investment Banks Diverge Sharply on 2027 Price Outlook NAI500",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-14T13:48:40.819Z",
-      "updatedAt": "2026-11-14T13:48:40.819Z",
       "analyzedAt": null
     },
     {
@@ -997,6 +959,49 @@
       "analyzedAt": null
     },
     {
+      "id": "ab51f37991c59ccee0a2bbd2a3dfa24f6ed2182d7c777b5691455f23510e1b3c",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "중국 구리 제련소, 제련수수료 마이너스 지속에 10% 감산 제안 - 뉴스 및 통계",
+      "summary": "중국 구리 제련소, 제련수수료 마이너스 지속에 10% 감산 제안 - 뉴스 및 통계 IndexBox",
+      "source": "IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTZWd3ZOMllLRXBuZjZiYnVIaV9sdjFmR3FIYW10dGhTUGZxSnFTekdwVDdHbHU4NHRwVVduSHZRV2x2dUtTLVhoUnRPTDZyY05ES0FmRnhUR3ZIWTNVdFptRTk2NDM3R29lNVRLOVEyZXU4NUdnZG9sbHJFNTZkWTItMWFWNGlRZEFaV3pVTjhveE1uM0ZEX2pCeTVYdjVJWm5HM3dUd0VhSWRXOExJ?oc=5",
+      "publishedAt": "2026-12-14T10:50:29.000Z",
+      "priority": 46,
+      "reasonForCodexReview": "High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Smelter",
+        "categories": [
+          "SMELTER",
+          "CHINA"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "중국 구리 제련소, 제련수수료 마이너스 지속에 10% 감산 제안 - 뉴스 및 통계 IndexBox",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "감산"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "UNCLEAR",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk"
+        ],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-14T14:11:19.384Z",
+      "updatedAt": "2026-12-14T14:11:19.384Z",
+      "analyzedAt": null
+    },
+    {
       "id": "f0e11cf359fd2ce0c6305b64ff9efcc300bde9f8d3ec6a95aa15898d9017ad11",
       "commodity": "ALUMINUM",
       "subCommodity": null,
@@ -1299,6 +1304,42 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-10T19:43:42.659Z",
       "updatedAt": "2026-12-10T19:43:42.659Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "6bfdbe84d7320a5f62d64b6c91ca354b2822a16c47ae4f2fb35c6df7e93ae0a6",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "[글로벌 리스크 예측] 알루미늄 50% 관세 유지 48%…하루 새 4%p 밀렸다",
+      "summary": "[글로벌 리스크 예측] 알루미늄 50% 관세 유지 48%…하루 새 4%p 밀렸다 코인리더스",
+      "source": "코인리더스",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9odFlzWTY3cjF4NUNIcG96ME90UUZRdF80YVNmZTZrcTN3V3k3SGFXemowbVhzMnE1M0RVdjJwQWlhSmIzSFJpZzNn?oc=5",
+      "publishedAt": "2026-12-14T04:04:46.000Z",
+      "priority": 45,
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "[글로벌 리스크 예측] 알루미늄 50% 관세 유지 48%…하루 새 4%p 밀렸다 코인리더스",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-14T14:11:19.384Z",
+      "updatedAt": "2026-12-14T14:11:19.384Z",
       "analyzedAt": null
     },
     {
@@ -2277,6 +2318,43 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-10T04:10:45.750Z",
       "updatedAt": "2026-12-10T04:10:45.750Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "196461dc710278d8ad2888445f8aee869ee54500bffa071d209791386c61fde2",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Wells Fargo, 구리 공급 증가 전망에 Freeport-McMoRan 투자의견 하향",
+      "summary": "Wells Fargo, 구리 공급 증가 전망에 Freeport-McMoRan 투자의견 하향 Investing.com 한국어",
+      "source": "Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YQS1VYlVPNnpzeDJjeHpCTzVna2Nfb3A5SUl0M3BPeVlCOWM2TkhwUW5iMWpid3Q0SFFJeTRBV2NQTldYTjhUb0VZdUMtZzktRDV2UW1mdVNmdGVEaEg1X0RfOXV3allTa0FpenZaYTFsbjc5?oc=5",
+      "publishedAt": "2026-12-14T11:21:00.000Z",
+      "priority": 40,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply",
+        "categories": [
+          "SUPPLY",
+          "LOGISTICS"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Wells Fargo, 구리 공급 증가 전망에 Freeport-McMoRan 투자의견 하향 Investing.com 한국어",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-14T14:11:19.384Z",
+      "updatedAt": "2026-12-14T14:11:19.384Z",
       "analyzedAt": null
     },
     {
@@ -6832,6 +6910,42 @@
       "analyzedAt": null
     },
     {
+      "id": "80f08ec0a59a0d133e9d244fe2debe01cb490929f88211a6ac6665f9e19492c0",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "Wells Fargo, 알루미늄 전망에 Kaiser Aluminum 투자의견 상향",
+      "summary": "Wells Fargo, 알루미늄 전망에 Kaiser Aluminum 투자의견 상향 Investing.com 한국어",
+      "source": "Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jYXJVcnVKM245Y3dvYklHTGhJTldGZXVWYmYtMUxCRzAtbUVidnB0VnZZek5uZUFYRkZKQngydEN6ZzBGOVg1R2RMV1QtTXlmaWw5d0ZOZ1U0ZHhDZ2JIQVNDbDFJWTNXSGtRY0dZRDVoSDBU?oc=5",
+      "publishedAt": "2026-12-14T11:27:00.000Z",
+      "priority": 36,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Wells Fargo, 알루미늄 전망에 Kaiser Aluminum 투자의견 상향 Investing.com 한국어",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-14T14:11:19.384Z",
+      "updatedAt": "2026-12-14T14:11:19.384Z",
+      "analyzedAt": null
+    },
+    {
       "id": "bec118d3ff4308088d6f9e080adb4d5ddf9f2dc7200cf81c7a450898bf486843",
       "commodity": "ALUMINUM",
       "subCommodity": null,
@@ -8230,78 +8344,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-07T13:31:19.711Z",
       "updatedAt": "2026-12-08T03:12:36.139Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "cb47655b26c7911208e1d29dab51a3986dfceb2d153bfe8dd77f66eaa1eca984",
-      "commodity": "TIN",
-      "subCommodity": null,
-      "title": "Immersion Tin Final Finishes Market Forecast to 2035: ADAS and Xev Electronics Demand Drives Forward Growth",
-      "summary": "Immersion Tin Final Finishes Market Forecast to 2035: ADAS and Xev Electronics Demand Drives Forward Growth IndexBox",
-      "source": "IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTERIZGxaV2lXRm53OTFxVXRjTzFUQnhFMGFIekQtR1BiQk5HcWVlQ3BtTzVtc2ZzOVRsaXVGMFdoeHowYjdwZ1AyTC1xQ0RhbEFTaTZia1Jyb0RkQVN6TjNUZlN3OFhQeDVVSndoc2lfMVpISE13U0hEbWwtVjRmN3ltX0lnb0pfQ2EyaFJxd2RfVTIzXzBEdUg1NlhySlBBOWZHRTFzQWhvZGJkaVhhNTl0MGxoNXQwN0ZGYW91eXFvdFJ4MEN2UW1YMnF6eTVVUmc?oc=5",
-      "publishedAt": "2026-11-14T04:46:08.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Demand",
-        "categories": [
-          "DEMAND"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Immersion Tin Final Finishes Market Forecast to 2035: ADAS and Xev Electronics Demand Drives Forward Growth IndexBox",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-14T06:27:14.565Z",
-      "updatedAt": "2026-11-14T06:27:14.565Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "81ac62e2aa7ffb8de8dd2bb6e64e099b992df69a30de24f50a8a85a068d87a95",
-      "commodity": "TIN",
-      "subCommodity": null,
-      "title": "무전해 주석 최종 표면처리 시장 2035년 전망: ADAS·xEV 전자 수요가 성장 견인",
-      "summary": "무전해 주석 최종 표면처리 시장 2035년 전망: ADAS·xEV 전자 수요가 성장 견인 IndexBox",
-      "source": "IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWnl3R1QwSjE2b1JtdW1YR0NiNzVxQUt0XzVyMDFLbHlyVHpacEF2WUlGeTlXQVJmWGFEenZYMW5iRkc5YVNOVk9HR0kwcWNBeHg4Q2MyUFVaX2RnTjFhSmZyMFFsSlRyRzN1T1FkZ3hlQVJNSVhlZ1o5MWxWZFA4bUo3VnpPWnVKbUVBQmpfM2dKa3FhdXpVLTRJUTl2YnRkVHVmak1aQ29xa01DYmJVZjNObjRvbDdvdFhzQUxDa3dGMXZTQWctRjczSktHQW5zSnFmVEZn?oc=5",
-      "publishedAt": "2026-11-14T04:46:08.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Demand",
-        "categories": [
-          "DEMAND"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "무전해 주석 최종 표면처리 시장 2035년 전망: ADAS·xEV 전자 수요가 성장 견인 IndexBox",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-14T06:27:14.565Z",
-      "updatedAt": "2026-11-14T06:27:14.565Z",
       "analyzedAt": null
     },
     {
@@ -17266,6 +17308,79 @@
       "analyzedAt": null
     },
     {
+      "id": "e99a14df4636d74b1743e1fe6f73945a788b0b25f1c0fb67a2ea5f8d23dd3b27",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "캐나다 관세 완화 기대에 미국 알루미늄 비용 하락 - 뉴스 및 통계",
+      "summary": "캐나다 관세 완화 기대에 미국 알루미늄 비용 하락 - 뉴스 및 통계 IndexBox",
+      "source": "IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbGdmSURQTjJ4Z041cDdtZTJOS3R2dVA4cDRjM01Eb3Q2emhwbWVEd09WajJDVmR1NmVHRmRodVFRdzhEQ0xlcDNXVVBmdXBpbV9RSUpSUE1KWGFsWTdOcHR1d0xNN1drZklrNmcyc05pN2N4NlRMNUJRb2hNa0s5R3l0WTY0MHc5NXktMWdmcWx3MUlOTThrdk5wUQ?oc=5",
+      "publishedAt": "2026-12-14T10:00:56.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "캐나다 관세 완화 기대에 미국 알루미늄 비용 하락 - 뉴스 및 통계 IndexBox",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-14T14:11:19.384Z",
+      "updatedAt": "2026-12-14T14:11:19.384Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "bb9b27907376294070a3af454a61dafa4bc829adccfc44178f537822f34625e6",
+      "commodity": "TIN",
+      "subCommodity": null,
+      "title": "탄화발전회사는 호찌민 주석의 옌쯔엉 협동조합 방문 65주년 기념행사에 필요한 전력을 안정적으로 공급했습니다.",
+      "summary": "탄화발전회사는 호찌민 주석의 옌쯔엉 협동조합 방문 65주년 기념행사에 필요한 전력을 안정적으로 공급했습니다. Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMUhsVzZ0SmtUZGhtaDB0bXFHNDRJVE9ZTG8zc3NzdkhIajdKVnNOYmRERDJydGkyTGVDTDZ4bXhhQTBYamZfcEVOSTQ0TVYzZFg5cThPaGtxcnBoX3d4ZjVqQ3ZXczBjVndkaDFMNEZrclZkR01tR3lPcENpRGVNUnptZmJUbUJSbTA2ZEpWcnNyNElQNTVabHNCS1JEU3oxVEZla3pGcUZmbkRULUpPQ01HdXJNN1RTb0EzYnpUSEVxeVlLSmNTRlh2ZF90MFFLR0xz?oc=5",
+      "publishedAt": "2026-12-14T08:40:46.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply",
+        "categories": [
+          "SUPPLY",
+          "ENERGY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "탄화발전회사는 호찌민 주석의 옌쯔엉 협동조합 방문 65주년 기념행사에 필요한 전력을 안정적으로 공급했습니다. Vietnam.vn",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-14T14:11:19.384Z",
+      "updatedAt": "2026-12-14T14:11:19.384Z",
+      "analyzedAt": null
+    },
+    {
       "id": "ea99327ca96f877e7a4b4e8457534c315fe67811bfbf45347713d40c0b0a827e",
       "commodity": "ALUMINUM",
       "subCommodity": null,
@@ -17821,6 +17936,117 @@
       "analyzedAt": null
     },
     {
+      "id": "45b4edc40ec3bf9b8044ec017bd5be8e1a00c658f093abdafce115c2012f7f59",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "리오 틴토, 40억 달러 규모 구리 생산 확대 추진… 120억 달러 자본 확보",
+      "summary": "리오 틴토, 40억 달러 규모 구리 생산 확대 추진… 120억 달러 자본 확보 TradingView",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2ZTNzSGY1YTNtTmJ3ejhMTGNwTXVUMExpZlVObC1DdHRjU1FTWmFuQ21PNDVhV2x5dHYyczVOMG5hc3diYUZXVkRWcVBBekpVTzdfZk9WWFZZQ0FrSVhfdWN0aTNFYUU0Y1J3VTNkaGVyRmQ4XzJJ?oc=5",
+      "publishedAt": "2026-12-14T07:20:31.000Z",
+      "priority": 30,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Production",
+        "categories": [
+          "PRODUCTION",
+          "FX"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "리오 틴토, 40억 달러 규모 구리 생산 확대 추진… 120억 달러 자본 확보 TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-14T14:11:19.384Z",
+      "updatedAt": "2026-12-14T14:11:19.384Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "ae7d2c4a08c2f8f87cfe7123ad0265bf400ccd577f9db78a7f719ba59d2de269",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "美알루미늄 프리미엄 한 달 새 18% 급락…트럼프 관세 완화 기대감",
+      "summary": "美알루미늄 프리미엄 한 달 새 18% 급락…트럼프 관세 완화 기대감 더구루",
+      "source": "더구루",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81eWREc2F4SXRlQ0RCUnk2dlVIeGRETXVoRlU2ZmN2cEhXX185ajlpX0U0UkFmOWx1Q0pCR3VtLWozVnhwN1J3bDAzbmlwUWcwdmtfSlJnYTRmWTFFaWxRbnE4dw?oc=5",
+      "publishedAt": "2026-12-13T23:54:02.000Z",
+      "priority": 30,
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "PRICE",
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "美알루미늄 프리미엄 한 달 새 18% 급락…트럼프 관세 완화 기대감 더구루",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-14T14:11:19.384Z",
+      "updatedAt": "2026-12-14T14:11:19.384Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "fbd333def91e7fb0754fc4f7f0c2bfaa6eb636aeb2c26dfe1b119076c64e1371",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "구리, 2주래 최저치..AI 수요 우려와 금리 전망 부담",
+      "summary": "구리, 2주래 최저치..AI 수요 우려와 금리 전망 부담 TradingView",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qOWstUTgtNHJfMTM5YWlKcnM4UGEzYUhaX2IxZW9KdjlfaWZWUjlDMGlKTEk4WFNUc1J2NHBUNDFadUljZENOa09hRlhYRVB1LWJIU1kxYk8zN21VaVk4WTN4a2lCZGtiNV94cUlxM3Fad0pNSnphTQ?oc=5",
+      "publishedAt": "2026-12-13T22:14:07.000Z",
+      "priority": 30,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Demand",
+        "categories": [
+          "DEMAND",
+          "MACRO"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "구리, 2주래 최저치..AI 수요 우려와 금리 전망 부담 TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-14T14:11:19.384Z",
+      "updatedAt": "2026-12-14T14:11:19.384Z",
+      "analyzedAt": null
+    },
+    {
       "id": "91bc7505b722f25478f294d545492be4e0e7fd37ab347abb43dcfde48f411625",
       "commodity": "TIN",
       "subCommodity": null,
@@ -17857,8 +18083,8 @@
       },
       "codexAnalysis": null,
       "codexStatus": "PENDING",
-      "queuedAt": "2026-12-13T23:49:28.776Z",
-      "updatedAt": "2026-12-13T23:49:28.776Z",
+      "queuedAt": "2026-12-14T14:11:19.384Z",
+      "updatedAt": "2026-12-14T14:11:19.384Z",
       "analyzedAt": null
     },
     {
@@ -17894,8 +18120,8 @@
       },
       "codexAnalysis": null,
       "codexStatus": "PENDING",
-      "queuedAt": "2026-12-13T23:49:28.776Z",
-      "updatedAt": "2026-12-13T23:49:28.776Z",
+      "queuedAt": "2026-12-14T14:11:19.384Z",
+      "updatedAt": "2026-12-14T14:11:19.384Z",
       "analyzedAt": null
     },
     {
@@ -17969,8 +18195,8 @@
       },
       "codexAnalysis": null,
       "codexStatus": "PENDING",
-      "queuedAt": "2026-12-13T23:49:28.776Z",
-      "updatedAt": "2026-12-13T23:49:28.776Z",
+      "queuedAt": "2026-12-14T14:11:19.384Z",
+      "updatedAt": "2026-12-14T14:11:19.384Z",
       "analyzedAt": null
     },
     {
@@ -18303,241 +18529,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-13T07:58:44.172Z",
       "updatedAt": "2026-12-13T07:58:44.172Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "04d7dd6b00800efacce6d87ff7b9210f573de44740a08ceb89cfddfea8f49b5c",
-      "commodity": "ALUMINUM",
-      "subCommodity": null,
-      "title": "람동 알루미늄 회사(TKV)는 2026년 생산 및 사업 계획을 초과 달성했습니다.",
-      "summary": "람동 알루미늄 회사(TKV)는 2026년 생산 및 사업 계획을 초과 달성했습니다. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX0ZNOTlXajMtMGNEUVZpYU13MkVpNWtlOUl3c3g2SDVBeDlBZzVQNUJPQmpqVURSY25wUVhpUWdEZmZzazhYR0N2LVRqdjNmTzk3VVFBS3Z4enNIZUtpVXVrYUotTmh1MjBGNnRjN2JVUUZ4RE12ZElYYzhBRzg4Zm9FcTRuLW5uMzd6SXNjU2tnQXEwZjR1eHl3?oc=5",
-      "publishedAt": "2026-12-11T16:02:04.000Z",
-      "priority": 26,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Production",
-        "categories": [
-          "PRODUCTION"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "람동 알루미늄 회사(TKV)는 2026년 생산 및 사업 계획을 초과 달성했습니다. Vietnam.vn",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-13T07:58:44.172Z",
-      "updatedAt": "2026-12-13T07:58:44.172Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "d0a9a0987d439df8eddc287c23036666eeb077fff870b37ebbb20e0fe3fb375e",
-      "commodity": "TIN",
-      "subCommodity": null,
-      "title": "Tin-based detector shows promise for underwater communication",
-      "summary": "Researchers in China and Singapore have developed a tin-based light detector capable of receiving optical signals in natural seawater without an externally applied voltage. The technology could offer a new approach to low-power underwater imaging and communication, highlighting another potential application for tin in advanced electronics. Communicating underwater presents unique challenges. While sound waves are […] The post Tin-based detector shows promise for underwater communication appeared first on International Tin Association.",
-      "source": "Georgia Laurie",
-      "url": "https://www.internationaltin.org/tin-based-detector-shows-promise-for-underwater-communication",
-      "publishedAt": "2026-11-17T08:26:14.000Z",
-      "priority": 26,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "CHINA",
-          "ENERGY"
-        ],
-        "region": "China",
-        "regions": [
-          "China"
-        ],
-        "summary": "Researchers in China and Singapore have developed a tin-based light detector capable of receiving optical signals in natural seawater without an externally applied voltage. The technology could offer a new approach to low-power underwater imaging and communication, highlighting another potential application for tin in advanced electronics. Communicating underwater presents unique challenges. While sound waves are […] The post Tin-based detector shows promise for underwater communication appeared first on International Tin Association.",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-13T07:58:44.172Z",
-      "updatedAt": "2026-12-13T23:49:28.776Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "6b9c9f0938f4475e72435f38a6a571b433e305caa55a3c72d62356743ade10ad",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Vicuña details US$8.7bn Argentina plan to Milei, confirms copper exports via Chile's Puerto Ventanas",
-      "summary": "Vicuña details US$8.7bn Argentina plan to Milei, confirms copper exports via Chile's Puerto Ventanas BNamericas",
-      "source": "BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMnRhYUFkNjlWUzdiLUhEaEladDViWFlscDZvTUh5WktGU21NbWNQN3h0RlF1dVdLcVUwTnBCc3hkdndkZjA1VnMwdk02cWw1VzNxZm51V1JMbWR3RW4yZ29KdTFndUxqZ1pTRnV2SnltbW95czRKRktTbThnOVpEeXNvSVNCQUNvdE02ZkV0SmhVdUpIR25XelBzbjhlNkRQNTdaZTRfcXFHYzRPX0hNTGhOMjBhUGoybUFIUVR5VUJvc1hDNDZNb3pVSUh3UmRD?oc=5",
-      "publishedAt": "2026-12-11T19:21:41.000Z",
-      "priority": 25,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "LOGISTICS",
-          "EXPORT"
-        ],
-        "region": "Chile",
-        "regions": [
-          "Chile"
-        ],
-        "summary": "Vicuña details US$8.7bn Argentina plan to Milei, confirms copper exports via Chile's Puerto Ventanas BNamericas",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-12T18:57:54.008Z",
-      "updatedAt": "2026-12-13T07:58:44.172Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "5bb39f7cd7a18cb134d03171102e12519a4e4738f65085744d47a833e717791f",
-      "commodity": "TIN",
-      "subCommodity": null,
-      "title": "Minsur Q3 production rises as prices boost profits",
-      "summary": "Peruvian tin producer Minsur reported a 3.8% year-on-year increase in refined tin production in Q3 2026, supported by higher mine output and increased throughput at its Pisco smelter. The world’s second-largest refined tin producer reported quarterly output of 9,028 tonnes, up 29% from Q2 2026 as production recovered following scheduled smelter maintenance earlier in the […] The post Minsur Q3 production rises as prices boost profits appeared first on International Tin Association.",
-      "source": "Freddie Mitchell",
-      "url": "https://www.internationaltin.org/minsur-q3-production-rises-as-prices-boost-profits",
-      "publishedAt": "2026-11-12T13:47:55.000Z",
-      "priority": 25,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Production",
-        "categories": [
-          "PRICE",
-          "MINE",
-          "SMELTER",
-          "PRODUCTION",
-          "LOGISTICS",
-          "COMPANY",
-          "EARNINGS"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Peruvian tin producer Minsur reported a 3.8% year-on-year increase in refined tin production in Q3 2026, supported by higher mine output and increased throughput at its Pisco smelter. The world’s second-largest refined tin producer reported quarterly output of 9,028 tonnes, up 29% from Q2 2026 as production recovered following scheduled smelter maintenance earlier in the […] The post Minsur Q3 production rises as prices boost profits appeared first on International Tin Association.",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-13T23:49:28.776Z",
-      "updatedAt": "2026-12-13T23:49:28.776Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "435d359175b9fa945401f825eab3286931122e5f6d743043f6de5ced404cb600",
-      "commodity": "TIN",
-      "subCommodity": null,
-      "title": "PT Timah posts record profits as Q3 production holds steady",
-      "summary": "Indonesian state-owned producer PT Timah (IDX: TINS) have reported refined tin production of 5,325 tonnes in Q3, steady from the previous quarter, alongside record net profits for the first nine months of the year. ITA estimates that PT Timah accounted for 37% domestic refined tin production in Q3, down from 90% in Q2, when output […] The post PT Timah posts record profits as Q3 production holds steady appeared first on International Tin Association.",
-      "source": "Freddie Mitchell",
-      "url": "https://www.internationaltin.org/pt-timah-posts-record-profits-as-q3-production-holds-steady",
-      "publishedAt": "2026-11-02T13:49:27.000Z",
-      "priority": 25,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Production",
-        "categories": [
-          "PRODUCTION",
-          "LOGISTICS",
-          "COMPANY",
-          "EARNINGS"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Indonesian state-owned producer PT Timah (IDX: TINS) have reported refined tin production of 5,325 tonnes in Q3, steady from the previous quarter, alongside record net profits for the first nine months of the year. ITA estimates that PT Timah accounted for 37% domestic refined tin production in Q3, down from 90% in Q2, when output […] The post PT Timah posts record profits as Q3 production holds steady appeared first on International Tin Association.",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-13T23:49:28.776Z",
-      "updatedAt": "2026-12-13T23:49:28.776Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "000ff5c4d2f3dfb481a8a026a4688e9bbb17bb7a24389fb616e72536c1c8be80",
-      "commodity": "TIN",
-      "subCommodity": null,
-      "title": "ITA Meets KUST Research Team to explore Industry-Academia Collaboration",
-      "summary": "The International Tin Association (ITA) team, led by CEO Helen Prins, met with Professor Hua Wang and his research team from Kunming University of Science and Technology (KUST) in Kunming City, Yunnan Province, China, on 24 November to discuss low-carbon tin production technologies and explore opportunities for industry-academia collaboration. The KUST research team, based within the School […] The post ITA Meets KUST Research Team to explore Industry-Academia Collaboration appeared first on International Tin Association.",
-      "source": "Ajitesh Sharma",
-      "url": "https://www.internationaltin.org/ita-meets-kust-research-team-to-explore-industry-academia-collaboration",
-      "publishedAt": "2026-12-07T09:56:50.000Z",
-      "priority": 21,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Production",
-        "categories": [
-          "PRODUCTION",
-          "LOGISTICS",
-          "CHINA"
-        ],
-        "region": "China",
-        "regions": [
-          "China"
-        ],
-        "summary": "The International Tin Association (ITA) team, led by CEO Helen Prins, met with Professor Hua Wang and his research team from Kunming University of Science and Technology (KUST) in Kunming City, Yunnan Province, China, on 24 November to discuss low-carbon tin production technologies and explore opportunities for industry-academia collaboration. The KUST research team, based within the School […] The post ITA Meets KUST Research Team to explore Industry-Academia Collaboration appeared first on International Tin Association.",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-13T23:49:28.776Z",
-      "updatedAt": "2026-12-13T23:49:28.776Z",
       "analyzedAt": null
     }
   ]

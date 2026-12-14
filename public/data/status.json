@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-13T23:49:28.776Z",
-  "nextScheduledRun": "2026-12-14T00:19:28.776Z",
+  "lastUpdated": "2026-12-14T14:11:19.384Z",
+  "nextScheduledRun": "2026-12-14T14:41:19.384Z",
   "agentStatus": "OK",
   "telegramStatus": "OK",
   "kakaoStatus": "DISABLED",
@@ -13,8 +13,9 @@
   "sourceStats": [
     {
       "name": "Google News Metals EN",
-      "status": "OK",
-      "count": 100
+      "status": "ERROR",
+      "count": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News Metals KO",
@@ -28,13 +29,13 @@
     }
   ],
   "runStats": {
-    "fetched": 210,
-    "relevant": 39,
-    "duplicates": 11,
-    "analyzed": 28,
-    "ruleAnalyzed": 28,
+    "fetched": 110,
+    "relevant": 20,
+    "duplicates": 3,
+    "analyzed": 17,
+    "ruleAnalyzed": 17,
     "codexPending": 500,
     "sent": 5,
-    "failed": 0
+    "failed": 1
   }
 }
