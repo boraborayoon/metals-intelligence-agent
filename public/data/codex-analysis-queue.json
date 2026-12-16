@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:28:35.415Z",
+  "generatedAt": "2026-12-16T05:14:38.726Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -25,6 +25,16 @@
       "codexStatus": "PENDING",
       "source": "TradingView",
       "publishedAt": "2026-12-07T11:00:00.000Z"
+    },
+    {
+      "id": "5ba2015e4bb890ea2632f5044413220b318e8db50053b35ac0b358dae151db19",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "민주콩고, 구리·코발트 기업 45곳 수출 '무더기 제한'…中 공급 부담 커지나",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "더구루",
+      "publishedAt": "2026-12-16T00:38:11.000Z"
     },
     {
       "id": "c7c6ab4ba888c9425391eea37483afd3cbb192e5ce3527718a59ddf4bf7298e6",
@@ -365,16 +375,6 @@
       "codexStatus": "PENDING",
       "source": "코인리더스",
       "publishedAt": "2026-12-14T04:04:46.000Z"
-    },
-    {
-      "id": "119f2272b6ae9bd49cf438e0066cca127af1b15625e5292f76c6d609659ca161",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Kamloops MP urges fair deal for Highland Valley Copper workers amid strike",
-      "reasonForCodexReview": "Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "Castanet Kamloops",
-      "publishedAt": "2026-11-15T19:00:28.000Z"
     },
     {
       "id": "c63152fdbdcb6e2fa4ebbc09d34a3df298a6b427c3956da05c2c7cd16482c1c5",
@@ -737,16 +737,6 @@
       "publishedAt": "2026-12-15T08:03:58.000Z"
     },
     {
-      "id": "271c51e282b4b479d7909c117da930975e38f3359b2e00be91ee2b8f8af48b43",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "[리포트 브리핑]DI동일, '알루미늄 가격과 환율 급락으로 인한 일시적 적자' 목표가 40,000원 - 유진투자증권",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "뉴스핌",
-      "publishedAt": "2026-11-16T00:54:00.000Z"
-    },
-    {
       "id": "f677512104cbf1312999a88743a4b117a89bf4cbe37f99162874ada85716963b",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -755,16 +745,6 @@
       "codexStatus": "PENDING",
       "source": "Traders Union",
       "publishedAt": "2026-11-16T09:25:28.000Z"
-    },
-    {
-      "id": "6243a68e93d752dcef266c6031b5044066de9ca7eb08dc1351399a9e4e02fd25",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Weekly Recap: $79m Arizona investment and largest North American copper mine",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "TradingView",
-      "publishedAt": "2026-11-16T05:00:00.000Z"
     },
     {
       "id": "97bd9fbf16cc0899b223f7f9b25ce85ddd026256d7976a593079012f043eac64",
@@ -1447,16 +1427,6 @@
       "publishedAt": "2026-12-08T22:39:00.000Z"
     },
     {
-      "id": "fc8fc07def462a8befee0ee0b23cd7d61ab268292e4ab27771f1c52c7b9646f9",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "ASIA COPPER WEEK-Miner-smelter tug-of-war rocks long-standing copper benchmark",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "marketscreener.com",
-      "publishedAt": "2026-11-15T23:01:15.000Z"
-    },
-    {
       "id": "b368f262622d9f8c7995807c649400d9f46e33bebb7a93b196e644bf57ad875f",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -1887,14 +1857,24 @@
       "publishedAt": "2026-12-15T05:40:00.000Z"
     },
     {
-      "id": "bec118d3ff4308088d6f9e080adb4d5ddf9f2dc7200cf81c7a450898bf486843",
-      "commodity": "ALUMINUM",
+      "id": "07d7298b7466e02ea7dcb88760ac9fb28d372afb135d87ff6e3663df2a1a2c07",
+      "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "China's aluminium output on track to exceed 46 million tons in 2026",
+      "title": "Rio Tinto bets on Mongolia’s Oyu Tolgoi to meet data-centre copper demand",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "marketscreener.com",
-      "publishedAt": "2026-11-16T04:47:24.000Z"
+      "source": "IntelliNews",
+      "publishedAt": "2026-12-15T23:08:29.000Z"
+    },
+    {
+      "id": "973c820c87e2627b9bcbb9d1bb307ab63f75e3292d16a453eaa9b0b2b437f140",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper, water and collaboration: Why Chile and Peru are helping shape the future of global copper supply",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Canadian Mining Journal",
+      "publishedAt": "2026-12-15T17:39:59.000Z"
     },
     {
       "id": "750d30ff97c7f208c4e7a9e7edb7219a08b2a2a7fe73c9b10fcd78cb4e5b039c",
@@ -2257,76 +2237,6 @@
       "publishedAt": "2026-12-07T08:56:50.000Z"
     },
     {
-      "id": "188fc6189a0544b273178a1fc1dabf9dfd4e917b9510c96b84e0b2ba6b8ad4f6",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "Nucleo premium bonded aluminium panel achieves EPD",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Architecture & Design",
-      "publishedAt": "2026-11-15T13:53:25.000Z"
-    },
-    {
-      "id": "8545c3bf3fbb4b20cfeff0bc85822f847f2272de5ac0deaa5fd7868c03583ea2",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "\"젠슨 황 퇴진에 구리 가격 4개월 만에 최저\"… AI 우려가 원자재 시장까지 흔들었다",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "글로벌이코노믹",
-      "publishedAt": "2026-11-15T20:45:00.000Z"
-    },
-    {
-      "id": "1bf3844bf1528153de01941c216abeddf01ab6328ac23172961784ed1d8f005b",
-      "commodity": "MOLYBDENUM",
-      "importance": "MEDIUM",
-      "title": "Molybdenum Fertilizers (Molybdates) Market To 2035: Legume Demand Supports Forward Growth - News and Statistics",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "IndexBox",
-      "publishedAt": "2026-11-15T18:31:07.000Z"
-    },
-    {
-      "id": "0adb72a669065ef84e4fe10f74e1af333c48357fff527801aede48770e0acf9b",
-      "commodity": "MOLYBDENUM",
-      "importance": "MEDIUM",
-      "title": "몰리브덴 비료(몰리브데이트) 시장 2035년 전망: 콩과 작물 수요가 성장 견인 - 뉴스 및 통계",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "IndexBox",
-      "publishedAt": "2026-11-15T18:31:07.000Z"
-    },
-    {
-      "id": "ede455ecffc7c92919a0f21cba7ead4f992604093e76bd5402e0d7822c51820d",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "칠레 국영 구리기업 코델코, 민간자본 유치 추진…광산·인프라 참여 검토",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "더구루",
-      "publishedAt": "2026-11-16T01:44:15.000Z"
-    },
-    {
-      "id": "1099760a683aa1199b6f1256755fbdec9894ee4c6491920734ab4e1448520bc1",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Dryblower: Dr Copper catches AI flu",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Mining News Net",
-      "publishedAt": "2026-11-16T01:20:06.000Z"
-    },
-    {
-      "id": "346e574fa3490d9bf2d56cc36a49ce32b1e62136f0336db5901fb7ab3afad7e8",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Hindalco Eyes Tripling Copper Recycling Capacity to 150,000 Tonnes Annually",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Shanghai Metals Market",
-      "publishedAt": "2026-11-16T01:17:00.000Z"
-    },
-    {
       "id": "81d852ca9c5b40eb5dc8fe1ae25bb91753b35d47cafc63adeebf52ed475d432d",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -2365,16 +2275,6 @@
       "codexStatus": "PENDING",
       "source": "Shanghai Metals Market",
       "publishedAt": "2026-11-16T07:27:00.000Z"
-    },
-    {
-      "id": "ef29c867a87a714373c96c6ff0aa00bb950904073772a7d6854de240aa1f6910",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "Altana CEO Evan Smith: Tracing an iPhone Back to Its Aluminum Smelter Now Moves the Price 10-15%",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-11-15T23:08:00.000Z"
     },
     {
       "id": "76c54f0229fb5f6f90987192259ecb074b91e1a5229f39140946c8d0ecc73342",
@@ -4697,16 +4597,6 @@
       "publishedAt": "2026-12-14T08:40:46.000Z"
     },
     {
-      "id": "e782d3333e9638c273009d23524fad439b0ccb917b4f19a18b080f86780d0d01",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "세계 알루미늄 재고 10년 최저 관측…중기 t당 3000달러 반등 전망",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "글로벌이코노믹",
-      "publishedAt": "2026-12-15T10:54:34.000Z"
-    },
-    {
       "id": "6958f4f46a708eaad587243546e972a713840b1950f47b6ef4c7a1caf46bbed3",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -4787,16 +4677,6 @@
       "publishedAt": "2026-12-15T08:09:57.000Z"
     },
     {
-      "id": "88bf2ebbd8674606cbaa62e39ea64aee4a71216b6a4c0da5c3582357cb89fc6d",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Great Southern Copper drilling points to larger mineralised system at Mostaza",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Vox Markets",
-      "publishedAt": "2026-12-15T07:55:40.000Z"
-    },
-    {
       "id": "08ba7fed9d33eb5d8eb53d3af62a7d6d88ec394f29c0695e35c1712b9ec3235f",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -4845,6 +4725,56 @@
       "codexStatus": "PENDING",
       "source": "Robinhood",
       "publishedAt": "2026-12-14T18:54:05.000Z"
+    },
+    {
+      "id": "e9904f167a3516ed005fa1e6d4d80dee25a610455c42d0497f7ab9d96b168256",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "칠레 1~11월 수출 1169억 달러…구리·리튬 생산 '최대'",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "국제통상신문",
+      "publishedAt": "2026-12-16T03:28:51.000Z"
+    },
+    {
+      "id": "a0010d0bc36c9068aeebd738045b5ca865e8c4ba2960b9124f3a23b4cdcf6be4",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "우리자산신탁, 구리 수택A구역 도심 복합 개발…3647가구 공급",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "뉴스포스트",
+      "publishedAt": "2026-12-16T01:25:32.000Z"
+    },
+    {
+      "id": "4049b63c26c96d8088cfea2ad9bc5ee3f60902094e1dbd084107b17c8bd63a4a",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper Basin vs Hiwassee Dam - Boys And Girls Varsity Basketball 12/18/2026 | Live & On Demand",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "NFHS Network",
+      "publishedAt": "2026-12-16T01:00:32.000Z"
+    },
+    {
+      "id": "0974011b036e64963b9ddf891a414152bc27c54bceb552da0af6b80fb7390004",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Hair Crown Beauty Supply on Choctaw Drive hit by copper thieves for third time in two weeks",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "WBRZ",
+      "publishedAt": "2026-12-15T23:35:42.000Z"
+    },
+    {
+      "id": "6829db15de885ba1fedd5b6f7c34c498b331975b9e2be9ca58ad6848b36fceb2",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper Price December 16 2026",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Robinhood",
+      "publishedAt": "2026-12-15T19:14:36.000Z"
     },
     {
       "id": "ea99327ca96f877e7a4b4e8457534c315fe67811bfbf45347713d40c0b0a827e",
@@ -4907,6 +4837,16 @@
       "publishedAt": "2026-12-14T18:33:57.000Z"
     },
     {
+      "id": "310e51328d1bc7de066211d5f57212efaa01c0e84dc67c9aad8675a1e853fe81",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Rio Tinto doubles down on Argentine copper at Los Azules: what's behind its jump to 34% of McEwen Copper",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "BNamericas",
+      "publishedAt": "2026-12-15T16:15:33.000Z"
+    },
+    {
       "id": "a0b8e2d01f529ddc28666bb598dab12d7a020856ccf287ad3d0a5719eb9422fa",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -4925,6 +4865,26 @@
       "codexStatus": "PENDING",
       "source": "BNamericas",
       "publishedAt": "2026-12-14T21:05:22.000Z"
+    },
+    {
+      "id": "e782d3333e9638c273009d23524fad439b0ccb917b4f19a18b080f86780d0d01",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "세계 알루미늄 재고 10년 최저 관측…중기 t당 3000달러 반등 전망",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "글로벌이코노믹",
+      "publishedAt": "2026-12-15T10:54:34.000Z"
+    },
+    {
+      "id": "88bf2ebbd8674606cbaa62e39ea64aee4a71216b6a4c0da5c3582357cb89fc6d",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Great Southern Copper drilling points to larger mineralised system at Mostaza",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Vox Markets",
+      "publishedAt": "2026-12-15T19:55:41.000Z"
     },
     {
       "id": "97932945bd676542cd2546e44191b976899f5a6f2af9016f600e11b5bfb8687f",
@@ -5005,6 +4965,46 @@
       "codexStatus": "PENDING",
       "source": "Streetwise Reports",
       "publishedAt": "2026-12-12T11:25:29.000Z"
+    },
+    {
+      "id": "058391c2aeebbe545c2f9929e0f039f22fe68ec9ec85da33bda425571387facb",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Southern Copper (SCCO) Declines More Than Market: Some Information for Investors",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-15T21:50:05.000Z"
+    },
+    {
+      "id": "40b2cae9d7027fa4c4f8072944c256dce16eeaa5600cf223f76c3e59a278ffab",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper Just Had Its Worst Month Since 2011. Is Freeport-McMoRan (FCX) a Bargain?",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-15T21:20:52.000Z"
+    },
+    {
+      "id": "dae584f4f928f43e2af37a18c8c1c3a9b61fbca085055fbdea591c59f5b8a338",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Rio Tinto Adds US$4 Billion to Copper Push",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Investing News Network",
+      "publishedAt": "2026-12-15T19:31:00.000Z"
+    },
+    {
+      "id": "4f1f20941bd600d602c20cd9acacc9fc07a560068d6392f86d3e555016356315",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Metso launches renewed Outotec Anode Preparation Machine for high-performance copper electrorefining",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "International Mining",
+      "publishedAt": "2026-12-15T18:49:11.000Z"
     }
   ]
 }
