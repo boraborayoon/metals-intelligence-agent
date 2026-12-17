@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-17T03:16:34.455Z",
-  "nextScheduledRun": "2026-12-17T03:46:34.455Z",
+  "lastUpdated": "2026-12-17T10:04:53.592Z",
+  "nextScheduledRun": "2026-12-17T10:34:53.592Z",
   "agentStatus": "OK",
   "telegramStatus": "OK",
   "kakaoStatus": "DISABLED",
@@ -23,18 +23,19 @@
     },
     {
       "name": "International Tin Association",
-      "status": "OK",
-      "count": 10
+      "status": "ERROR",
+      "count": 0,
+      "error": "Unexpected close tag\nLine: 92\nColumn: 7\nChar: >"
     }
   ],
   "runStats": {
-    "fetched": 210,
-    "relevant": 37,
-    "duplicates": 10,
-    "analyzed": 27,
-    "ruleAnalyzed": 27,
+    "fetched": 200,
+    "relevant": 27,
+    "duplicates": 5,
+    "analyzed": 22,
+    "ruleAnalyzed": 22,
     "codexPending": 500,
     "sent": 5,
-    "failed": 0
+    "failed": 1
   }
 }
