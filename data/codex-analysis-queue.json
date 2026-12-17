@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:04:20.197Z",
+  "generatedAt": "2026-12-17T03:16:34.455Z",
   "items": [
     {
       "id": "f891dcbc97efa6ba50c099c3eed4cbdd6a9f5496bb48582f144fd19481846202",
@@ -129,6 +129,54 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-16T05:14:38.726Z",
       "updatedAt": "2026-12-16T05:14:38.726Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "6a50e080520c7c20a93520f1f39863f60e5e58fabaf3203b357ce1704ec289fa",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "[구리 시황] 콩고 45개 광산업체 수출 제한에 반등…중국 공급 부족 우려",
+      "summary": "[구리 시황] 콩고 45개 광산업체 수출 제한에 반등…중국 공급 부족 우려 산업일보",
+      "source": "산업일보",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5QaURkOXo3UFRtQnQ3bmViZDVOSEtjLVhtcy1CNndDQ3dWQkNMbzEwbUtpMl9pdzZTNDl2UHBsR0plSzZK?oc=5",
+      "publishedAt": "2026-12-16T23:36:17.000Z",
+      "priority": 57,
+      "reasonForCodexReview": "HIGH importance; Material event taxonomy",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Regulation",
+        "categories": [
+          "SUPPLY",
+          "MINE",
+          "EXPORT",
+          "REGULATION",
+          "CHINA"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "[구리 시황] 콩고 45개 광산업체 수출 제한에 반등…중국 공급 부족 우려 산업일보",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "공급 부족",
+          "수출 제한"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk",
+          "Export Restriction"
+        ],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-17T03:16:34.455Z",
+      "updatedAt": "2026-12-17T03:16:34.455Z",
       "analyzedAt": null
     },
     {
@@ -2425,6 +2473,45 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-16T16:02:52.304Z",
       "updatedAt": "2026-12-16T16:02:52.304Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "50d0c9192d878546dcc8c08621ee0c394bbe058e04c3649ee2f0aa1030d53999",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "China's Northern Copper subsidiary to sign three-year copper concentrate purchase agreement, locking in raw material supply for 2027-2029",
+      "summary": "China's Northern Copper subsidiary to sign three-year copper concentrate purchase agreement, locking in raw material supply for 2027-2029 BigGo Finance",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fcVA4S3M0V2JabmEwaFdBUFhiVERHLWRBcDMzdGM1R3dGVGcxTy0temJvc3hRTlViMURpWUJOWHlEbVlpMVR1SXFVQmxUSFRuOGNJU20tMWFibF9jWkRnSXVsUVlQVk9veWNUaUd1b19kYldBQlE?oc=5",
+      "publishedAt": "2026-12-17T01:45:00.000Z",
+      "priority": 40,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply",
+        "categories": [
+          "SUPPLY",
+          "CHINA"
+        ],
+        "region": "China",
+        "regions": [
+          "China"
+        ],
+        "summary": "China's Northern Copper subsidiary to sign three-year copper concentrate purchase agreement, locking in raw material supply for 2027-2029 BigGo Finance",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-17T03:16:34.455Z",
+      "updatedAt": "2026-12-17T03:16:34.455Z",
       "analyzedAt": null
     },
     {
@@ -5179,6 +5266,42 @@
       "analyzedAt": null
     },
     {
+      "id": "3d71b5bdf8757c5615fdefb2794070ed4f684e68de8ee047368c03117383b54e",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "리오틴토, 인도 알루미늄 제련소 건설 추진…현지 대형 금속업체 힌달코와 맞손",
+      "summary": "리오틴토, 인도 알루미늄 제련소 건설 추진…현지 대형 금속업체 힌달코와 맞손 더구루",
+      "source": "더구루",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xam9PS1pjN0pncVBtcGE2aFpOeGhNNHNGczVfSmN1NFFJUlZFWmJHMzZCUElZR0txcU4zRWZlZU1XcF9BcUZObFg2SHVvRnhhZDhya2pRWnZvOWthMnB5NUZ1SQ?oc=5",
+      "publishedAt": "2026-12-17T00:39:33.000Z",
+      "priority": 38,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Smelter",
+        "categories": [
+          "SMELTER"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "리오틴토, 인도 알루미늄 제련소 건설 추진…현지 대형 금속업체 힌달코와 맞손 더구루",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-17T03:16:34.455Z",
+      "updatedAt": "2026-12-17T03:16:34.455Z",
+      "analyzedAt": null
+    },
+    {
       "id": "4253ffd4b06b1108ff3b37cbf5aac6983375a7600bef0d145373162461aafb75",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -7088,46 +7211,6 @@
       "analyzedAt": null
     },
     {
-      "id": "750d30ff97c7f208c4e7a9e7edb7219a08b2a2a7fe73c9b10fcd78cb4e5b039c",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "China's concentrate-fed copper smelting capacity nears a ceiling in 2026, official says",
-      "summary": "China's concentrate-fed copper smelting capacity nears a ceiling in 2026, official says marketscreener.com",
-      "source": "marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWGlLc184cDZ0Z0RFOEVZa1dLNF9uTjVzTnlWeU5uZldCY0xVOXdNN25TQ1pVLXVtclgwQnlpNGxHVk5ueld3ODZEVkVrOE9qaDdrWlc2Z3k5QmhZSW50dGh2SlQyc3dUeWk4bHcwck5LR1ZsNWlPa3lHU09wT18wOVNxODh2VEJmZ0E5VVdJTlVPRkpXWmw4SzVMN0xKTnEtb3ZacWRBVmNqTlRxZTlkcHgyaWJ0MlR0NEFvSmRUdUsycGxrOXB4WC1NYnNwa21wWWpEb2Jn?oc=5",
-      "publishedAt": "2026-11-17T03:06:18.000Z",
-      "priority": 35,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Capacity",
-        "categories": [
-          "SMELTER",
-          "CHINA",
-          "CAPACITY"
-        ],
-        "region": "China",
-        "regions": [
-          "China"
-        ],
-        "summary": "China's concentrate-fed copper smelting capacity nears a ceiling in 2026, official says marketscreener.com",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "MEDIUM_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-17T03:11:58.318Z",
-      "updatedAt": "2026-11-17T03:11:58.318Z",
-      "analyzedAt": null
-    },
-    {
       "id": "345ca7ccb126e8871fc098d1a67ce32b6248c6f7688d0251fe2c90cdc65a974e",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -8566,78 +8649,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-07T13:31:19.711Z",
       "updatedAt": "2026-12-08T03:12:36.139Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "182956b12e5d1b7b2d5164416798dc4efca760889581638d7235963f7fbe2fbc",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Copper Plunges As Doubts Grow About AI Data Center Demand",
-      "summary": "Copper Plunges As Doubts Grow About AI Data Center Demand Forbes",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0pPVDdaRENwRl9fd3kzOWxwNFZEZHktbV9vV3BJQ2VpUk5ONTFmVjZPUXBYUjYtSVJPQ0lab0ZkbGVKa29DU3dWOEZYN2o4OEJOV1hpeENydTB1ZG5XVDY0a2FlcWFwVjVZWDFyLTZfZXNLMF9zWW53Y2NWenUtVnpjcmNJRTk4MTFvWXo3VlY2NHBUeFh3cFVyZlljUGItcmJfOWFDM2pHVXhsSm8yTQ?oc=5",
-      "publishedAt": "2026-11-17T02:25:30.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Demand",
-        "categories": [
-          "DEMAND"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Copper Plunges As Doubts Grow About AI Data Center Demand Forbes",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-17T03:11:58.318Z",
-      "updatedAt": "2026-11-17T03:11:58.318Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "12034e2b9a645b523e0949dc9bf975f8c8a1bb73245e391b94cab8f611f62574",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Atalaya Mining Copper And 2 British Undervalued Stocks To Watch",
-      "summary": "Atalaya Mining Copper And 2 British Undervalued Stocks To Watch Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmNzbmEyRXFFaFJFVmNManYyWUlUdHdFQkVRT1QzVTJJVjVqUngxWEhQUFlOUlA1SGxkYnBVbm5zZUs0LUpfbkRqY1RVZHlKMzNjaW1LY3lScU14em0yLWVudEgzOEwyMmVQRllSYVMzU0t5QW1aS3FvU2FHN0twcXdGc1pBWkg2bFhtSC1icW1ZSi1rMXY3bFNoSk8?oc=5",
-      "publishedAt": "2026-11-17T01:08:00.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Atalaya Mining Copper And 2 British Undervalued Stocks To Watch Yahoo Finance",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-17T03:11:58.318Z",
-      "updatedAt": "2026-11-17T03:11:58.318Z",
       "analyzedAt": null
     },
     {
@@ -17714,7 +17725,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-16T16:02:52.304Z",
-      "updatedAt": "2026-12-16T23:04:20.197Z",
+      "updatedAt": "2026-12-17T03:16:34.455Z",
       "analyzedAt": null
     },
     {
@@ -17754,27 +17765,27 @@
       "analyzedAt": null
     },
     {
-      "id": "f60758b24557423dd52a686b251b44d68136405b17266f66173abc32f4a3c062",
+      "id": "a91a1ede5131d4c5e633299db97128f1f7477f4af8ee21435a9c4423082fb69d",
       "commodity": "COPPER",
       "subCommodity": null,
-      "title": "Great Southern Copper appoints WSP to assess Mostaza development potential",
-      "summary": "Great Southern Copper appoints WSP to assess Mostaza development potential Vox Markets",
-      "source": "Vox Markets",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSDVJb081ZU5ybXFGZWhuVjFTVHByd2VHY2NoN1MyUy0zbWY0N2p6Mlp6VzFCZEFrRGF4aXJqSHFESWI2eGZ5NTV3bDBHTU9Na3BVb0Y3WXBZVU1KRy1Mc2wtRDFIM3ZuS1U5c01RMnNwY0RkMXFTX2hTNUlYOXBVb0dHeExVbzdpVUJQZWt2bHY0THhhMGpTM0stcTRfSWFjcUx1bmxweU9tMzlnNE5F?oc=5",
-      "publishedAt": "2026-12-16T19:50:39.000Z",
+      "title": "구리, 공급 우려에 1년래 최저치서 반등",
+      "summary": "구리, 공급 우려에 1년래 최저치서 반등 TradingView",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03eVZZdE56TER5aUhTX3hESG5NSlJpajF4dnhGbHZ2dm4xV2FnaF9OUmlvM1I1d1RlYlM2ZzhsSU5idDc2LWhucXpDYUZkMnBYRU0zWnRqaXc2WXF3NWRSQ3BQRnZmaDhad2tObzBNN1RINzNPRGxJaA?oc=5",
+      "publishedAt": "2026-12-16T22:13:31.000Z",
       "priority": 34,
       "reasonForCodexReview": "Rule direction is unclear",
       "ruleAnalysis": {
         "importance": "MEDIUM",
         "marketImpact": "Unclear",
         "procurementImpact": "UNCLEAR",
-        "category": "General",
+        "category": "Supply",
         "categories": [
-          "COMPANY"
+          "SUPPLY"
         ],
         "region": "Unclear",
         "regions": [],
-        "summary": "Great Southern Copper appoints WSP to assess Mostaza development potential Vox Markets",
+        "summary": "구리, 공급 우려에 1년래 최저치서 반등 TradingView",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
@@ -17785,80 +17796,8 @@
       },
       "codexAnalysis": null,
       "codexStatus": "PENDING",
-      "queuedAt": "2026-12-16T23:04:20.197Z",
-      "updatedAt": "2026-12-16T23:04:20.197Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "98b9ba7c3e95dd57211231714f5b44bf2afd862c4d12448a68277ee9d54d3086",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Southern Copper (SCCO) Stock Looks Fairly Valued After Project Delays",
-      "summary": "Southern Copper (SCCO) Stock Looks Fairly Valued After Project Delays Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNXc3dheGt1VWwyVzlsNlFZQXEzU21hbVFiMlE2NXZxSHlqV25tNTFtdWFwNXh6Ync3Q1M1LXlsWjhWdXgwZmN4eEUwSDEySkczaV91YlY0bExYRGNZbzBDbTBNbzBwMjVnV1ZIVFV2OEQxZzdIcGJnSkxZSTdoT3kwZDNDUHZHQzZ6VlN3TktrM0x6VEwyb0FISWkzZw?oc=5",
-      "publishedAt": "2026-12-16T19:11:36.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PROJECT"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Southern Copper (SCCO) Stock Looks Fairly Valued After Project Delays Yahoo Finance",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "MEDIUM_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-16T23:04:20.197Z",
-      "updatedAt": "2026-12-16T23:04:20.197Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "35b8e56b98a12f449208c3b449a4ef13a820089643f23c371952c8d60619efa6",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Southern Copper (SCCO) Faces Its Toughest Quarter Since 2022",
-      "summary": "Southern Copper (SCCO) Faces Its Toughest Quarter Since 2022 Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlhGbFB4aGhWeVRGMFdNdTFKQTF3TkVIQ3FBTkRTaEIxdFRsRGU4aFBkM2ZQZldSS0JDWWp1alZHamJQall3alpnem9pNWxvbkpZeDI0VGZJN01aSXNiMnhrbWRnQkRPMU05M2hjemwtNTVnWXBwVktmU1Y3MERnajRiZEJKTGg0aTRDX1NiYVlwbGpqOWtvOEdEb1dtemllWUUwTzBZTjY?oc=5",
-      "publishedAt": "2026-12-16T17:13:07.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "COMPANY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Southern Copper (SCCO) Faces Its Toughest Quarter Since 2022 Yahoo Finance",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-16T23:04:20.197Z",
-      "updatedAt": "2026-12-16T23:04:20.197Z",
+      "queuedAt": "2026-12-17T03:16:34.455Z",
+      "updatedAt": "2026-12-17T03:16:34.455Z",
       "analyzedAt": null
     },
     {
@@ -18119,6 +18058,42 @@
       "analyzedAt": null
     },
     {
+      "id": "4f42666bd1b0c8213a4db738f79f124be76bae98c48c7e947b40dc917d1af8a6",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Is Southern Copper (SCCO) Undervalued As Its Stock Falls In The Copper Selloff?",
+      "summary": "Is Southern Copper (SCCO) Undervalued As Its Stock Falls In The Copper Selloff? Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaWtWOV9LSHRyX0JVYWxKRDdwN2d6NGlNMVV4V1lyZDVjVXNrOUdVWFZlM0F3ZFJfdWV3dEsxajYzcUtjYnZmMTBtclFDWDdYNk1URGxJX1FkM3hjZlNRQUt1dkp5NDFJbWVTR05PWm80SHAwbnV3a0plNXRkRHBXOEhoUFBzdS0zX3o3VDhBYzNieVdNUmRENVhHMGhJT2pzQ1NGbkVR?oc=5",
+      "publishedAt": "2026-12-16T18:18:27.000Z",
+      "priority": 32,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Is Southern Copper (SCCO) Undervalued As Its Stock Falls In The Copper Selloff? Yahoo Finance",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-17T03:16:34.455Z",
+      "updatedAt": "2026-12-17T03:16:34.455Z",
+      "analyzedAt": null
+    },
+    {
       "id": "a0b8e2d01f529ddc28666bb598dab12d7a020856ccf287ad3d0a5719eb9422fa",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -18197,6 +18172,114 @@
       "analyzedAt": null
     },
     {
+      "id": "f60758b24557423dd52a686b251b44d68136405b17266f66173abc32f4a3c062",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Great Southern Copper appoints WSP to assess Mostaza development potential",
+      "summary": "Great Southern Copper appoints WSP to assess Mostaza development potential Vox Markets",
+      "source": "Vox Markets",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSDVJb081ZU5ybXFGZWhuVjFTVHByd2VHY2NoN1MyUy0zbWY0N2p6Mlp6VzFCZEFrRGF4aXJqSHFESWI2eGZ5NTV3bDBHTU9Na3BVb0Y3WXBZVU1KRy1Mc2wtRDFIM3ZuS1U5c01RMnNwY0RkMXFTX2hTNUlYOXBVb0dHeExVbzdpVUJQZWt2bHY0THhhMGpTM0stcTRfSWFjcUx1bmxweU9tMzlnNE5F?oc=5",
+      "publishedAt": "2026-12-16T19:50:39.000Z",
+      "priority": 30,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Great Southern Copper appoints WSP to assess Mostaza development potential Vox Markets",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-16T23:04:20.197Z",
+      "updatedAt": "2026-12-17T03:16:34.455Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "98b9ba7c3e95dd57211231714f5b44bf2afd862c4d12448a68277ee9d54d3086",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Southern Copper (SCCO) Stock Looks Fairly Valued After Project Delays",
+      "summary": "Southern Copper (SCCO) Stock Looks Fairly Valued After Project Delays Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNXc3dheGt1VWwyVzlsNlFZQXEzU21hbVFiMlE2NXZxSHlqV25tNTFtdWFwNXh6Ync3Q1M1LXlsWjhWdXgwZmN4eEUwSDEySkczaV91YlY0bExYRGNZbzBDbTBNbzBwMjVnV1ZIVFV2OEQxZzdIcGJnSkxZSTdoT3kwZDNDUHZHQzZ6VlN3TktrM0x6VEwyb0FISWkzZw?oc=5",
+      "publishedAt": "2026-12-16T19:11:36.000Z",
+      "priority": 30,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "PROJECT"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Southern Copper (SCCO) Stock Looks Fairly Valued After Project Delays Yahoo Finance",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "MEDIUM_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-16T23:04:20.197Z",
+      "updatedAt": "2026-12-17T03:16:34.455Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "35b8e56b98a12f449208c3b449a4ef13a820089643f23c371952c8d60619efa6",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Southern Copper (SCCO) Faces Its Toughest Quarter Since 2022",
+      "summary": "Southern Copper (SCCO) Faces Its Toughest Quarter Since 2022 Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlhGbFB4aGhWeVRGMFdNdTFKQTF3TkVIQ3FBTkRTaEIxdFRsRGU4aFBkM2ZQZldSS0JDWWp1alZHamJQall3alpnem9pNWxvbkpZeDI0VGZJN01aSXNiMnhrbWRnQkRPMU05M2hjemwtNTVnWXBwVktmU1Y3MERnajRiZEJKTGg0aTRDX1NiYVlwbGpqOWtvOEdEb1dtemllWUUwTzBZTjY?oc=5",
+      "publishedAt": "2026-12-16T17:13:07.000Z",
+      "priority": 30,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Southern Copper (SCCO) Faces Its Toughest Quarter Since 2022 Yahoo Finance",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-16T23:04:20.197Z",
+      "updatedAt": "2026-12-17T03:16:34.455Z",
+      "analyzedAt": null
+    },
+    {
       "id": "1c37665709bcf883df10c375417e5635812765d5552fc4bbdcbb1024b809b2ca",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -18229,7 +18312,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-16T16:02:52.304Z",
-      "updatedAt": "2026-12-16T23:04:20.197Z",
+      "updatedAt": "2026-12-17T03:16:34.455Z",
       "analyzedAt": null
     },
     {
@@ -18302,7 +18385,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-16T16:02:52.304Z",
-      "updatedAt": "2026-12-16T23:04:20.197Z",
+      "updatedAt": "2026-12-17T03:16:34.455Z",
       "analyzedAt": null
     },
     {
@@ -18448,78 +18531,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-15T11:28:35.415Z",
       "updatedAt": "2026-12-16T05:14:38.726Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "97932945bd676542cd2546e44191b976899f5a6f2af9016f600e11b5bfb8687f",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Copper Price Chart — CMCMARKETS:COPPERH2027",
-      "summary": "Copper Price Chart — CMCMARKETS:COPPERH2027 TradingView",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTEh4dmwxWTJ6YXI0anpSMEtTY3hLenA2V29QU0JaczNrbzhVV0hSNzF1eDNoY0EtOGwzcXRxWUNsRUdtUXVBb3pqcXF1MGpKX3NHU1ZUSlFocVU5Q1dVaWJGSnJFRnJQdlpyOWhsVlRsYjl2UGxuaGFPYnBHMEh5WVVTMkNEdXg2N3F2WDRBMnhNWXZGV1pVdWU1SV9HNG96Ty1LSC1WdlBNLWs1NDZ2b1NPYVA1Tkd3WnptV0FUaUtyb0xubnRXdVhvSC10QnNvRGY0?oc=5",
-      "publishedAt": "2026-12-11T22:03:25.000Z",
-      "priority": 30,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Copper Price Chart — CMCMARKETS:COPPERH2027 TradingView",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-12T18:57:54.008Z",
-      "updatedAt": "2026-12-13T07:58:44.172Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "465fcbfb4785a7420438abb002f56a52e60167cc506edc1090c778185fdd5051",
-      "commodity": "TIN",
-      "subCommodity": null,
-      "title": "디와이덕양, 공급자금융약정 주석 추가해 감사보고서 정정…매입채무 197,264백만원",
-      "summary": "디와이덕양, 공급자금융약정 주석 추가해 감사보고서 정정…매입채무 197,264백만원 파이낸스투데이",
-      "source": "파이낸스투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MeDhoTGxsV3NYRXBHX1ZsRlJIUy1Gb0VwN2h5Z2dBU2pjUmdxZFlGTW1ZRElpTDdzY08xMm1vVHFJbzJaaXZKRnJPNGZGQ092enlpYWFvcXRkdnRaN2I4VVhYN3RNUXJYNHA5MQ?oc=5",
-      "publishedAt": "2026-12-11T08:04:31.000Z",
-      "priority": 30,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply",
-        "categories": [
-          "SUPPLY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "디와이덕양, 공급자금융약정 주석 추가해 감사보고서 정정…매입채무 197,264백만원 파이낸스투데이",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-11T09:52:44.414Z",
-      "updatedAt": "2026-12-12T03:24:10.685Z",
       "analyzedAt": null
     }
   ]
