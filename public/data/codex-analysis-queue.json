@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:08:44.684Z",
+  "generatedAt": "2026-12-18T22:00:59.200Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -515,6 +515,16 @@
       "codexStatus": "PENDING",
       "source": "더구루",
       "publishedAt": "2026-12-17T05:08:49.000Z"
+    },
+    {
+      "id": "37b899b14ddad3cbe8151baf58b6f900c21d1a9fc00734782159c3860346aaee",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Highland Valley Copper strike talks hit pension impasse after progress on safety",
+      "reasonForCodexReview": "Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "Castanet Kamloops",
+      "publishedAt": "2026-12-18T18:11:39.000Z"
     },
     {
       "id": "3d6f50be2a3a813984ef7fea74040a3375ccab8516632acfe9f87c54e179041d",
@@ -1537,16 +1547,6 @@
       "publishedAt": "2026-12-08T22:39:00.000Z"
     },
     {
-      "id": "5e570af735befd83366d0b4bb7b0e7a8ea8a0a40d9eefc7a1b635e57aa28058d",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Southern Copper Falls as Copper Futures Sink and Macro Pressure Hits Miners",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Quiver Quantitative",
-      "publishedAt": "2026-11-18T21:21:00.000Z"
-    },
-    {
       "id": "9b1a01329b463c4b29137e54e9131e3e237c1fa8177cde8b07ac7a7c5495af33",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -2287,14 +2287,14 @@
       "publishedAt": "2026-12-18T15:42:21.000Z"
     },
     {
-      "id": "88e2290ea11d40e81dcea7b251442752b43cd92597edb02047496e0e567fee94",
-      "commodity": "ALUMINUM",
+      "id": "0c2492b04de6451f53fd32ddb77f0e5e07676250b7e0c29a2177c3d5fb1f06dc",
+      "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "Report urges EU policy shift as aluminium output shrinks",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "title": "Chile's Minera Carola to pump US$340mn into nearly doubling copper output and building a new",
+      "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "Aluminium International Today",
-      "publishedAt": "2026-12-18T12:49:29.000Z"
+      "source": "BNamericas",
+      "publishedAt": "2026-12-18T18:42:11.000Z"
     },
     {
       "id": "3b47ebb60b352f7ac9f6f3293a47038079a8ff031c211a063c1f436a442421f2",
@@ -2305,26 +2305,6 @@
       "codexStatus": "PENDING",
       "source": "The Media Line",
       "publishedAt": "2026-12-07T08:56:50.000Z"
-    },
-    {
-      "id": "a9b4ac80cc163e701f97402bfb63bbfd8d4d184343eacc25d1ff6442fd600383",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Koryx’s bigger Haib copper plan tops $2B",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Canadian Mining Journal",
-      "publishedAt": "2026-11-18T18:40:46.000Z"
-    },
-    {
-      "id": "1905116dbba75940d1f904e2baa7249836a3859770adae2e73aa046b52f77868",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Copper forecast: risk-off mood and demand worries sink prices below $6",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "StoneX",
-      "publishedAt": "2026-11-18T18:13:47.000Z"
     },
     {
       "id": "b4032614b05809e8f92eed94b70817082242fb00b2ef9689c7bdcc3ba237897f",
@@ -2375,26 +2355,6 @@
       "codexStatus": "PENDING",
       "source": "Geomechanics.io",
       "publishedAt": "2026-11-19T00:23:54.000Z"
-    },
-    {
-      "id": "0899249000a0dc8b1f517e857dbfbbc1d6af6e6ef7201a5add430bbcd5cc5722",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Sumitomo Metal Mining hunts South American copper stakes to close gap on 300,000-tonne goal",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "TradingView",
-      "publishedAt": "2026-11-18T20:59:07.000Z"
-    },
-    {
-      "id": "14bb36aba37cb1bc48dde6a6b9480cbd3b7e8c28a39749c9f6a3b8a36b287d05",
-      "commodity": "TIN",
-      "importance": "MEDIUM",
-      "title": "Tin falls 10.6% on Fed bets; Brazil export revenue peaks",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Shanghai Metals Market",
-      "publishedAt": "2026-11-18T19:32:00.000Z"
     },
     {
       "id": "7af940b012647bc219964f4ec60eb7443b158e860f553ea900a6bf3b9a938517",
@@ -4847,44 +4807,34 @@
       "publishedAt": "2026-12-18T15:03:05.000Z"
     },
     {
-      "id": "52ee30faa07b51173a0c31f998f4aaba41e7768fd1bf16d348c4a6c72b316a6f",
-      "commodity": "TIN",
-      "importance": "MEDIUM",
-      "title": "글로벌 주석 공급망 불안 속에 말레이시아 '보완적 공급거점' 부상",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "더구루",
-      "publishedAt": "2026-12-18T15:00:13.000Z"
-    },
-    {
-      "id": "a8f226a1eebaa1a9ff16a182763999a6b2138dfb9bf1ae34f615e7df9e5294f2",
+      "id": "86e87958aa9974c8fc3c8d47adb39b9efbd48d158b6430fed717613ca922c9dc",
       "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "Argentina targets 1.6Mt of copper output by 2035 as mining investments under RIGI reach US$19.8bn",
+      "title": "American Pacific Mining's Madison Copper-Gold Project Featured on Full Measure with Sharyl Attkisson",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "BNamericas",
-      "publishedAt": "2026-12-18T14:42:15.000Z"
+      "source": "kalkine.ca",
+      "publishedAt": "2026-12-18T21:30:00.000Z"
     },
     {
-      "id": "5927985627c32c9033d8f5c2b37aa604e3c8cecaaca07866e1e8b032eb201d2e",
-      "commodity": "COPPER",
+      "id": "fdbf84e8c706f923e2a69e9df06685416f71eb76d1e231af2bc93b3a3ec6320b",
+      "commodity": "MOLYBDENUM",
       "importance": "MEDIUM",
-      "title": "Lobito Atlantic Railway sends 12,000 t of copper to the US",
+      "title": "Utah Mine’s 85% Molybdenum Cut Hands 2027 Contract Pricing to Producers",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "Railway Supply",
-      "publishedAt": "2026-12-18T14:32:51.000Z"
+      "source": "Crux Investor",
+      "publishedAt": "2026-12-18T18:33:45.000Z"
     },
     {
-      "id": "60a098d1d636fa3a04d09f60a8192e2f118907e4ab892432dc925adaac23485d",
-      "commodity": "COPPER",
+      "id": "38368950457c671cfe8362441c42e7c0dd2eb2d8e79df5ee62c0fac376c4294c",
+      "commodity": "ALUMINUM",
       "importance": "MEDIUM",
-      "title": "Friday’s Biggest Dividend Stock Calls From Wall Street: Citigroup, DT Midstream, Southern Copper, Wells Fargo and More",
-      "reasonForCodexReview": "Rule direction is unclear",
+      "title": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
       "codexStatus": "PENDING",
-      "source": "24/7 Wall St.",
-      "publishedAt": "2026-12-18T13:52:00.000Z"
+      "source": "Yahoo",
+      "publishedAt": "2026-12-18T18:33:34.000Z"
     },
     {
       "id": "ea99327ca96f877e7a4b4e8457534c315fe67811bfbf45347713d40c0b0a827e",
@@ -4967,6 +4917,16 @@
       "publishedAt": "2026-12-16T18:18:27.000Z"
     },
     {
+      "id": "88e2290ea11d40e81dcea7b251442752b43cd92597edb02047496e0e567fee94",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "Report urges EU policy shift as aluminium output shrinks",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "Aluminium International Today",
+      "publishedAt": "2026-12-18T12:49:29.000Z"
+    },
+    {
       "id": "a0b8e2d01f529ddc28666bb598dab12d7a020856ccf287ad3d0a5719eb9422fa",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -5005,6 +4965,46 @@
       "codexStatus": "PENDING",
       "source": "S&P Global",
       "publishedAt": "2026-12-17T22:35:57.000Z"
+    },
+    {
+      "id": "52ee30faa07b51173a0c31f998f4aaba41e7768fd1bf16d348c4a6c72b316a6f",
+      "commodity": "TIN",
+      "importance": "MEDIUM",
+      "title": "글로벌 주석 공급망 불안 속에 말레이시아 '보완적 공급거점' 부상",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "더구루",
+      "publishedAt": "2026-12-18T15:00:13.000Z"
+    },
+    {
+      "id": "a8f226a1eebaa1a9ff16a182763999a6b2138dfb9bf1ae34f615e7df9e5294f2",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Argentina targets 1.6Mt of copper output by 2035 as mining investments under RIGI reach US$19.8bn",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "BNamericas",
+      "publishedAt": "2026-12-18T14:42:15.000Z"
+    },
+    {
+      "id": "5927985627c32c9033d8f5c2b37aa604e3c8cecaaca07866e1e8b032eb201d2e",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Lobito Atlantic Railway sends 12,000 t of copper to the US",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Railway Supply",
+      "publishedAt": "2026-12-18T14:32:51.000Z"
+    },
+    {
+      "id": "60a098d1d636fa3a04d09f60a8192e2f118907e4ab892432dc925adaac23485d",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Friday’s Biggest Dividend Stock Calls From Wall Street: Citigroup, DT Midstream, Southern Copper, Wells Fargo and More",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "24/7 Wall St.",
+      "publishedAt": "2026-12-18T13:52:00.000Z"
     }
   ]
 }
