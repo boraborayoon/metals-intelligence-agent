@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:37:31.133Z",
+  "generatedAt": "2026-12-18T05:56:32.199Z",
   "items": [
     {
       "id": "f891dcbc97efa6ba50c099c3eed4cbdd6a9f5496bb48582f144fd19481846202",
@@ -88,6 +88,50 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-08T03:12:36.139Z",
       "updatedAt": "2026-12-08T03:12:36.139Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "c6dd7d7620c3d1a4b20ca66895629ef6efe5600d0e429b0baea366cba40789be",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "[구리 시황] AI 반도체주 반등에 구리 3.5% 상승…콩고 수출 제한도 영향",
+      "summary": "[구리 시황] AI 반도체주 반등에 구리 3.5% 상승…콩고 수출 제한도 영향 산업일보",
+      "source": "산업일보",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFByUjUzeDZ4c3VQb3NfS1dDVXItR3lKVFRQcV9fM3BUWVJZNm50bWNWNzFMczlzTVQtRldCOFkwQkdGelM0?oc=5",
+      "publishedAt": "2026-12-18T00:44:39.000Z",
+      "priority": 59,
+      "reasonForCodexReview": "HIGH importance; Material event taxonomy",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Regulation",
+        "categories": [
+          "EXPORT",
+          "REGULATION"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "[구리 시황] AI 반도체주 반등에 구리 3.5% 상승…콩고 수출 제한도 영향 산업일보",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "수출 제한"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk",
+          "Export Restriction"
+        ],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-18T05:56:32.199Z",
+      "updatedAt": "2026-12-18T05:56:32.199Z",
       "analyzedAt": null
     },
     {
@@ -8653,78 +8697,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-07T13:31:19.711Z",
       "updatedAt": "2026-12-08T03:12:36.139Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "5e439d5fb0653ecbaccfd72791c9b465e0d5dbad7b1cc09fac93acdc5401951e",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "LS MnM, 암스테르담에 유럽지사 설립... 구리 제련용 재활용 원료 확보",
-      "summary": "LS MnM, 암스테르담에 유럽지사 설립... 구리 제련용 재활용 원료 확보 시장경제신문",
-      "source": "시장경제신문",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pUmNlaGVISmhfZHBRQ1EwYUI3WVBjU0MwU3VLR0NlWkIyejAwRl9GaWUzZHltSExySkI1YTU2VUVuYzFwOHVwZUpsc0g4MEVHVmVnbDk5WkQ4NElobVNFbk96eS14a3RHM1ItbVJKa1I?oc=5",
-      "publishedAt": "2026-11-18T02:50:23.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Smelter",
-        "categories": [
-          "SMELTER"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "LS MnM, 암스테르담에 유럽지사 설립... 구리 제련용 재활용 원료 확보 시장경제신문",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-18T02:54:53.273Z",
-      "updatedAt": "2026-11-18T02:54:53.273Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "36b77ac4220070276752aa985add47e8cefcdac74ba003ca205ef89db7cfbb98",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "구리값 조정에도 공급 기대는 여전…신용·미수 상환은 연5%대로",
-      "summary": "구리값 조정에도 공급 기대는 여전…신용·미수 상환은 연5%대로 아시아경제",
-      "source": "아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JWGpzcUN6eFJxTTZ1SGFNLTRwYklXblQ3bWIwb3gya0FCZXlpVVNwTm1JQjhONDJ4d2h4RWJCejNUdVN3TVp1YW8zQWRjbUxDX2tUQ3ZjRU1NY1hicFNHMw?oc=5",
-      "publishedAt": "2026-11-18T01:19:00.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply",
-        "categories": [
-          "SUPPLY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "구리값 조정에도 공급 기대는 여전…신용·미수 상환은 연5%대로 아시아경제",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-18T02:54:53.273Z",
-      "updatedAt": "2026-11-18T02:54:53.273Z",
       "analyzedAt": null
     },
     {
@@ -17915,6 +17887,115 @@
       "analyzedAt": null
     },
     {
+      "id": "b5ae77254c051c3de4dee1a17dedcb0f9be32ffe99383b558f789e49b5857002",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "Aluminum casting futures rebound, spot stabilizes but lacks momentum for a rebound [ADC12 Price Daily Review]",
+      "summary": "Aluminum casting futures rebound, spot stabilizes but lacks momentum for a rebound [ADC12 Price Daily Review] Shanghai Metals Market",
+      "source": "Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOckpvYVR2bDZJWjI0dVIyX2FYXzRYbjhhR3NDTHJmUFh5OTh4LTkyUlozc3doWkV5R3RhdFg2dDU3SGZXTFRycTBBZTN0NUpLMEJNNGtobnJ3MklVTkZadnlqc3RYRGNRT0xmTWVnLV9IS3pyWUhXQ3hVT2lib0VCSmIxbG9Gejh4NUV0bHhPcGRBcUVhdERJVUpBRVExX2hSa0VJYTVkM3I1RDFQeTZVUUxzLW5fOXk5MFBUWmZ0VHVVMlpHVzFrT2EtX25nYnE2akE2eHhVUl9zc0lqSjVCdDhjQ1VBZm5xYUV2QnNVc0xyUlZ0TXdCZ3IyZVcwbm1vMWFqdU9OZ2htMlpKRWc?oc=5",
+      "publishedAt": "2026-12-18T05:20:00.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "PRICE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Aluminum casting futures rebound, spot stabilizes but lacks momentum for a rebound [ADC12 Price Daily Review] Shanghai Metals Market",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-18T05:56:32.199Z",
+      "updatedAt": "2026-12-18T05:56:32.199Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "a55fa85dc0ff1d32931c391f1b787500752879e4c181c7c37606c7b5661b1e06",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Copper Basin vs Hiwassee Dam - Boys Junior Varsity Basketball 12/18/2026 | Watch Live & On Demand",
+      "summary": "Copper Basin vs Hiwassee Dam - Boys Junior Varsity Basketball 12/18/2026 | Watch Live & On Demand NFHS Network",
+      "source": "NFHS Network",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVm5RQXNFT2w4X2s0VjhKMnNUXzR0WmZ6bXRTNW9tN0pKdklDd25oUHFrcWNfdGYtUXZWMFdxUGxVdExiTUNQTzlXZ0tILVRrNHB0SXZna0lTb3B4NzVCVHk2NnJZNU9Zb3hFM2dBRUtMSGZSM0hwem9ZMUV3VkxMRE5XY2JMREYwX3Z5bFBSeGQ?oc=5",
+      "publishedAt": "2026-12-18T04:08:36.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Demand",
+        "categories": [
+          "DEMAND"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper Basin vs Hiwassee Dam - Boys Junior Varsity Basketball 12/18/2026 | Watch Live & On Demand NFHS Network",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-18T05:56:32.199Z",
+      "updatedAt": "2026-12-18T05:56:32.199Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "3b1623b4c5a610e4711bd397c171479137d1edea9a9e545a9c27cac1c8efadfe",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "콩고민주 \"현지기업 위장\"…아이반호·쯔진 구리광산 입찰 취소령",
+      "summary": "콩고민주 \"현지기업 위장\"…아이반호·쯔진 구리광산 입찰 취소령 이데일리",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcExiTmZMYk9WTjZuRWlIei1RN2VUZ0hSd0NwcEllUlItRGdvNnpCajFDTWpPdUYwZnVBXzgzMmhMY2dQTzhfcFpZYXRtZEZ3aFlxNE1Bd1NxOWMxTkFyVE1fa3FldzNONGRrNVhDa3doUVVxcGVYNUVaaUFha05FNw?oc=5",
+      "publishedAt": "2026-12-18T02:26:15.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE",
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "콩고민주 \"현지기업 위장\"…아이반호·쯔진 구리광산 입찰 취소령 이데일리",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-18T05:56:32.199Z",
+      "updatedAt": "2026-12-18T05:56:32.199Z",
+      "analyzedAt": null
+    },
+    {
       "id": "ea99327ca96f877e7a4b4e8457534c315fe67811bfbf45347713d40c0b0a827e",
       "commodity": "ALUMINUM",
       "subCommodity": null,
@@ -18323,6 +18404,48 @@
       "analyzedAt": null
     },
     {
+      "id": "2e8f84609192d855c371f7ed76a700dcf4667cffd9ec1c48122d0c5f2a11f234",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Thailand's scrap export duty raises supply concerns for China's copper, aluminum buyers",
+      "summary": "Thailand's scrap export duty raises supply concerns for China's copper, aluminum buyers S&P Global",
+      "source": "S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSXhBNmxQN2syVE9xZ2EwREJTQ2xKRnpCcFNaVVFBNC1aTk81SXRSOHlyOGk0Q1JJWl9yQnhVTXVuT29WQjNrNmUwell0el9pUHgydmVsa3BXUWl1M2JtRTdCdk1uR2ZaUG52bFlUWHZ0aDFXeFZZX1RGRXcwUjlxUVdYajRKUW4zMmU1dkVBenh1YnlCc3ROVkhudXBsN1VEVGowTGlmaW9WbVdUb3JEeEozX2NJaUpMb1pvNmFlTFFxTXJETGxaVFYyamlqbEFKRXFjcW92UEs0Wm1ubFl3SGVfVmpHd3JwTnpVSVc0bjg?oc=5",
+      "publishedAt": "2026-12-17T22:35:57.000Z",
+      "priority": 31,
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "SUPPLY",
+          "LOGISTICS",
+          "EXPORT",
+          "TARIFF",
+          "CHINA"
+        ],
+        "region": "China",
+        "regions": [
+          "China"
+        ],
+        "summary": "Thailand's scrap export duty raises supply concerns for China's copper, aluminum buyers S&P Global",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-18T05:56:32.199Z",
+      "updatedAt": "2026-12-18T05:56:32.199Z",
+      "analyzedAt": null
+    },
+    {
       "id": "c7e84238ad20e9b1a8700c6eb37b05e17908019c0b04b7609798c9d5e93e738b",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -18355,7 +18478,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-17T16:37:57.795Z",
-      "updatedAt": "2026-12-18T00:37:31.133Z",
+      "updatedAt": "2026-12-18T05:56:32.199Z",
       "analyzedAt": null
     },
     {
@@ -18391,7 +18514,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-17T16:37:57.795Z",
-      "updatedAt": "2026-12-18T00:37:31.133Z",
+      "updatedAt": "2026-12-18T05:56:32.199Z",
       "analyzedAt": null
     },
     {
@@ -18428,117 +18551,6 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-17T20:48:53.230Z",
-      "updatedAt": "2026-12-18T00:37:31.133Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "f07bde2545f518bcc82a85cb497402cb66014bd34dda51b3e8396e6c48a5902e",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Talon makes second Boulderdash nickel-copper discovery",
-      "summary": "Talon makes second Boulderdash nickel-copper discovery Canadian Mining Journal",
-      "source": "Canadian Mining Journal",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQkNHNWZpLS1tZFNYdXNsam1XVWN5QVY2SEtvNkRJOTFwanU3SC10SzE1amR6M0d4REFucTZvOTBKME9ZYndCS3k4ZlVHWnlOc2x0eW1NYXpieFEtRzM2SERvRFQ1TkJmYk9rYnhIUFVvcXJXZWZ3bnA2N0c5Um9RRkNhQmJMTU9LQkljVG1mV2REeVdXeC14Z3VSRHBEMEE?oc=5",
-      "publishedAt": "2026-12-17T16:38:07.000Z",
-      "priority": 30,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Talon makes second Boulderdash nickel-copper discovery Canadian Mining Journal",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-17T20:48:53.230Z",
-      "updatedAt": "2026-12-18T00:37:31.133Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "79829858a459762700aa2b7aaf7ac0ffafc7fcb3b9c873a2989b2d9c5de46264",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Smelter Losses Put Copper’s 2027 Surplus in Doubt at a One-Year Low",
-      "summary": "Smelter Losses Put Copper’s 2027 Surplus in Doubt at a One-Year Low Crux Investor",
-      "source": "Crux Investor",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1VVdHVQTzlXMmVOQ1dBVzVOR3VLZmp4UzFjZkNKMGZYUFVJNzJMY1M2SEp2dHU5d09OQjRWaGl4RFJiTTg3NFRsQnVmMEpaV2ZxZ21DOHphT1NnbWxKNjg3VE1HME5sdzJTZWU1YTJjbzROQzdKWmxmUkZKWG80Ymx2UVRUQkdFd29iZDd1SXgxYmhmWThWUG5QcUFWSS1KbWNn?oc=5",
-      "publishedAt": "2026-12-17T16:38:36.000Z",
-      "priority": 30,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply",
-        "categories": [
-          "SUPPLY",
-          "SMELTER"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Smelter Losses Put Copper’s 2027 Surplus in Doubt at a One-Year Low Crux Investor",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-17T20:48:53.230Z",
-      "updatedAt": "2026-12-18T00:37:31.133Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "e2c02c7a52f182df82a3bfe4ec54a2d1e526aac16e1f25a336197ff25ed29657",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Secretary of Mining of Argentina: \"copper will add US$63.6bn in exports by 2035\"",
-      "summary": "Secretary of Mining of Argentina: \"copper will add US$63.6bn in exports by 2035\" BNamericas",
-      "source": "BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT0g3ZjI0MXAxWjh1dkxDcmRmTm9XM0dMSTBHeWVIWDBjZ1NhN3Z5Wl9FTVdFYmpWRjFsWml6Z0RaSUEyN2hMX29FQkdRSzdZR3FsaVJLTkpaZVBnR1lrRlBfbWQ3cEVkVkVjYWJabkxIQl9KYUVRMmFHQ2VUYUdyTjBSTk1FRmdKMEZEalZBWGxnZEVKdjNyeFM4WGFlcmFZeV9uQkQxNE1lZ0VkWW1vRk9yUFM?oc=5",
-      "publishedAt": "2026-12-17T14:33:46.000Z",
-      "priority": 30,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE",
-          "LOGISTICS",
-          "EXPORT"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Secretary of Mining of Argentina: \"copper will add US$63.6bn in exports by 2035\" BNamericas",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-17T16:37:57.795Z",
       "updatedAt": "2026-12-18T00:37:31.133Z",
       "analyzedAt": null
     }
