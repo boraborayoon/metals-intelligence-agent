@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:33:42.277Z",
+  "generatedAt": "2026-12-19T23:34:51.580Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -165,16 +165,6 @@
       "codexStatus": "PENDING",
       "source": "LinkedIn",
       "publishedAt": "2026-12-08T11:39:26.000Z"
-    },
-    {
-      "id": "47d9f5521bbce275094a5cab0b3c1d24c80dd80fe81f6cc326380fea90e82670",
-      "commodity": "ALUMINUM",
-      "importance": "HIGH",
-      "title": "[글로벌 리스크 예측] 빈손 회담에 알루미늄 관세 인하 기대 28%…하루 새 7%p 하락",
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "코인리더스",
-      "publishedAt": "2026-11-19T23:04:55.000Z"
     },
     {
       "id": "5eb7a0fb21cf37bb0186e179b2d836bfea7550213ebc18800c82b5b9a75eb864",
@@ -1597,16 +1587,6 @@
       "publishedAt": "2026-12-08T22:39:00.000Z"
     },
     {
-      "id": "9b1a01329b463c4b29137e54e9131e3e237c1fa8177cde8b07ac7a7c5495af33",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "[구리 가격] 앤트로픽 IPO 기대에 기술주 강세…구리 하락세 진정",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "산업일보",
-      "publishedAt": "2026-11-19T23:08:56.000Z"
-    },
-    {
       "id": "9472a01cb2befb84109e87dcda55c63fdeaa042abf998f8a5bb052e35fa19ebe",
       "commodity": "MOLYBDENUM",
       "importance": "MEDIUM",
@@ -2375,26 +2355,6 @@
       "codexStatus": "PENDING",
       "source": "더구루",
       "publishedAt": "2026-11-20T00:02:40.000Z"
-    },
-    {
-      "id": "f37eb6d7d0ad029ccacc4fe179ac06ea4be895d540f5bc62045b4e6932ca0899",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "NH증권 \"구리가격 낙폭과대…투자의견 '중립'으로 하향\"",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "연합뉴스",
-      "publishedAt": "2026-11-19T23:32:09.000Z"
-    },
-    {
-      "id": "a0d2542d9285052b1ade96c6c18bb77af0042c76674ee8125b364b97a3cbedb1",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "AI 열풍 식자 구리값 급락…상하이는 재고 부족에 몸살",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "한국경제",
-      "publishedAt": "2026-11-19T22:44:39.000Z"
     },
     {
       "id": "c1ed03cff44e49b98582b953dda0124552a6456d81e898743441165b0d6dad75",
@@ -4807,6 +4767,36 @@
       "publishedAt": "2026-12-18T21:16:51.000Z"
     },
     {
+      "id": "f7202190c638df282bcacd8631a6546841f35726a05181917702d87553c5deb2",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "AI Data Centre Demand Fuels Copper Rush in Latin America as IEA Flags 25% Supply Gap",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "PrimeXBT",
+      "publishedAt": "2026-12-19T22:01:59.000Z"
+    },
+    {
+      "id": "2c13ac2663e5fb233218c37ee9c2ef6e51468d74c6899c0ef03ec1fd268c3142",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "앵글로아메리칸 칠레 로스브론세스 구리광산 10일 조업중단…수도 물길 오염에 비상",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "제민일보",
+      "publishedAt": "2026-12-19T21:19:26.000Z"
+    },
+    {
+      "id": "1000125580cd64ee0cdc1078d52fdb8583b08d24ce87938aa0ee36ee30f39d99",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "[월드 투데이] 구리는 AI주식처럼 흔들리는데 광석엔 웃돈 188달러…'가공비 0원'도 끝난 韓 제련 먹구름",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "위키리크스한국",
+      "publishedAt": "2026-12-19T20:50:00.000Z"
+    },
+    {
       "id": "ea99327ca96f877e7a4b4e8457534c315fe67811bfbf45347713d40c0b0a827e",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -5005,6 +4995,16 @@
       "codexStatus": "PENDING",
       "source": "Streetwise Reports",
       "publishedAt": "2026-12-18T17:36:16.000Z"
+    },
+    {
+      "id": "91bc7505b722f25478f294d545492be4e0e7fd37ab347abb43dcfde48f411625",
+      "commodity": "TIN",
+      "importance": "MEDIUM",
+      "title": "Tin demand tested by record prices",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Freddie Mitchell",
+      "publishedAt": "2026-11-09T11:51:25.000Z"
     }
   ]
 }
