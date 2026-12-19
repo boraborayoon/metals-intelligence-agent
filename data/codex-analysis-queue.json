@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:16:10.066Z",
+  "generatedAt": "2026-12-19T17:41:35.427Z",
   "items": [
     {
       "id": "f891dcbc97efa6ba50c099c3eed4cbdd6a9f5496bb48582f144fd19481846202",
@@ -44,6 +44,51 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-03T13:52:10.996Z",
       "updatedAt": "2026-12-03T13:52:10.996Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "63da238aa4972fbd308b749a2187a8b90ebbdeca165a8e9d29506d912fb58c68",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Anglo Faces Copper-Mine Shutdown After Fresh Spill in Chile",
+      "summary": "Anglo Faces Copper-Mine Shutdown After Fresh Spill in Chile Bloomberg",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZFZHaW1WV1pVRmJvNmJHRnFVX05mcFZtZGxRRThuQjE0NkdhYXMxMGZ5NDFJd215eVNPclc1cng0TmhYUmpWdUo4OGpQemhDcEN6YmRIblRPc0xfUHluQ21BaFVnM1MxNVY2VlVSSVRPYWxITE40N3d4d2pYSWdwblRDNVNFYUM4NUVIVVFfNFMyZUpoVkVGa08xTEg5ZkVHSzBIckRkQ0FFQkR0aWpqbEZlZERfZndDYU9pQm1HcnJWakJ1aW5qbE96dV9rWmJnZVg4?oc=5",
+      "publishedAt": "2026-12-19T14:01:45.000Z",
+      "priority": 68,
+      "reasonForCodexReview": "HIGH importance; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Supply Disruption",
+        "categories": [
+          "MINE",
+          "DISRUPTION"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Anglo Faces Copper-Mine Shutdown After Fresh Spill in Chile Bloomberg",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "mine shutdown"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk"
+        ],
+        "urgent": true
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-19T17:41:35.427Z",
+      "updatedAt": "2026-12-19T17:41:35.427Z",
       "analyzedAt": null
     },
     {
@@ -221,6 +266,163 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-17T03:16:34.455Z",
       "updatedAt": "2026-12-17T03:16:34.455Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "6211cd1625be75aa6047a04d643847d7e53af5329ab35fa70c01983c5c059bae",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Anglo American halts operations at its Los Bronces copper mine in Chile following an order from the authorities",
+      "summary": "Anglo American halts operations at its Los Bronces copper mine in Chile following an order from the authorities marketscreener.com",
+      "source": "marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMHdFSzBLTE5vQmZGb3BQa24xVmMtaHNYZVl0Mmp4RjdyUW42ZmdYcEJHQ2FyZ0ZTWlVLeURVVFpNMkhudm0yWGlNQ2RHUkUzTVRlb1haMGdLQ0dBRzMzUzZTRlFBQmpEVjBqbDBlOUxyYnRtUmtBTVdKOWg0WEI3Nlg2Ty1aWWVfSDE4QkNuN0Q2MlRWbFZOVnlTS0hwZEdqMGJoUS1aRDFvaW1aWjNEaDdNTkhZMFAyNjlXc3NKSnFWbnV3aWwyN1JXSXB5bGxrd0RsX0F1NHFpX1VZUlRYR1kyUjNhTGc?oc=5",
+      "publishedAt": "2026-12-19T17:32:03.000Z",
+      "priority": 56,
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply Disruption",
+        "categories": [
+          "MINE",
+          "DISRUPTION"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Anglo American halts operations at its Los Bronces copper mine in Chile following an order from the authorities marketscreener.com",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-19T17:41:35.427Z",
+      "updatedAt": "2026-12-19T17:41:35.427Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "54065eed9937839a4dfdfc1086c5f74d69f98585cfb8edaab28d4a290f1f82c4",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "(NGLOY) Chile Halts Anglo American Copper Mine for 10 Days",
+      "summary": "(NGLOY) Chile Halts Anglo American Copper Mine for 10 Days GuruFocus",
+      "source": "GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOFFiUUo5NUROc0FDWEJhUjRQc3BtOGpWMFVDSFlveklyM0NrN29LU182ZnpGVzU0T2lGVXQ4VTBfYTRBcjIyUkMzbGZjaXhuY2V3Ym50SUItQzAzbjNVOTM4SVV3bGZiQklRXzlqZ21uakxQN1RyS24teTloelFrSFRtamstcHdULVM3RkYyX05CTWozWmNSLWFqQQ?oc=5",
+      "publishedAt": "2026-12-19T17:10:50.000Z",
+      "priority": 56,
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply Disruption",
+        "categories": [
+          "MINE",
+          "DISRUPTION"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "(NGLOY) Chile Halts Anglo American Copper Mine for 10 Days GuruFocus",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-19T17:41:35.427Z",
+      "updatedAt": "2026-12-19T17:41:35.427Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "97f141232fcd8b493001abceaff166157fecf80721b2ba8e9234ad42ccbff3a0",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Operations at Anglo American copper mine in Chile suspended after spill: ministry",
+      "summary": "Operations at Anglo American copper mine in Chile suspended after spill: ministry Citizen Digital",
+      "source": "Citizen Digital",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbEdLQlphMlQ3VjctX0NwZzZlQzc5eEU4N2ZNdkxfOW8yQ2xJTWJxTmJVZng3TWhZVUVXRzladlhjVjVLRU43TkpHYWJwTUJqelNwTVlWRjFtWDBWYlVBUjNYdS1JWEZGbWN5WE1Nbk1tek9idUV1ODFxSHppM1NsY1RFLWlZczRRSkh1QUZrSkFaaFMtQ1FXTzMzZTlKZUM1dWRjWHJpVzFUM2xVWkNoTTJFUmJ1QndiajZCZA?oc=5",
+      "publishedAt": "2026-12-19T16:55:58.000Z",
+      "priority": 56,
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply Disruption",
+        "categories": [
+          "MINE",
+          "DISRUPTION",
+          "POLICY"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Operations at Anglo American copper mine in Chile suspended after spill: ministry Citizen Digital",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-19T17:41:35.427Z",
+      "updatedAt": "2026-12-19T17:41:35.427Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "d4419333b620b0cda6aa775e5da893d0c3615620835f12abbd8b7f29a7ee318e",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Chile regulator seeks 30-day halt at Anglo American copper mine",
+      "summary": "Chile regulator seeks 30-day halt at Anglo American copper mine Investing.com",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY2JYWEVYWnhLZjgzRXRaZDNSTGpVeFdnM1lOS1VFRVRuSG03NjF5ejlxbjF4aVdHQWptd09VUWcxeWVnYVprdlRhd0RSSUdOZjVjb3h3dktGdHQ2SWFPZEN1NkY5eTBQX1BsWkR3a3lZazNCQkl0Z0dKbTJwZmpRWUc1RUtFX0FBMnlyUlhSVTZPbW01a09tX0w1SWZKYTRJOFBzWm1OV0NQNTRvMEpnQl91cFBJa09uQlcw?oc=5",
+      "publishedAt": "2026-12-19T14:36:41.000Z",
+      "priority": 56,
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply Disruption",
+        "categories": [
+          "MINE",
+          "DISRUPTION"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Chile regulator seeks 30-day halt at Anglo American copper mine Investing.com",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-19T17:41:35.427Z",
+      "updatedAt": "2026-12-19T17:41:35.427Z",
       "analyzedAt": null
     },
     {
@@ -1671,45 +1873,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-14T14:11:19.384Z",
       "updatedAt": "2026-12-14T14:11:19.384Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "8892163614b12aa51eb8dccde67938baadda6ad8422f2d6bcdd6bf54ddc8184d",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "ASIA COPPER WEEK-Codelco lowers China copper premium for 2027 in bid to boost sales, sources say",
-      "summary": "ASIA COPPER WEEK-Codelco lowers China copper premium for 2027 in bid to boost sales, sources say www.marketscreener.com",
-      "source": "www.marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN0ZWd2F6NkI1RWx3WnBYeVVTTkxYUjl4UEptZWpxblhWbUtzQnk2V0pJX3JkU2N3dEc5Y1NJQWthSHN5N3RLNnhzZEVKcE9oSnZmd2JOUlJDeEE2Z2xiX3RseExFbTJ1UXUydGplLXlVMU93ajJtamlraXFWV0tlSkRyVDNIMWJIcnJPMTh6MFBoUE1rZDZySGd3Ri1LUHNuQXluMmVaTXlZckYxbk83VXd3UlBSOE5vSWpGUFE2VTdEV3JwTzR2ZzJhUmJLNVR6eFI3c09RY1lRSERLUUlqM2Fn?oc=5",
-      "publishedAt": "2026-11-19T15:49:16.000Z",
-      "priority": 42,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE",
-          "CHINA"
-        ],
-        "region": "China",
-        "regions": [
-          "China"
-        ],
-        "summary": "ASIA COPPER WEEK-Codelco lowers China copper premium for 2027 in bid to boost sales, sources say www.marketscreener.com",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-19T18:40:52.635Z",
-      "updatedAt": "2026-11-19T18:40:52.635Z",
       "analyzedAt": null
     },
     {
@@ -8731,116 +8894,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-07T13:31:19.711Z",
       "updatedAt": "2026-12-08T03:12:36.139Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "98d0b98af33868fc1b5f0226f1523e1a859efd630643862fe22279d5a268ffc0",
-      "commodity": "ALUMINUM",
-      "subCommodity": null,
-      "title": "Sarginsons unveils world first lightweight aluminium subframe prototype",
-      "summary": "Sarginsons unveils world first lightweight aluminium subframe prototype Production Engineering Solutions",
-      "source": "Production Engineering Solutions",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTJMNnVab3VteHNwRTJ5V3REcWVhcVZlSzVqRWNTbS13eXdmeFRyMWVUWGFOWmxmOHhoVEJENkp0U1lfUlVwRnFYdHZxNFZtSndIUzFJVFFPb1pXOXhwS3N1YVBETEo3aEd3TXZJMnE0Z1ZyMkY2T3NfbFB3SGFDekZlMW9LZ3RYTHh3UGpLUnVodUg5SmRGcV9oMmk?oc=5",
-      "publishedAt": "2026-11-19T17:02:30.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Production",
-        "categories": [
-          "PRODUCTION"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Sarginsons unveils world first lightweight aluminium subframe prototype Production Engineering Solutions",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-19T18:40:52.635Z",
-      "updatedAt": "2026-11-19T18:40:52.635Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "ebb397b2ca2c8427108a89cca03a222296b3ea10cd8c30bc0675a36ea4dc9f27",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Talamore Mining (TSX:TALA): Gold, Copper and Critical Minerals Move Back Into Focus — Mid Cap Growth Stock",
-      "summary": "Talamore Mining (TSX:TALA): Gold, Copper and Critical Minerals Move Back Into Focus — Mid Cap Growth Stock kalkine.ca",
-      "source": "kalkine.ca",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRUVTNjFkcjhJaXhwbnQtaFhKNmlXVzdCWWVMVHNwWHBuV2JjRldJVndSYWxnMksyVzI1YklIWE9YUTZFUGFzUzBaYmJkNC1XaE9CcmlrbXpfTDVjd09PRG1mY3lsUWNEVkFNQlpVZWFIWTBHVTRwM1FxMWFNZDNlWHZMa3k2Q1ZWYkpOZ1RGQ2Iwa3BHUjNmLXd6dUZLSy05OTRhQm9Zel9zbWZmZWVyODNsMHdKNF9rOENkOVFHREx4MXpyZDlMTHJB?oc=5",
-      "publishedAt": "2026-11-19T16:55:00.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Talamore Mining (TSX:TALA): Gold, Copper and Critical Minerals Move Back Into Focus — Mid Cap Growth Stock kalkine.ca",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-19T18:40:52.635Z",
-      "updatedAt": "2026-11-19T18:40:52.635Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "4eb8f0a79466f5884ec1ad5fac1aeb3f422599ed69ecea946b28bbcdd83cde0c",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Mining Co. Advances High-Grade Copper Project as US Develops $12B Critical Minerals Reserve",
-      "summary": "Mining Co. Advances High-Grade Copper Project as US Develops $12B Critical Minerals Reserve Streetwise Reports",
-      "source": "Streetwise Reports",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdDFPQVpfLWV5WDZXX3M5c2dsbFZMRGNJZFdBSWM0ckFQUHR1LVBNWjRzNndPaGRBbWNBZ1p3YzVNdllmZnVMQzZiSVA2N2JsSGY4a2c0dDFsVGREblVCb0tsY0VSaUwxZFFHZlhaOF9ianFZWGlPMVdlcG43OTl2X2VWLW5GbGoxTVZFcEZpTHlrNm9kd0dVQjlGTDZ4LWdvVlU4cjFpVVlwdTZLQW84cjZFclJtV1lUeWQtQ2ViOUswdFM1WnpyclhRUmRWdzNBVmJQcDUtSkpfdnFWUzBxZEt1Wm9YWGdPRjN4X2JabGRMZ2UtX1U2aGtHWHZ2T00x?oc=5",
-      "publishedAt": "2026-11-19T14:30:51.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE",
-          "LOGISTICS",
-          "PROJECT"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Mining Co. Advances High-Grade Copper Project as US Develops $12B Critical Minerals Reserve Streetwise Reports",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "MEDIUM_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-19T18:40:52.635Z",
-      "updatedAt": "2026-11-19T18:40:52.635Z",
       "analyzedAt": null
     },
     {
@@ -18524,42 +18577,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-19T06:59:42.934Z",
       "updatedAt": "2026-12-19T06:59:42.934Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "6c177d65c3a294f328d95c0870792f5315a9887de5056cbe9e9ec952675daabf",
-      "commodity": "ALUMINUM",
-      "subCommodity": null,
-      "title": "Bread sold at Hannaford, Price Chopper recalled over aluminum worries",
-      "summary": "Bread sold at Hannaford, Price Chopper recalled over aluminum worries Times Union",
-      "source": "Times Union",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTVJyNG5wWjFMLXhObGxLS1E2aFVfMlktcmdIRnI0RGZGMldyRlJGQ2NYVlNXeDV4amgzZzV4MWJDQ3Z6bUJCM2NOMl9PTVVYclhTcFpUODBpM1pfelpfT1lSSl9HaENYTkx2SnRKcnpoZjZYTDA4cXdoX3hkX29NTmF4dlpnWktXNHdKdmRCOUxZU3VfRWYwV05uV0I?oc=5",
-      "publishedAt": "2026-12-17T14:50:44.000Z",
-      "priority": 26,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Bread sold at Hannaford, Price Chopper recalled over aluminum worries Times Union",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-19T13:16:10.066Z",
-      "updatedAt": "2026-12-19T13:16:10.066Z",
       "analyzedAt": null
     }
   ]
