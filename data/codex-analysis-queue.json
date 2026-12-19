@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:41:35.427Z",
+  "generatedAt": "2026-12-19T20:33:42.277Z",
   "items": [
     {
       "id": "f891dcbc97efa6ba50c099c3eed4cbdd6a9f5496bb48582f144fd19481846202",
@@ -89,6 +89,45 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-19T17:41:35.427Z",
       "updatedAt": "2026-12-19T17:41:35.427Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "429866f6707505a935abf6e0ad092b807ae6add9b067ac2b6426c368f90d0d95",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Chile Orders 10-Day Shutdown of Anglo American's Los Bronces Copper Mine After New Spill",
+      "summary": "Chile Orders 10-Day Shutdown of Anglo American's Los Bronces Copper Mine After New Spill BigGo Finance",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XR2ZrNUltZVhBNlBkM2FrTkRlWWF2Vk5VQXdfWldDbWFOTFNCdTBaUktHem9PcU14N0xHSEF5NDlMZnd1bHQyYkFEQWdZbnV3VDR5aGJ0cEE4cFZBTHZvNTNsc281N0tlTHFhWFh3SS1KbUdwZkE?oc=5",
+      "publishedAt": "2026-12-19T19:05:00.000Z",
+      "priority": 66,
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply Disruption",
+        "categories": [
+          "MINE",
+          "DISRUPTION"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Chile Orders 10-Day Shutdown of Anglo American's Los Bronces Copper Mine After New Spill BigGo Finance",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [],
+        "urgent": true
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-19T20:33:42.277Z",
+      "updatedAt": "2026-12-19T20:33:42.277Z",
       "analyzedAt": null
     },
     {
@@ -629,43 +668,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-08T14:30:54.705Z",
       "updatedAt": "2026-12-08T14:30:54.705Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "b74ee0ec5092bc98fcd9a6f09ef8fa56e99812cd58a5912d790742698a4ae2b7",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Atalaya Mining Copper rises 2.60% in Thursday's session",
-      "summary": "Atalaya Mining Copper rises 2.60% in Thursday's session Global Banking & Finance Review",
-      "source": "Global Banking & Finance Review",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQXzJuTld6Z2wwMEZvQWpjbDRLbU41blJFVURlZE1GVk93eHhFZnlOdlZrZVJiY1g2S1hCNFRPWDVsVFhBN3NpTk14Y0VYZTVpRU5PNlhyUnd4NnMxR0Q1aHpySzFaMGt2eF9yQUE2eHhTSkR3bXJXbkFHSlNzYS1XeG1mZ3MyVmpYTHNJbXh0TQ?oc=5",
-      "publishedAt": "2026-11-19T18:04:04.000Z",
-      "priority": 49,
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
-      "ruleAnalysis": {
-        "importance": "HIGH",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Regulation",
-        "categories": [
-          "MINE",
-          "REGULATION"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Atalaya Mining Copper rises 2.60% in Thursday's session Global Banking & Finance Review",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-19T18:40:52.635Z",
-      "updatedAt": "2026-11-19T18:40:52.635Z",
       "analyzedAt": null
     },
     {
@@ -1448,6 +1450,42 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-19T13:16:10.066Z",
       "updatedAt": "2026-12-19T13:16:10.066Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "85f1a8396f4cd70c96bbef25a33aea607eb871c66d8347904467e881807131c8",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "Canada expands 25% aluminium tariff to non-US goods with Russian inputs",
+      "summary": "Canada expands 25% aluminium tariff to non-US goods with Russian inputs AL Circle",
+      "source": "AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGhaUEJpek5nWFBIQWVXbHR4ZEJMYVVRcUFkcnN0OGVwakdNWTd6c3dOcC1lMUZOZVRyemZSWlRKNzNnbVFSNldQTTUyNWZGd1c0UkJjYlZZX0ExRTU3a0ZOU0lxRTg5eF9ZQlBoU0doaDloQk5MMUFuUC14RlBWSjFOUWMyaTJ3ZndkVXpJMWU1aDAtZGgxYjVoeWprSDUtNFE1djRHQmtJbWM?oc=5",
+      "publishedAt": "2026-12-19T17:20:00.000Z",
+      "priority": 49,
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Canada expands 25% aluminium tariff to non-US goods with Russian inputs AL Circle",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-19T20:33:42.277Z",
+      "updatedAt": "2026-12-19T20:33:42.277Z",
       "analyzedAt": null
     },
     {
@@ -18527,49 +18565,6 @@
         "keyEvidence": [],
         "confidence": "LOW",
         "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-19T06:59:42.934Z",
-      "updatedAt": "2026-12-19T06:59:42.934Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "ad782221f8f42065986494806ab85a824e8253f873816eaef8275edafe4978cf",
-      "commodity": "MOLYBDENUM",
-      "subCommodity": null,
-      "title": "Peru Overtakes Chile as China’s Molybdenum Ore Imports Double to $1.7bn",
-      "summary": "Peru Overtakes Chile as China’s Molybdenum Ore Imports Double to $1.7bn The China-Global South Project",
-      "source": "The China-Global South Project",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ2lYcmZQT3RGekstYVV6MnlId2RKMklGSWZYQXZfTkVwYmVXMml1RHNyU0hCYkVnOTI5SEpLWlltOV8tQVl5c0FiMkFndXkydE1Rb2VVYzRQQmphMEt5WWMyUG82RzRlcFp2YnBsY0RUcnRNREkySDRhMEIwcTd0TE5HSk1oX0ZHWVFLODhfSHlHanA5dzJ1UGRR?oc=5",
-      "publishedAt": "2026-12-18T17:43:16.000Z",
-      "priority": 29,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "LOGISTICS",
-          "IMPORT",
-          "CHINA",
-          "PROJECT"
-        ],
-        "region": "China",
-        "regions": [
-          "China",
-          "Chile",
-          "Peru"
-        ],
-        "summary": "Peru Overtakes Chile as China’s Molybdenum Ore Imports Double to $1.7bn The China-Global South Project",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "MEDIUM_TERM",
         "signals": [],
         "urgent": false
       },
