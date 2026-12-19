@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:59:42.934Z",
+  "generatedAt": "2026-12-19T13:16:10.066Z",
   "items": [
     {
       "id": "f891dcbc97efa6ba50c099c3eed4cbdd6a9f5496bb48582f144fd19481846202",
@@ -1208,6 +1208,44 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-18T18:08:44.684Z",
       "updatedAt": "2026-12-18T18:08:44.684Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "b3459261c7b535dd7d0163b066bea4484e042c62ab7887623450546691875c64",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "Canada Imposes 25% Tariff on Select Imports Containing Russian Steel or Aluminum",
+      "summary": "Canada Imposes 25% Tariff on Select Imports Containing Russian Steel or Aluminum Kyiv Post",
+      "source": "Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWc1ZfNGZ4NmVOSDVObDdXeXJUTHJXTkFrRjB1RnBOR1pJamQ0SjhMNzdWN25ENEVJeWZ5WDZvWnc2ZzN4Ul9vZXYyVQ?oc=5",
+      "publishedAt": "2026-12-19T12:51:58.000Z",
+      "priority": 49,
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "LOGISTICS",
+          "IMPORT",
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Canada Imposes 25% Tariff on Select Imports Containing Russian Steel or Aluminum Kyiv Post",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-19T13:16:10.066Z",
+      "updatedAt": "2026-12-19T13:16:10.066Z",
       "analyzedAt": null
     },
     {
@@ -5462,42 +5500,39 @@
       "analyzedAt": null
     },
     {
-      "id": "4253ffd4b06b1108ff3b37cbf5aac6983375a7600bef0d145373162461aafb75",
+      "id": "d911305ae7839827c28e9662fb2cf5754cc4359b29014947996fc08f5bcfbaac",
       "commodity": "COPPER",
       "subCommodity": null,
-      "title": "Chile regulator files charges against Codelco copper mine, La Tercera reports",
-      "summary": "Chile regulator files charges against Codelco copper mine, La Tercera reports TradingView",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYzlEQ051RmFLT1R1WG5LRks2aTdqLUtRblNYeWFKWjVkVk1KWjdpRlNidlNpV3h4RDlpUk9SVi1QLUI3ZGJxLWNKQ2pudXZYM1NIOE9DalF4RXVHUGVMZU1Pc0pDeVZ4VEpTdU1mOEplT3NaNXoyb2J3eXpFWC1xSlB6N3BQcWcxUTAxOWZYREx5Y0ltYlhFcFhNVTBmX3JCbWNmTzFWWS1Vemw3NkJ6dzg5LTJ1WDItdU5xMkFxbHJlZWNka1ljS2JiUWlSOVRFdW5raFc1OHMwWVUyQUJR?oc=5",
-      "publishedAt": "2026-11-19T12:15:51.000Z",
-      "priority": 37,
+      "title": "Copper Price December 21 2026",
+      "summary": "Copper Price December 21 2026 Robinhood",
+      "source": "Robinhood",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3dlWmw4eHJVYmY3ZVd4clk0aEpRT29vaWZDRDUxeFBIWXd0OVluRklKeFh1UXpHa2FZS2h4WWZMa3JWZC1rbkZhemdOQ1Rud3k5aWdkdHdsMGNFQWZjUTNMUlpQY0lxakppampYdXBnQ3BCY09JRHQwaHpOcFNUMHlLWlpHVkJwZHBVSDZ0dUZmcGhYZ0NreGpBWmpmcERBTTZaSmVB?oc=5",
+      "publishedAt": "2026-12-19T08:46:41.000Z",
+      "priority": 38,
       "reasonForCodexReview": "Rule direction is unclear",
       "ruleAnalysis": {
         "importance": "MEDIUM",
         "marketImpact": "Unclear",
         "procurementImpact": "UNCLEAR",
-        "category": "Mine",
+        "category": "General",
         "categories": [
-          "MINE",
-          "LOGISTICS"
+          "PRICE"
         ],
-        "region": "Chile",
-        "regions": [
-          "Chile"
-        ],
-        "summary": "Chile regulator files charges against Codelco copper mine, La Tercera reports TradingView",
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper Price December 21 2026 Robinhood",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
         "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
+        "timeHorizon": "SHORT_TERM",
         "signals": [],
         "urgent": false
       },
       "codexAnalysis": null,
       "codexStatus": "PENDING",
-      "queuedAt": "2026-11-19T18:40:52.635Z",
-      "updatedAt": "2026-11-19T18:40:52.635Z",
+      "queuedAt": "2026-12-19T13:16:10.066Z",
+      "updatedAt": "2026-12-19T13:16:10.066Z",
       "analyzedAt": null
     },
     {
@@ -7336,6 +7371,42 @@
       "analyzedAt": null
     },
     {
+      "id": "a4e9c5969acba8551486d404bb16d587f580233f0c73ed3174e63c6d2de62a95",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Anglo American Faces Fine of Up to $13.8 Million as Copper Output and Costs Await Assessment",
+      "summary": "Anglo American Faces Fine of Up to $13.8 Million as Copper Output and Costs Await Assessment NAI500",
+      "source": "NAI500",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX0xKaHA1MHFCbElEQUpEdUhVejd0R2hxTHRoRElqOG0xN3NiLWpYZFpaVGRWNmtRNG9SOV80WllRdlI2R3NOS3UxRkh4ZEJuWGk1MHd6T0NVSmZuSlBKc1I4OXl0Sm0xUG9LRXVucEtnSzFnM0l6TC10WWRneEJQQWxCaVp4SXl1R1UtQWlPYU9HbXpBS1lfYlNTSklfcXQ4d0pHWDdXQ0toNGhTby1JdzA1YlU2TkIzakdsVzFDNDN5Zw?oc=5",
+      "publishedAt": "2026-12-19T08:59:31.000Z",
+      "priority": 36,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Production",
+        "categories": [
+          "PRODUCTION"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Anglo American Faces Fine of Up to $13.8 Million as Copper Output and Costs Await Assessment NAI500",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-19T13:16:10.066Z",
+      "updatedAt": "2026-12-19T13:16:10.066Z",
+      "analyzedAt": null
+    },
+    {
       "id": "083c3363d11192a2561de44f3910c1c50024d085f350d990ad65998dca0aa3e8",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -8663,42 +8734,6 @@
       "analyzedAt": null
     },
     {
-      "id": "7af940b012647bc219964f4ec60eb7443b158e860f553ea900a6bf3b9a938517",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "구리값 급락의 역설…광산 투자 줄면 AI 데이터센터 건설비 오를 수도",
-      "summary": "구리값 급락의 역설…광산 투자 줄면 AI 데이터센터 건설비 오를 수도 뉴시스",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pUWlrTG1HOFFCZFFsVXlXYk0weGRCQk04MFlhamluZDZoSlBoZ2lGX00ybWk2a0hlcDJmaEc4Sk9jR2dJOGxLeHVrUWNNSUlNdjBSVFJSWWozZVh5a1d0dtIBeEFVX3lxTFBhRFpCZENGT3FoSnhwckVjMGtSc2ZRdUxwX01GaXkyNEl0VXZBVnlLMXNvcm13ZlJrcnJrNVJVZFZjenI3N0hGc1Y4QmtIYXdlenFYTGs0Ym42TXFrYW1rRmhvN29MeWtiWnp0YWFjdWNuYWpxZURubQ?oc=5",
-      "publishedAt": "2026-11-19T08:29:50.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "구리값 급락의 역설…광산 투자 줄면 AI 데이터센터 건설비 오를 수도 뉴시스",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-19T09:31:27.345Z",
-      "updatedAt": "2026-11-19T09:31:27.345Z",
-      "analyzedAt": null
-    },
-    {
       "id": "98d0b98af33868fc1b5f0226f1523e1a859efd630643862fe22279d5a268ffc0",
       "commodity": "ALUMINUM",
       "subCommodity": null,
@@ -8799,43 +8834,6 @@
         "keyEvidence": [],
         "confidence": "LOW",
         "timeHorizon": "MEDIUM_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-19T18:40:52.635Z",
-      "updatedAt": "2026-11-19T18:40:52.635Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "4976718d23f7773dbc88f73966b36502110f3820354f8230bc296db1844c6651",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Epiroc SmartROC D65 supports major copper mine in Argentina",
-      "summary": "Epiroc SmartROC D65 supports major copper mine in Argentina Global Mining Review",
-      "source": "Global Mining Review",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVHJOQk1IRTNNc0FVYnNoNVoycGNLVElsQzVsa0tMaktIM0wwRER6T2FSYXJpWGdmRm1ac1lISHkzX09jVG1ydXlncGVBdG9KNF8xS28zWXBUUDUxNm44NkU3WjVWVUhwLTlic1hDN3ZGYzV3U2RtbWxiZ2hPMDRadVQyeml5R1N3OFQ5NGxDZXh1WWJNX0VGT2RiYTV0bGZ6SzlyR09iVnRzYmlpUGtkaA?oc=5",
-      "publishedAt": "2026-11-19T09:33:17.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE",
-          "LOGISTICS"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Epiroc SmartROC D65 supports major copper mine in Argentina Global Mining Review",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
         "signals": [],
         "urgent": false
       },
@@ -18529,32 +18527,27 @@
       "analyzedAt": null
     },
     {
-      "id": "91bc7505b722f25478f294d545492be4e0e7fd37ab347abb43dcfde48f411625",
-      "commodity": "TIN",
+      "id": "6c177d65c3a294f328d95c0870792f5315a9887de5056cbe9e9ec952675daabf",
+      "commodity": "ALUMINUM",
       "subCommodity": null,
-      "title": "Tin demand tested by record prices",
-      "summary": "Global refined tin use is expected to fall 2.2% in 2026, as a slowdown in China’s solar market, continued macroeconomic weakness and financial pressures associated with record-high tin prices weigh on demand. The International Tin Association (ITA)’s latest Tin Use Study 2026 report, released on Friday 06 November, estimates that refined tin use unexpectedly fell […] The post Tin demand tested by record prices appeared first on International Tin Association.",
-      "source": "Freddie Mitchell",
-      "url": "https://www.internationaltin.org/tin-demand-tested-by-record-prices",
-      "publishedAt": "2026-11-09T11:51:25.000Z",
-      "priority": 29,
+      "title": "Bread sold at Hannaford, Price Chopper recalled over aluminum worries",
+      "summary": "Bread sold at Hannaford, Price Chopper recalled over aluminum worries Times Union",
+      "source": "Times Union",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTVJyNG5wWjFMLXhObGxLS1E2aFVfMlktcmdIRnI0RGZGMldyRlJGQ2NYVlNXeDV4amgzZzV4MWJDQ3Z6bUJCM2NOMl9PTVVYclhTcFpUODBpM1pfelpfT1lSSl9HaENYTkx2SnRKcnpoZjZYTDA4cXdoX3hkX29NTmF4dlpnWktXNHdKdmRCOUxZU3VfRWYwV05uV0I?oc=5",
+      "publishedAt": "2026-12-17T14:50:44.000Z",
+      "priority": 26,
       "reasonForCodexReview": "Rule direction is unclear",
       "ruleAnalysis": {
         "importance": "MEDIUM",
         "marketImpact": "Unclear",
         "procurementImpact": "UNCLEAR",
-        "category": "Demand",
+        "category": "General",
         "categories": [
-          "PRICE",
-          "DEMAND",
-          "LOGISTICS",
-          "CHINA"
+          "PRICE"
         ],
-        "region": "China",
-        "regions": [
-          "China"
-        ],
-        "summary": "Global refined tin use is expected to fall 2.2% in 2026, as a slowdown in China’s solar market, continued macroeconomic weakness and financial pressures associated with record-high tin prices weigh on demand. The International Tin Association (ITA)’s latest Tin Use Study 2026 report, released on Friday 06 November, estimates that refined tin use unexpectedly fell […] The post Tin demand tested by record prices appeared first on International Tin Association.",
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Bread sold at Hannaford, Price Chopper recalled over aluminum worries Times Union",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
@@ -18565,8 +18558,8 @@
       },
       "codexAnalysis": null,
       "codexStatus": "PENDING",
-      "queuedAt": "2026-12-19T06:59:42.934Z",
-      "updatedAt": "2026-12-19T06:59:42.934Z",
+      "queuedAt": "2026-12-19T13:16:10.066Z",
+      "updatedAt": "2026-12-19T13:16:10.066Z",
       "analyzedAt": null
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:59:42.934Z",
+  "generatedAt": "2026-12-19T13:16:10.066Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -315,6 +315,16 @@
       "codexStatus": "PENDING",
       "source": "Breakingthenews.net",
       "publishedAt": "2026-12-18T17:21:00.000Z"
+    },
+    {
+      "id": "b3459261c7b535dd7d0163b066bea4484e042c62ab7887623450546691875c64",
+      "commodity": "ALUMINUM",
+      "importance": "HIGH",
+      "title": "Canada Imposes 25% Tariff on Select Imports Containing Russian Steel or Aluminum",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "Kyiv Post",
+      "publishedAt": "2026-12-19T12:51:58.000Z"
     },
     {
       "id": "100a5a81b0b8de6541b283eb84146eb5b991eb90aed577e9e7d206ba64889523",
@@ -1447,14 +1457,14 @@
       "publishedAt": "2026-12-17T03:31:00.000Z"
     },
     {
-      "id": "4253ffd4b06b1108ff3b37cbf5aac6983375a7600bef0d145373162461aafb75",
+      "id": "d911305ae7839827c28e9662fb2cf5754cc4359b29014947996fc08f5bcfbaac",
       "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "Chile regulator files charges against Codelco copper mine, La Tercera reports",
+      "title": "Copper Price December 21 2026",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "TradingView",
-      "publishedAt": "2026-11-19T12:15:51.000Z"
+      "source": "Robinhood",
+      "publishedAt": "2026-12-19T08:46:41.000Z"
     },
     {
       "id": "7132269689c5a4da10bf08c8d10a553061a7f6a4603fe7f00f1cf5c40b99fc40",
@@ -1957,6 +1967,16 @@
       "publishedAt": "2026-12-18T12:50:18.000Z"
     },
     {
+      "id": "a4e9c5969acba8551486d404bb16d587f580233f0c73ed3174e63c6d2de62a95",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Anglo American Faces Fine of Up to $13.8 Million as Copper Output and Costs Await Assessment",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "NAI500",
+      "publishedAt": "2026-12-19T08:59:31.000Z"
+    },
+    {
       "id": "083c3363d11192a2561de44f3910c1c50024d085f350d990ad65998dca0aa3e8",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -2297,16 +2317,6 @@
       "publishedAt": "2026-12-07T08:56:50.000Z"
     },
     {
-      "id": "7af940b012647bc219964f4ec60eb7443b158e860f553ea900a6bf3b9a938517",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "구리값 급락의 역설…광산 투자 줄면 AI 데이터센터 건설비 오를 수도",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "뉴시스",
-      "publishedAt": "2026-11-19T08:29:50.000Z"
-    },
-    {
       "id": "98d0b98af33868fc1b5f0226f1523e1a859efd630643862fe22279d5a268ffc0",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -2335,16 +2345,6 @@
       "codexStatus": "PENDING",
       "source": "Streetwise Reports",
       "publishedAt": "2026-11-19T14:30:51.000Z"
-    },
-    {
-      "id": "4976718d23f7773dbc88f73966b36502110f3820354f8230bc296db1844c6651",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Epiroc SmartROC D65 supports major copper mine in Argentina",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Global Mining Review",
-      "publishedAt": "2026-11-19T09:33:17.000Z"
     },
     {
       "id": "8e96220edb21b0caf9d152fa7a25446c645d3bf2c45480cbdc1c124042a62a12",
@@ -4997,14 +4997,14 @@
       "publishedAt": "2026-12-18T17:43:16.000Z"
     },
     {
-      "id": "91bc7505b722f25478f294d545492be4e0e7fd37ab347abb43dcfde48f411625",
-      "commodity": "TIN",
+      "id": "6c177d65c3a294f328d95c0870792f5315a9887de5056cbe9e9ec952675daabf",
+      "commodity": "ALUMINUM",
       "importance": "MEDIUM",
-      "title": "Tin demand tested by record prices",
+      "title": "Bread sold at Hannaford, Price Chopper recalled over aluminum worries",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "Freddie Mitchell",
-      "publishedAt": "2026-11-09T11:51:25.000Z"
+      "source": "Times Union",
+      "publishedAt": "2026-12-17T14:50:44.000Z"
     }
   ]
 }
