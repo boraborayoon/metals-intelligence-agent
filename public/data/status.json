@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-20T02:24:26.282Z",
-  "nextScheduledRun": "2026-12-20T02:54:26.282Z",
+  "lastUpdated": "2026-12-20T08:45:50.028Z",
+  "nextScheduledRun": "2026-12-20T09:15:50.028Z",
   "agentStatus": "OK",
   "telegramStatus": "OK",
   "kakaoStatus": "DISABLED",
   "intelligenceMode": "RULE_ONLY",
   "codexQueue": {
-    "PENDING": 500,
+    "PENDING": 498,
     "ANALYZED": 0,
     "SKIPPED": 0
   },
@@ -29,11 +29,11 @@
   ],
   "runStats": {
     "fetched": 210,
-    "relevant": 40,
-    "duplicates": 30,
-    "analyzed": 10,
-    "ruleAnalyzed": 10,
-    "codexPending": 500,
+    "relevant": 43,
+    "duplicates": 36,
+    "analyzed": 7,
+    "ruleAnalyzed": 7,
+    "codexPending": 498,
     "sent": 5,
     "failed": 0
   }
