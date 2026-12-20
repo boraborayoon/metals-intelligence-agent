@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:45:50.028Z",
+  "generatedAt": "2026-12-20T14:53:58.967Z",
   "items": [
     {
       "id": "f891dcbc97efa6ba50c099c3eed4cbdd6a9f5496bb48582f144fd19481846202",
@@ -2525,6 +2525,44 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-13T07:58:44.172Z",
       "updatedAt": "2026-12-13T07:58:44.172Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "116cb6122b42c75621e0bd5d76fb3bdb59fedcd061454b0d723e44dafc4a5c4c",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Video: A spill at an Anglo American copper mine in Chile pollutes Santiago's main waterway",
+      "summary": "Video: A spill at an Anglo American copper mine in Chile pollutes Santiago's main waterway livetube.tv",
+      "source": "livetube.tv",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRHJvWHVBZ0xiOGlPbWpkYlBtaF95TUhHLUxKd2c3UF9MaHg2ZnhROGEtX0xzX3hCaG0zSGVJZnpsSV9ZbHF6czhEVEdqWjhFdGtRQVBCVWtQa3ptMHF6TkVfN2hhblNjRXFSRnRvT3F6SUFhVTdJaVpNVTFxMFhUUUdBSU55VnA4LXpXMk1DMDhjbDZFektwSnNibkpEd1AzX1dKN2d5clFUcU9ZdGRNcTluQWd3Z3lu?oc=5",
+      "publishedAt": "2026-12-20T10:27:14.000Z",
+      "priority": 41,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Video: A spill at an Anglo American copper mine in Chile pollutes Santiago's main waterway livetube.tv",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-20T14:53:58.967Z",
+      "updatedAt": "2026-12-20T14:53:58.967Z",
       "analyzedAt": null
     },
     {
@@ -5975,6 +6013,46 @@
       "analyzedAt": null
     },
     {
+      "id": "df6d65207acfa229bcc56ab23fa0f817f6673ef6ced57381792d65deb699287c",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "China taps more copper concentrate from Russia even as total imports fall",
+      "summary": "China taps more copper concentrate from Russia even as total imports fall TradingView",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSkxnYmpnWlNtZ2dzNWFsMzFQOHRMa0dkSzNzZGxBTEhYUjlLY2xWaTJUM3ctY25OaDRRaXFfbC1JNHI5YTk3b2VMdHZnRVhBMWthX0Z0bElrZUhtY0xwcnRidm4wV0dCVjROekJHMEphS2ZoeXA0LVBLYnE1LVgzZWVydVhZWFpwaXE5bU9wZkR2LWl0Mi11SzJQU0ZCVHBBT0NLZi1RcnlSbHNvMmxNTUZwOHhBU1l6RE5uU2dPM0x0anJ3RC00VWtTODUtN2RoUVBSeWw3MFp1N00?oc=5",
+      "publishedAt": "2026-12-20T10:36:51.000Z",
+      "priority": 37,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "LOGISTICS",
+          "IMPORT",
+          "CHINA"
+        ],
+        "region": "China",
+        "regions": [
+          "China"
+        ],
+        "summary": "China taps more copper concentrate from Russia even as total imports fall TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-20T14:53:58.967Z",
+      "updatedAt": "2026-12-20T14:53:58.967Z",
+      "analyzedAt": null
+    },
+    {
       "id": "9ff24e7b07cb6b37b8799d23120a6a91939dc630e473c01041627242dd70681d",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -7509,47 +7587,6 @@
       "analyzedAt": null
     },
     {
-      "id": "8e4845af7bd5d12bc1cb883305a6ebe087b61391755fde3aece7f524a551eabe",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Copper Price Forecast: Strong Dollar and Weak China Demand Fuel Losses",
-      "summary": "Copper Price Forecast: Strong Dollar and Weak China Demand Fuel Losses FXEmpire",
-      "source": "FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONjJFVGJHUDVaZ0k3WTlRYTdBTjR1aHB0b19lYTlvYU1MWXd5QXNBZWIxSjN0U2hCRzVUb0syUENLYktUQWdyQW1vYzFSa0tYNF9sb3BBckhUR3VvNGlaa05NY0JnMEdyNzNNck5VY28tQ0xYTFE0Y0pwb25CSVZWX3k0cGxzbG1HSVdnVmhVc19xY01yN2JSZzZjMVpBeTdISnhNWHRMdmVTQmpQWGd5OUVTMUZiLTJkU21VRQ?oc=5",
-      "publishedAt": "2026-11-20T09:41:51.000Z",
-      "priority": 35,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Demand",
-        "categories": [
-          "PRICE",
-          "DEMAND",
-          "CHINA",
-          "FX"
-        ],
-        "region": "China",
-        "regions": [
-          "China"
-        ],
-        "summary": "Copper Price Forecast: Strong Dollar and Weak China Demand Fuel Losses FXEmpire",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-20T17:19:19.377Z",
-      "updatedAt": "2026-11-20T23:22:23.958Z",
-      "analyzedAt": null
-    },
-    {
       "id": "8cc9c69d984dfd0bfbd6510b0c72aa515edbfa854bb76f62d7b0fcd0013d26e9",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -8792,81 +8829,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-07T13:31:19.711Z",
       "updatedAt": "2026-12-08T03:12:36.139Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "9fb5781693a177b2d0bb0e3a18641032f40b73b7c5f3c554c7e5b754486c0003",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "US Draws In Global Copper Supply as Chinese Inventory Drain Sends Shanghai Prices Soaring",
-      "summary": "US Draws In Global Copper Supply as Chinese Inventory Drain Sends Shanghai Prices Soaring bloomingbit",
-      "source": "bloomingbit",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14OXFSbG9UV1hvbmtpcTJRX3BWWDZJMl9fYWRyeWY4QldiZ244MFEtT3hOMC1uWXNBeW93cHRUVERVME5rN0UwdnZSTElzTHZ1SnJiMg?oc=5",
-      "publishedAt": "2026-11-20T09:46:25.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Inventory",
-        "categories": [
-          "PRICE",
-          "SUPPLY",
-          "INVENTORY",
-          "CHINA"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "US Draws In Global Copper Supply as Chinese Inventory Drain Sends Shanghai Prices Soaring bloomingbit",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-20T17:19:19.377Z",
-      "updatedAt": "2026-11-20T17:19:19.377Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "2800e03577621de4e077a1981b8de9e79654f4e6dce6b766250e41304af23f4c",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Northern Cape copper mine’s revival advances another key step",
-      "summary": "Northern Cape copper mine’s revival advances another key step Mining Weekly",
-      "source": "Mining Weekly",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc0FqS3VNaUJ0STJzQ3Nma21LdlRMSmVzZWp6Y0pXOVV3ZVB0d1NXbDVQSDM5QWZGMHg5OVlSUG5lSm41ZXQ5Q3VPTXYtdUpOakc5V3c0alRFcmI0VF9zMmVyc1EwZmNqOVh3Mm5EOHM1VVJZd0FaTDN3V19YMW1aUkxlRVJ5MlF0enVjenhIeEhaSTYwRWNuNG1ubzdUZ3pybndfRWwyVDFnYXV0?oc=5",
-      "publishedAt": "2026-11-20T09:43:00.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Northern Cape copper mine’s revival advances another key step Mining Weekly",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-20T17:19:19.377Z",
-      "updatedAt": "2026-11-20T17:19:19.377Z",
       "analyzedAt": null
     },
     {
@@ -17620,6 +17582,152 @@
       "analyzedAt": null
     },
     {
+      "id": "3e645eb47a01fa7cc580baadedb4f9fe8d926102b42531b5787368ab28fba53a",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "How Long It Takes Copper To Get From An Arizona Mine To A Wire",
+      "summary": "How Long It Takes Copper To Get From An Arizona Mine To A Wire WorldAtlas",
+      "source": "WorldAtlas",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0lSTnVsTXVNUzk1LVJCZFZkenllNWYwRWZmbXlBaV9mM0VuMUg0OE9RVVJZbWJ0Tm1VOUJMNzFrd2lRZ09KVEVYTF92akdZUXQ4bzhSWmR1azVJNlN2R2NuOFdfNVEzbkx1TF9zWEkxSllxUnVIdXJydEZQUFY5QnR6dU1TTlU0cWdxLTlBX2ctRTZlVFU4VDA0eGlBQlRaZnRMbzY4X2lWVHU1ZHc?oc=5",
+      "publishedAt": "2026-12-20T14:45:00.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "How Long It Takes Copper To Get From An Arizona Mine To A Wire WorldAtlas",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-20T14:53:58.967Z",
+      "updatedAt": "2026-12-20T14:53:58.967Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "629ce9406938552458b9f4a436046d7ab136369d0b97fe2e9d93f5f4b8006e6e",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Which Gold, Silver and Copper Stocks Are Actually Cheap? | Mining Stock Mailbag",
+      "summary": "Which Gold, Silver and Copper Stocks Are Actually Cheap? | Mining Stock Mailbag the deep dive",
+      "source": "the deep dive",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcE9tOEE1ZHcxUVdrcnowaGxmeE8tc2tabFpCaWRsdncyQ2V5VFNSRHhOTzZzTVBKTDlVYnotTEYzS0Z5ZW8tRS1kb1F4bWFCYWV5TFE2Y0YydGZ2R3RWY2h6bDBhQkdVNHBJNmQ3ZWlSN0dudF9fX0hia0VsT2VlNU54cXlsY01Xcnd1d213RjF5UTB6b3ctcUFYbllGOEZr?oc=5",
+      "publishedAt": "2026-12-20T14:44:42.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Which Gold, Silver and Copper Stocks Are Actually Cheap? | Mining Stock Mailbag the deep dive",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-20T14:53:58.967Z",
+      "updatedAt": "2026-12-20T14:53:58.967Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "bc88bf317e5d6482671a736556dd345a71b1b17f075a8a489ed9a7291d08e5d8",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "AI infrastructure demand driving copper price volatility",
+      "summary": "AI infrastructure demand driving copper price volatility Startup Fortune",
+      "source": "Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQME5RVnFkLWxpaEhsUlZtdTVONmV3Rl9KN2ZGZS02TlduWjdmVTZTSW82blNZcW9Salo1U1FQQWdUeHlVVkNaN01JcjZjcm4yTjJIYWttdUZUMFYtT0lOaHBUMlhUaXZ5MXhadVI2dURXSWFKd1dPdnBNTGYxUlBTeFFDZXNwM24tZ3RqUHMwdmlvdw?oc=5",
+      "publishedAt": "2026-12-20T08:44:42.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Demand",
+        "categories": [
+          "PRICE",
+          "DEMAND"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "AI infrastructure demand driving copper price volatility Startup Fortune",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-20T14:53:58.967Z",
+      "updatedAt": "2026-12-20T14:53:58.967Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "5cae8862dccf686322802f0e5fc7204ab6cc15e4da697bc4b943af107c53903c",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "칠레 광산서 오염물질 유출, 구리 광산 가동 중단",
+      "summary": "칠레 광산서 오염물질 유출, 구리 광산 가동 중단 국제뉴스",
+      "source": "국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jTGVFUWc3emRvQWJNREI1Y2pLRnlscW13VWtXdF80MnQ1V3g1eFg4VkFDNWdoNU9PUEdlR2pIeXdqTWI2bnBSb0JkQkhySmpBV2czWFA1VGg0R21UWGt6SlJPQjRxRzI1Qjl6TVdR?oc=5",
+      "publishedAt": "2026-12-20T04:37:41.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply Disruption",
+        "categories": [
+          "MINE",
+          "DISRUPTION"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "칠레 광산서 오염물질 유출, 구리 광산 가동 중단 국제뉴스",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-20T14:53:58.967Z",
+      "updatedAt": "2026-12-20T14:53:58.967Z",
+      "analyzedAt": null
+    },
+    {
       "id": "ea99327ca96f877e7a4b4e8457534c315fe67811bfbf45347713d40c0b0a827e",
       "commodity": "ALUMINUM",
       "subCommodity": null,
@@ -17910,6 +18018,42 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-17T03:16:34.455Z",
       "updatedAt": "2026-12-17T16:37:57.795Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "f34e798ae3cdcb177de865231438a0c4e6cc4fbe38a5a866f5d789f831fec647",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "LME Aluminium Alloy Day-22 Nov '26 Futures Chart",
+      "summary": "LME Aluminium Alloy Day-22 Nov '26 Futures Chart Barchart.com",
+      "source": "Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mbkd0YUlvUWRBMzVDVmtUODk1cjg3dXJnUFZfeEt0aWNQS3JaYmtzWU9sTG9kZ0tVOW12TVRmTU1sZWN6ZHg0ZFlrNFF5TjVWdzBQMlFzRGxZd1JISmE0R0tyNTVjMnJpN2lFVXc1MTlIQQ?oc=5",
+      "publishedAt": "2026-12-20T04:12:16.000Z",
+      "priority": 32,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "LME Aluminium Alloy Day-22 Nov '26 Futures Chart Barchart.com",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-20T14:53:58.967Z",
+      "updatedAt": "2026-12-20T14:53:58.967Z",
       "analyzedAt": null
     },
     {
@@ -18400,69 +18544,27 @@
       "analyzedAt": null
     },
     {
-      "id": "17be82d622a315feaa863f03d20461ad1cc2e9df5d0c76a5aa790b0b4d4417ea",
-      "commodity": "TIN",
+      "id": "9f6a1690719cda7ed2a36234e04d3ebe4c6914601f13b229f2bf16f8f57bb07c",
+      "commodity": "ALUMINUM",
       "subCommodity": null,
-      "title": "Pulsed light gives tin solder a reliability boost",
-      "summary": "Tin is an essential component of electronic solder, forming connections that hold components in place and conduct electricity across circuit boards. Tin-bismuth alloys are attracting interest for low-temperature electronics assembly, although ensuring reliable performance remains an important development challenge. A new study from Chosun University in South Korea has found that intense, pulsed light can […] The post Pulsed light gives tin solder a reliability boost appeared first on International Tin Association.",
-      "source": "Ajitesh Sharma",
-      "url": "https://www.internationaltin.org/pulsed-light-gives-tin-solder-a-reliability-boost",
-      "publishedAt": "2026-12-16T15:57:28.000Z",
-      "priority": 22,
-      "reasonForCodexReview": "Rule direction is unclear",
+      "title": "Canada Slaps 25 Percent Tariff on Goods With Russian Steel, Aluminum",
+      "summary": "Canada Slaps 25 Percent Tariff on Goods With Russian Steel, Aluminum Mena FN",
+      "source": "Mena FN",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVmg5VDBDQXJPNi1INXBha0dRc2hlQ2Q4SWJZdldxOHJ3d3ZRaGk5Nm1fN25DZU9Mc3Z5bU5tems3U25vWGNYd2d3N253ZHg4d1BlSURuc0JWNnNhdjh1eFdsUTlEYlNJUHFQTEcwNEpNbll5aFFrRGNxOW1PUXp4a1cyY1l4eVJ2a041UE9RYWZlREJGVF9MNjVFbnN1dw?oc=5",
+      "publishedAt": "2026-12-20T08:25:33.000Z",
+      "priority": 30,
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
       "ruleAnalysis": {
         "importance": "MEDIUM",
         "marketImpact": "Unclear",
         "procurementImpact": "UNCLEAR",
-        "category": "General",
+        "category": "Tariff",
         "categories": [
-          "LOGISTICS",
-          "IMPORT",
-          "ENERGY"
+          "TARIFF"
         ],
         "region": "Unclear",
         "regions": [],
-        "summary": "Tin is an essential component of electronic solder, forming connections that hold components in place and conduct electricity across circuit boards. Tin-bismuth alloys are attracting interest for low-temperature electronics assembly, although ensuring reliable performance remains an important development challenge. A new study from Chosun University in South Korea has found that intense, pulsed light can […] The post Pulsed light gives tin solder a reliability boost appeared first on International Tin Association.",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-20T08:45:50.028Z",
-      "updatedAt": "2026-12-20T08:45:50.028Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "000ff5c4d2f3dfb481a8a026a4688e9bbb17bb7a24389fb616e72536c1c8be80",
-      "commodity": "TIN",
-      "subCommodity": null,
-      "title": "ITA Meets KUST Research Team to explore Industry-Academia Collaboration",
-      "summary": "The International Tin Association (ITA) team, led by CEO Helen Prins, met with Professor Hua Wang and his research team from Kunming University of Science and Technology (KUST) in Kunming City, Yunnan Province, China, on 24 November to discuss low-carbon tin production technologies and explore opportunities for industry-academia collaboration. The KUST research team, based within the School […] The post ITA Meets KUST Research Team to explore Industry-Academia Collaboration appeared first on International Tin Association.",
-      "source": "Ajitesh Sharma",
-      "url": "https://www.internationaltin.org/ita-meets-kust-research-team-to-explore-industry-academia-collaboration",
-      "publishedAt": "2026-12-07T09:56:50.000Z",
-      "priority": 21,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Production",
-        "categories": [
-          "PRODUCTION",
-          "LOGISTICS",
-          "CHINA"
-        ],
-        "region": "China",
-        "regions": [
-          "China"
-        ],
-        "summary": "The International Tin Association (ITA) team, led by CEO Helen Prins, met with Professor Hua Wang and his research team from Kunming University of Science and Technology (KUST) in Kunming City, Yunnan Province, China, on 24 November to discuss low-carbon tin production technologies and explore opportunities for industry-academia collaboration. The KUST research team, based within the School […] The post ITA Meets KUST Research Team to explore Industry-Academia Collaboration appeared first on International Tin Association.",
+        "summary": "Canada Slaps 25 Percent Tariff on Goods With Russian Steel, Aluminum Mena FN",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
@@ -18473,48 +18575,8 @@
       },
       "codexAnalysis": null,
       "codexStatus": "PENDING",
-      "queuedAt": "2026-12-20T08:45:50.028Z",
-      "updatedAt": "2026-12-20T08:45:50.028Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "2dab5774a82a98f0d6b7ea9b8ef369343dd9e341360f6531381dbd68ff5142d4",
-      "commodity": "TIN",
-      "subCommodity": null,
-      "title": "Alphamin to supply concentrate to Nathan Trotter",
-      "summary": "Tin miner Alphamin Resources (TSXV: AFM; JSE AltX: APH) will sell a portion of concentrate from its Bisie mine in eastern DR Congo to US recycler Nathan Trotter’s new smelter. Under the agreement, Alphamin will supply up to 3,600 tonnes of tin-in-concentrate annually, equivalent to approximately one-fifth of Bisie’s annual production, for an initial two-year […] The post Alphamin to supply concentrate to Nathan Trotter appeared first on International Tin Association.",
-      "source": "Freddie Mitchell",
-      "url": "https://www.internationaltin.org/alphamin-to-supply-concentrate-to-nathan-trotter",
-      "publishedAt": "2026-11-09T15:51:09.000Z",
-      "priority": 20,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply",
-        "categories": [
-          "SUPPLY",
-          "MINE",
-          "SMELTER",
-          "PRODUCTION",
-          "LOGISTICS"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Tin miner Alphamin Resources (TSXV: AFM; JSE AltX: APH) will sell a portion of concentrate from its Bisie mine in eastern DR Congo to US recycler Nathan Trotter’s new smelter. Under the agreement, Alphamin will supply up to 3,600 tonnes of tin-in-concentrate annually, equivalent to approximately one-fifth of Bisie’s annual production, for an initial two-year […] The post Alphamin to supply concentrate to Nathan Trotter appeared first on International Tin Association.",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-20T08:45:50.028Z",
-      "updatedAt": "2026-12-20T08:45:50.028Z",
+      "queuedAt": "2026-12-20T14:53:58.967Z",
+      "updatedAt": "2026-12-20T14:53:58.967Z",
       "analyzedAt": null
     }
   ]

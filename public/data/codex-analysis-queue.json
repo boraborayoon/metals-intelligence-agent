@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T08:45:50.028Z",
+  "generatedAt": "2026-12-20T14:53:58.967Z",
   "counts": {
-    "PENDING": 498,
+    "PENDING": 500,
     "ANALYZED": 0,
     "SKIPPED": 0
   },
@@ -645,6 +645,16 @@
       "codexStatus": "PENDING",
       "source": "Traders Union",
       "publishedAt": "2026-12-11T09:25:51.000Z"
+    },
+    {
+      "id": "116cb6122b42c75621e0bd5d76fb3bdb59fedcd061454b0d723e44dafc4a5c4c",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Video: A spill at an Anglo American copper mine in Chile pollutes Santiago's main waterway",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "livetube.tv",
+      "publishedAt": "2026-12-20T10:27:14.000Z"
     },
     {
       "id": "8314652d25949a69691257e17b587d507099b02933a16681f371cf40402e49a2",
@@ -1577,6 +1587,16 @@
       "publishedAt": "2026-12-19T04:00:00.000Z"
     },
     {
+      "id": "df6d65207acfa229bcc56ab23fa0f817f6673ef6ced57381792d65deb699287c",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "China taps more copper concentrate from Russia even as total imports fall",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "TradingView",
+      "publishedAt": "2026-12-20T10:36:51.000Z"
+    },
+    {
       "id": "9ff24e7b07cb6b37b8799d23120a6a91939dc630e473c01041627242dd70681d",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -1997,16 +2017,6 @@
       "publishedAt": "2026-12-19T08:59:31.000Z"
     },
     {
-      "id": "8e4845af7bd5d12bc1cb883305a6ebe087b61391755fde3aece7f524a551eabe",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Copper Price Forecast: Strong Dollar and Weak China Demand Fuel Losses",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "FXEmpire",
-      "publishedAt": "2026-11-20T09:41:51.000Z"
-    },
-    {
       "id": "8cc9c69d984dfd0bfbd6510b0c72aa515edbfa854bb76f62d7b0fcd0013d26e9",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -2325,26 +2335,6 @@
       "codexStatus": "PENDING",
       "source": "The Media Line",
       "publishedAt": "2026-12-07T08:56:50.000Z"
-    },
-    {
-      "id": "9fb5781693a177b2d0bb0e3a18641032f40b73b7c5f3c554c7e5b754486c0003",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "US Draws In Global Copper Supply as Chinese Inventory Drain Sends Shanghai Prices Soaring",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "bloomingbit",
-      "publishedAt": "2026-11-20T09:46:25.000Z"
-    },
-    {
-      "id": "2800e03577621de4e077a1981b8de9e79654f4e6dce6b766250e41304af23f4c",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Northern Cape copper mine’s revival advances another key step",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Mining Weekly",
-      "publishedAt": "2026-11-20T09:43:00.000Z"
     },
     {
       "id": "e90714e57f651241ac2c6bdc0618157cf9d58ed71387785be1762bd79905230b",
@@ -4747,6 +4737,46 @@
       "publishedAt": "2026-12-19T20:50:00.000Z"
     },
     {
+      "id": "3e645eb47a01fa7cc580baadedb4f9fe8d926102b42531b5787368ab28fba53a",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "How Long It Takes Copper To Get From An Arizona Mine To A Wire",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "WorldAtlas",
+      "publishedAt": "2026-12-20T14:45:00.000Z"
+    },
+    {
+      "id": "629ce9406938552458b9f4a436046d7ab136369d0b97fe2e9d93f5f4b8006e6e",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Which Gold, Silver and Copper Stocks Are Actually Cheap? | Mining Stock Mailbag",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "the deep dive",
+      "publishedAt": "2026-12-20T14:44:42.000Z"
+    },
+    {
+      "id": "bc88bf317e5d6482671a736556dd345a71b1b17f075a8a489ed9a7291d08e5d8",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "AI infrastructure demand driving copper price volatility",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Startup Fortune",
+      "publishedAt": "2026-12-20T08:44:42.000Z"
+    },
+    {
+      "id": "5cae8862dccf686322802f0e5fc7204ab6cc15e4da697bc4b943af107c53903c",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "칠레 광산서 오염물질 유출, 구리 광산 가동 중단",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "국제뉴스",
+      "publishedAt": "2026-12-20T04:37:41.000Z"
+    },
+    {
       "id": "ea99327ca96f877e7a4b4e8457534c315fe67811bfbf45347713d40c0b0a827e",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -4825,6 +4855,16 @@
       "codexStatus": "PENDING",
       "source": "Yahoo Finance",
       "publishedAt": "2026-12-16T18:18:27.000Z"
+    },
+    {
+      "id": "f34e798ae3cdcb177de865231438a0c4e6cc4fbe38a5a866f5d789f831fec647",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "LME Aluminium Alloy Day-22 Nov '26 Futures Chart",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Barchart.com",
+      "publishedAt": "2026-12-20T04:12:16.000Z"
     },
     {
       "id": "88e2290ea11d40e81dcea7b251442752b43cd92597edb02047496e0e567fee94",
@@ -4957,34 +4997,14 @@
       "publishedAt": "2026-12-19T09:00:00.000Z"
     },
     {
-      "id": "17be82d622a315feaa863f03d20461ad1cc2e9df5d0c76a5aa790b0b4d4417ea",
-      "commodity": "TIN",
+      "id": "9f6a1690719cda7ed2a36234e04d3ebe4c6914601f13b229f2bf16f8f57bb07c",
+      "commodity": "ALUMINUM",
       "importance": "MEDIUM",
-      "title": "Pulsed light gives tin solder a reliability boost",
-      "reasonForCodexReview": "Rule direction is unclear",
+      "title": "Canada Slaps 25 Percent Tariff on Goods With Russian Steel, Aluminum",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
       "codexStatus": "PENDING",
-      "source": "Ajitesh Sharma",
-      "publishedAt": "2026-12-16T15:57:28.000Z"
-    },
-    {
-      "id": "000ff5c4d2f3dfb481a8a026a4688e9bbb17bb7a24389fb616e72536c1c8be80",
-      "commodity": "TIN",
-      "importance": "MEDIUM",
-      "title": "ITA Meets KUST Research Team to explore Industry-Academia Collaboration",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Ajitesh Sharma",
-      "publishedAt": "2026-12-07T09:56:50.000Z"
-    },
-    {
-      "id": "2dab5774a82a98f0d6b7ea9b8ef369343dd9e341360f6531381dbd68ff5142d4",
-      "commodity": "TIN",
-      "importance": "MEDIUM",
-      "title": "Alphamin to supply concentrate to Nathan Trotter",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Freddie Mitchell",
-      "publishedAt": "2026-11-09T15:51:09.000Z"
+      "source": "Mena FN",
+      "publishedAt": "2026-12-20T08:25:33.000Z"
     }
   ]
 }
