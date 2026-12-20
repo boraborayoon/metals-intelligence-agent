@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:34:51.580Z",
+  "generatedAt": "2026-12-20T02:24:26.282Z",
   "items": [
     {
       "id": "f891dcbc97efa6ba50c099c3eed4cbdd6a9f5496bb48582f144fd19481846202",
@@ -2216,6 +2216,51 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-18T22:00:59.200Z",
       "updatedAt": "2026-12-18T22:00:59.200Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "1fdbc0fcfc6395fea249dc7f1df3704bcc45983cae5e9f78a39af30e979d2510",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "안데스산맥 눈 녹자 구리 생산 중단…칠레 광산 열흘 멈춤에 공급 불안 가중",
+      "summary": "안데스산맥 눈 녹자 구리 생산 중단…칠레 광산 열흘 멈춤에 공급 불안 가중 이데일리",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNlFBZ1VpeTZDYl9semJUdzdNeUx6WS1jaDZpei1oUUh3bms0U1F4OVhVbllySEZtVFhrX21tVFBxOHBaRGtqYVBMMm9XNHZodHAxamRPV0p0SmoyQnAxNVlYalRyNE5vYmNCVlB6cFFMSFhJLWlteGlrRFRrV1lXZg?oc=5",
+      "publishedAt": "2026-12-20T00:44:18.000Z",
+      "priority": 42,
+      "reasonForCodexReview": "Material event taxonomy",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Supply Disruption",
+        "categories": [
+          "SUPPLY",
+          "MINE",
+          "PRODUCTION",
+          "DISRUPTION"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "안데스산맥 눈 녹자 구리 생산 중단…칠레 광산 열흘 멈춤에 공급 불안 가중 이데일리",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "생산 중단"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk"
+        ],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-20T02:24:26.282Z",
+      "updatedAt": "2026-12-20T02:24:26.282Z",
       "analyzedAt": null
     },
     {
@@ -8860,43 +8905,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-07T13:31:19.711Z",
       "updatedAt": "2026-12-08T03:12:36.139Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "8e96220edb21b0caf9d152fa7a25446c645d3bf2c45480cbdc1c124042a62a12",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "中 구리 품귀에 美 비축 물량 역류…역대급 '숏 스퀴즈'에 수출 재개",
-      "summary": "中 구리 품귀에 美 비축 물량 역류…역대급 '숏 스퀴즈'에 수출 재개 더구루",
-      "source": "더구루",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1ZHByTHFWY3c5cTJSNGc4NDN4V3RBTmFtZ09RWjIySjlPRUNadDVMMW9MWnEwYm1oU0FCSlBJMkJiTkFDTmdVb2h4ekVEdE9YdGNHaTFkTTlseDYzTTRUNmRFWQ?oc=5",
-      "publishedAt": "2026-11-20T00:02:40.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Inventory",
-        "categories": [
-          "INVENTORY",
-          "EXPORT"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "中 구리 품귀에 美 비축 물량 역류…역대급 '숏 스퀴즈'에 수출 재개 더구루",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-20T00:56:06.991Z",
-      "updatedAt": "2026-11-20T00:56:06.991Z",
       "analyzedAt": null
     },
     {
@@ -18541,44 +18549,42 @@
       "analyzedAt": null
     },
     {
-      "id": "91bc7505b722f25478f294d545492be4e0e7fd37ab347abb43dcfde48f411625",
+      "id": "d0a9a0987d439df8eddc287c23036666eeb077fff870b37ebbb20e0fe3fb375e",
       "commodity": "TIN",
       "subCommodity": null,
-      "title": "Tin demand tested by record prices",
-      "summary": "Global refined tin use is expected to fall 2.2% in 2026, as a slowdown in China’s solar market, continued macroeconomic weakness and financial pressures associated with record-high tin prices weigh on demand. The International Tin Association (ITA)’s latest Tin Use Study 2026 report, released on Friday 06 November, estimates that refined tin use unexpectedly fell […] The post Tin demand tested by record prices appeared first on International Tin Association.",
-      "source": "Freddie Mitchell",
-      "url": "https://www.internationaltin.org/tin-demand-tested-by-record-prices",
-      "publishedAt": "2026-11-09T11:51:25.000Z",
-      "priority": 29,
+      "title": "Tin-based detector shows promise for underwater communication",
+      "summary": "Researchers in China and Singapore have developed a tin-based light detector capable of receiving optical signals in natural seawater without an externally applied voltage. The technology could offer a new approach to low-power underwater imaging and communication, highlighting another potential application for tin in advanced electronics. Communicating underwater presents unique challenges. While sound waves are […] The post Tin-based detector shows promise for underwater communication appeared first on International Tin Association.",
+      "source": "Georgia Laurie",
+      "url": "https://www.internationaltin.org/tin-based-detector-shows-promise-for-underwater-communication",
+      "publishedAt": "2026-11-17T08:26:14.000Z",
+      "priority": 26,
       "reasonForCodexReview": "Rule direction is unclear",
       "ruleAnalysis": {
         "importance": "MEDIUM",
         "marketImpact": "Unclear",
         "procurementImpact": "UNCLEAR",
-        "category": "Demand",
+        "category": "General",
         "categories": [
-          "PRICE",
-          "DEMAND",
-          "LOGISTICS",
-          "CHINA"
+          "CHINA",
+          "ENERGY"
         ],
         "region": "China",
         "regions": [
           "China"
         ],
-        "summary": "Global refined tin use is expected to fall 2.2% in 2026, as a slowdown in China’s solar market, continued macroeconomic weakness and financial pressures associated with record-high tin prices weigh on demand. The International Tin Association (ITA)’s latest Tin Use Study 2026 report, released on Friday 06 November, estimates that refined tin use unexpectedly fell […] The post Tin demand tested by record prices appeared first on International Tin Association.",
+        "summary": "Researchers in China and Singapore have developed a tin-based light detector capable of receiving optical signals in natural seawater without an externally applied voltage. The technology could offer a new approach to low-power underwater imaging and communication, highlighting another potential application for tin in advanced electronics. Communicating underwater presents unique challenges. While sound waves are […] The post Tin-based detector shows promise for underwater communication appeared first on International Tin Association.",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
         "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
+        "timeHorizon": "UNCLEAR",
         "signals": [],
         "urgent": false
       },
       "codexAnalysis": null,
       "codexStatus": "PENDING",
-      "queuedAt": "2026-12-19T23:34:51.580Z",
-      "updatedAt": "2026-12-19T23:34:51.580Z",
+      "queuedAt": "2026-12-20T02:24:26.282Z",
+      "updatedAt": "2026-12-20T02:24:26.282Z",
       "analyzedAt": null
     }
   ]

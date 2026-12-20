@@ -1,6 +1,144 @@
 {
-  "generatedAt": "2026-12-19T23:34:51.580Z",
+  "generatedAt": "2026-12-20T02:24:26.282Z",
   "items": [
+    {
+      "id": "1fdbc0fcfc6395fea249dc7f1df3704bcc45983cae5e9f78a39af30e979d2510",
+      "titleSourceHash": "705e52e306d7c809b9bdcbf6b7da197dc0a860cf25e5c0e89693a2e00c7d3e38",
+      "eventId": "d105f38d87d7474a73c0f387c41de9265f3bca1abf18d323e19447a51e9248d9",
+      "title": "안데스산맥 눈 녹자 구리 생산 중단…칠레 광산 열흘 멈춤에 공급 불안 가중",
+      "normalizedTitle": "안데스산맥 눈 녹자 구리 생산 중단 칠레 광산 열흘 멈춤에 공급 불안 가중",
+      "description": "안데스산맥 눈 녹자 구리 생산 중단…칠레 광산 열흘 멈춤에 공급 불안 가중 이데일리",
+      "source": "이데일리",
+      "feedSource": "Google News Metals KO",
+      "publishedAt": "2026-12-20T00:44:18.000Z",
+      "fetchedAt": "2026-12-20T02:24:26.282Z",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNlFBZ1VpeTZDYl9semJUdzdNeUx6WS1jaDZpei1oUUh3bms0U1F4OVhVbllySEZtVFhrX21tVFBxOHBaRGtqYVBMMm9XNHZodHAxamRPV0p0SmoyQnAxNVlYalRyNE5vYmNCVlB6cFFMSFhJLWlteGlrRFRrV1lXZg?oc=5",
+      "language": "ko",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "구리"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "공급",
+        "생산",
+        "광산"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "구리"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "공급",
+            "생산",
+            "광산"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "SUPPLY",
+        "MINE",
+        "PRODUCTION",
+        "DISRUPTION"
+      ],
+      "primaryCategory": "Supply Disruption",
+      "titleKo": "안데스산맥 눈 녹자 구리 생산 중단…칠레 광산 열흘 멈춤에 공급 불안 가중",
+      "summaryKo": "안데스산맥 눈 녹자 구리 생산 중단…칠레 광산 열흘 멈춤에 공급 불안 가중 이데일리",
+      "marketImpact": "Bullish",
+      "impactReasonKo": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+      "procurementImpact": "NEGATIVE",
+      "procurementReasonKo": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "IMMEDIATE",
+      "confidence": "MEDIUM",
+      "signals": [
+        "Supply Tightening",
+        "Supply Disruption",
+        "Price Increase Risk"
+      ],
+      "keyEvidence": [
+        "생산 중단"
+      ],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Supply Disruption",
+        "categories": [
+          "SUPPLY",
+          "MINE",
+          "PRODUCTION",
+          "DISRUPTION"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "안데스산맥 눈 녹자 구리 생산 중단…칠레 광산 열흘 멈춤에 공급 불안 가중 이데일리",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "생산 중단"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk"
+        ],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Supply Disruption",
+        "categories": [
+          "SUPPLY",
+          "MINE",
+          "PRODUCTION",
+          "DISRUPTION"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "안데스산맥 눈 녹자 구리 생산 중단…칠레 광산 열흘 멈춤에 공급 불안 가중 이데일리",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "생산 중단"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk"
+        ],
+        "urgent": false
+      },
+      "priority": 42,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Material event taxonomy",
+      "sent": true,
+      "sentAt": "2026-12-20T02:24:26.282Z"
+    },
     {
       "id": "f7202190c638df282bcacd8631a6546841f35726a05181917702d87553c5deb2",
       "titleSourceHash": "988fac83ad86db06ded8857bc2f0994d2e8e81045d7f90c97cf1be520b554532",
@@ -5284,7 +5422,7 @@
       "source": "Africa Intelligence",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-18T05:43:02.000Z",
-      "fetchedAt": "2026-12-19T23:34:51.580Z",
+      "fetchedAt": "2026-12-20T02:24:26.282Z",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWdUTHpEN3BXZ1NCV09sbElpNUFwUXRFNmh3SzFOSm01VVlHbldIRkRPYjJDaUtJUVJ6U3NVN2pGNHJ4aXkxV21vQXhjeFBFLVRMWU1RT2tmM1NSYXEzNnhnNEc0ZFZ2b0djNS1hZ1djcV9hQ3NUTHBmbVBXekVaT3RaSlBQNjlpRFV6TU1Sb0F5amxxalF0TXhiSFlab2xmNGFNUWk3Snhhdm80V0Q0Qmoxcjg?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -7749,7 +7887,7 @@
       "source": "Freddie Mitchell",
       "feedSource": "International Tin Association",
       "publishedAt": "2026-12-17T15:19:18.000Z",
-      "fetchedAt": "2026-12-19T23:34:51.580Z",
+      "fetchedAt": "2026-12-20T02:24:26.282Z",
       "url": "https://www.internationaltin.org/first-tin-secures-development-consent-for-taronga",
       "language": "en",
       "commodity": "TIN",
@@ -7845,8 +7983,8 @@
       "priority": 24,
       "codexStatus": null,
       "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
+      "sent": true,
+      "sentAt": "2026-12-20T02:24:26.282Z"
     },
     {
       "id": "c7e84238ad20e9b1a8700c6eb37b05e17908019c0b04b7609798c9d5e93e738b",
@@ -13567,7 +13705,7 @@
       "source": "Ajitesh Sharma",
       "feedSource": "International Tin Association",
       "publishedAt": "2026-12-16T15:57:28.000Z",
-      "fetchedAt": "2026-12-19T23:34:51.580Z",
+      "fetchedAt": "2026-12-20T02:24:26.282Z",
       "url": "https://www.internationaltin.org/pulsed-light-gives-tin-solder-a-reliability-boost",
       "language": "en",
       "commodity": "TIN",
@@ -18732,7 +18870,7 @@
       "source": "Georgia Laurie",
       "feedSource": "International Tin Association",
       "publishedAt": "2026-12-15T12:23:53.000Z",
-      "fetchedAt": "2026-12-19T23:34:51.580Z",
+      "fetchedAt": "2026-12-20T02:24:26.282Z",
       "url": "https://www.internationaltin.org/tin-could-help-turn-waste-heat-into-electricity",
       "language": "en",
       "commodity": "TIN",
