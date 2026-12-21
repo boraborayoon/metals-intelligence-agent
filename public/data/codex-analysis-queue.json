@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:52:29.211Z",
+  "generatedAt": "2026-12-21T02:09:02.898Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -25,6 +25,16 @@
       "codexStatus": "PENDING",
       "source": "Bloomberg",
       "publishedAt": "2026-12-19T14:01:45.000Z"
+    },
+    {
+      "id": "ef8a007ccc54e0d1762f336636e0fcc0817217ff2a2e9355e5d0e0e9537b9839",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "칠레, 앵글로아메리칸 구리광산 조업정지…사고 보고 위반 제재금 상한, 수질오염의 2배",
+      "reasonForCodexReview": "HIGH importance; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "임팩트온",
+      "publishedAt": "2026-12-21T01:04:00.000Z"
     },
     {
       "id": "429866f6707505a935abf6e0ad092b807ae6add9b067ac2b6426c368f90d0d95",
@@ -907,16 +917,6 @@
       "publishedAt": "2026-12-20T19:30:49.000Z"
     },
     {
-      "id": "e445a507d1c0214455fce00aeebcd6ac24ec0594a8efd83030fe65151ddc285d",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Ground View Pakistan: copper smelter ambitions and supply risks for project teams",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Geomechanics.io",
-      "publishedAt": "2026-11-21T00:00:53.000Z"
-    },
-    {
       "id": "2b4540c2e88b541f1210d92134afc32a45c4271479e3260f5e17331709d4ee40",
       "commodity": "MOLYBDENUM",
       "importance": "MEDIUM",
@@ -1577,6 +1577,16 @@
       "publishedAt": "2026-12-20T02:33:02.000Z"
     },
     {
+      "id": "aff6b0c6e45c7c1a5b768ae5df1ef0529c81dfc708553e4d8a322cc762208c4a",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "칠레 구리 광산, 오염수 유출로 조업 중단",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "뉴시스",
+      "publishedAt": "2026-12-21T01:26:20.000Z"
+    },
+    {
       "id": "7132269689c5a4da10bf08c8d10a553061a7f6a4603fe7f00f1cf5c40b99fc40",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -2077,16 +2087,6 @@
       "publishedAt": "2026-12-19T08:59:31.000Z"
     },
     {
-      "id": "8cc9c69d984dfd0bfbd6510b0c72aa515edbfa854bb76f62d7b0fcd0013d26e9",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Chile’s $111bn mining boom: lithium approvals and copper pipeline for project teams",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Geomechanics.io",
-      "publishedAt": "2026-11-21T00:02:10.000Z"
-    },
-    {
       "id": "653edd55fcff7b481660fe69dee36a3bf4692658b48f77794ec9c04ab3981408",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -2387,6 +2387,16 @@
       "publishedAt": "2026-12-18T18:42:11.000Z"
     },
     {
+      "id": "948f3dbf14c81c70b17b0c82bf525d148fa8dba7acae0f3119ac6053bbd2ff76",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "LS Cable & System Buys Virginia Site for Rare Earth Magnet, Copper Materials Plants, Accelerating Non-China Supply Chain",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-21T01:25:00.000Z"
+    },
+    {
       "id": "3b47ebb60b352f7ac9f6f3293a47038079a8ff031c211a063c1f436a442421f2",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -2395,16 +2405,6 @@
       "codexStatus": "PENDING",
       "source": "The Media Line",
       "publishedAt": "2026-12-07T08:56:50.000Z"
-    },
-    {
-      "id": "cb7db31dc1eaa9b53ee851c4dd3ec098d83c8754685f173b690897a8893cddfb",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Copper bear market: project pipeline and cost-risk takeaways for mine planners",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Geomechanics.io",
-      "publishedAt": "2026-11-21T00:01:13.000Z"
     },
     {
       "id": "2e51f3f8c66b6f83f0bcd148e4f02ce1e71850b41ce3f2a2b78bdb6922191282",
@@ -4814,7 +4814,7 @@
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
       "source": "HESPRESS English - Morocco News",
-      "publishedAt": "2026-12-20T22:04:45.000Z"
+      "publishedAt": "2026-12-20T22:20:08.000Z"
     },
     {
       "id": "860c81467ed106963ef8da3727fa630370fd8d1dac56b29442853303e8383cfe",
@@ -4825,6 +4825,76 @@
       "codexStatus": "PENDING",
       "source": "IndexBox",
       "publishedAt": "2026-12-20T21:26:15.000Z"
+    },
+    {
+      "id": "a16f51ad1a4b0e5b2e21e67619527382fc639e58f12dfcd61a8933d7408400c7",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "LS전선, 美 희토류 영구자석·구리 생산부지 35만㎡ 매입…내년 1Q 공장 2곳 착공",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "생생비즈플러스",
+      "publishedAt": "2026-12-21T01:15:07.000Z"
+    },
+    {
+      "id": "a8a58802410856e0e159fd95d8602a6dcf181133ea5ada38d1a698045b5bfa71",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "구리 가격, 2027년 조정 위험... 원인은 이것",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "IDNFinancials",
+      "publishedAt": "2026-12-21T01:00:00.000Z"
+    },
+    {
+      "id": "13770b129d2578cc59cc264195b07b7f3c9fcd5600744d414659e31e3d4d43f9",
+      "commodity": "MOLYBDENUM",
+      "importance": "MEDIUM",
+      "title": "Aldoro Resources uncovers silver-molybdenum system in Namibia",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Mining.com.au",
+      "publishedAt": "2026-12-21T00:39:49.000Z"
+    },
+    {
+      "id": "8185dcfc0864a6e6054161eab91131e8bcf06a7f3064b0697cc0be27979ab7f4",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "광해광업공단 투자 파나마 구리광산 2027년 1분기 운명 갈린다",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "리드경제",
+      "publishedAt": "2026-12-21T00:20:00.000Z"
+    },
+    {
+      "id": "17586b083e6b02aea56a7771f859b8b6f6add34fef6df22966d625c545410ef5",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "칠레, 앵글로아메리칸 구리광산 10일간 조업 중단 명령…수질오염 여파",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "더구루",
+      "publishedAt": "2026-12-20T23:33:18.000Z"
+    },
+    {
+      "id": "c530dd4ddb61ce040dd8052e0463d8fa598c004016f499faf1ddc5e0bb8cd67e",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "[구리 시황] 마이크론 급락에 AI 수요 우려 재부상…JP모건·골드만삭스 전망 엇갈려",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "산업일보",
+      "publishedAt": "2026-12-20T22:43:07.000Z"
+    },
+    {
+      "id": "0288dfda1814f85e46b64fa5b66389a17d52d9c526c883ae27b80a474f5ff63b",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper Kings hockey earns win, tie against downstate teams",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "The Mining Gazette",
+      "publishedAt": "2026-12-20T20:31:42.000Z"
     },
     {
       "id": "ea99327ca96f877e7a4b4e8457534c315fe67811bfbf45347713d40c0b0a827e",
@@ -4917,6 +4987,16 @@
       "publishedAt": "2026-12-20T04:12:16.000Z"
     },
     {
+      "id": "8e40ae3153bfe6b7eccfcd4ad55cd3f918e9b9de2c713f7b5aa2d91edc3d1341",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "LME Aluminium Alloy Day-28 Nov '26 Futures Chart",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Barchart.com",
+      "publishedAt": "2026-12-20T16:02:09.000Z"
+    },
+    {
       "id": "88e2290ea11d40e81dcea7b251442752b43cd92597edb02047496e0e567fee94",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -4925,86 +5005,6 @@
       "codexStatus": "PENDING",
       "source": "Aluminium International Today",
       "publishedAt": "2026-12-18T12:49:29.000Z"
-    },
-    {
-      "id": "a0b8e2d01f529ddc28666bb598dab12d7a020856ccf287ad3d0a5719eb9422fa",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Grupo CAP prepares its move into copper mining in Chile",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "BNamericas",
-      "publishedAt": "2026-12-11T21:40:26.000Z"
-    },
-    {
-      "id": "d05a8826dd25d9f4398b6609e51262804b6d14aba995d18f7814441930348ceb",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Montero Mining adds former Freeport ground, expands Chile's Avispa copper-molybdenum project by 17%",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "BNamericas",
-      "publishedAt": "2026-12-14T21:05:22.000Z"
-    },
-    {
-      "id": "3b72ed7935109c6a79244f501a0f97b888adb2e879a1f36ffb56ca2c7b3314f9",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "Hindalco and Rio Tinto to expand smelting capacity in India",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Aluminium International Today",
-      "publishedAt": "2026-12-17T13:50:59.000Z"
-    },
-    {
-      "id": "2e8f84609192d855c371f7ed76a700dcf4667cffd9ec1c48122d0c5f2a11f234",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Thailand's scrap export duty raises supply concerns for China's copper, aluminum buyers",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "S&P Global",
-      "publishedAt": "2026-12-17T22:35:57.000Z"
-    },
-    {
-      "id": "52ee30faa07b51173a0c31f998f4aaba41e7768fd1bf16d348c4a6c72b316a6f",
-      "commodity": "TIN",
-      "importance": "MEDIUM",
-      "title": "글로벌 주석 공급망 불안 속에 말레이시아 '보완적 공급거점' 부상",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "더구루",
-      "publishedAt": "2026-12-18T15:00:13.000Z"
-    },
-    {
-      "id": "a8f226a1eebaa1a9ff16a182763999a6b2138dfb9bf1ae34f615e7df9e5294f2",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Argentina targets 1.6Mt of copper output by 2035 as mining investments under RIGI reach US$19.8bn",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "BNamericas",
-      "publishedAt": "2026-12-18T14:42:15.000Z"
-    },
-    {
-      "id": "5927985627c32c9033d8f5c2b37aa604e3c8cecaaca07866e1e8b032eb201d2e",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Lobito Atlantic Railway sends 12,000 t of copper to the US",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Railway Supply",
-      "publishedAt": "2026-12-18T14:32:51.000Z"
-    },
-    {
-      "id": "60a098d1d636fa3a04d09f60a8192e2f118907e4ab892432dc925adaac23485d",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Friday’s Biggest Dividend Stock Calls From Wall Street: Citigroup, DT Midstream, Southern Copper, Wells Fargo and More",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "24/7 Wall St.",
-      "publishedAt": "2026-12-18T13:52:00.000Z"
     }
   ]
 }
