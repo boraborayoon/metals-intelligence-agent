@@ -1,6 +1,3071 @@
 {
-  "generatedAt": "2026-12-21T08:57:50.405Z",
+  "generatedAt": "2026-12-21T18:59:59.659Z",
   "items": [
+    {
+      "id": "ec5ee2f9dc5d65ad535d524d4e833dcd0d22c35cd67deba46da9b64fce136d96",
+      "titleSourceHash": "993582e57d0b56aaf212aacf3188f90311f21fe743c6eef76606d87c28f7b292",
+      "eventId": "a867a5b801ac69c0578352b24e7db5cf7768dc9b4d03ac8de623b4aa41f8bd5b",
+      "title": "Chile's president seeks sanctions against copper mining company over polluting key river",
+      "normalizedTitle": "chile s president seeks sanctions against copper mining company over polluting key river",
+      "description": "Chile's president seeks sanctions against copper mining company over polluting key river Alton Telegraph",
+      "source": "Alton Telegraph",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T18:24:11.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVjNhM2xMWU9jNGoyLUpYdlU0U3V3UXp4Um96cTRSaExEUnhvRmp3WjhaclRTdnRwOVQxTFcwRmhKY29pUG0talMzcWNJYXE2eHNyM0ROWE9MbkFia25mWFFDOHJiX3ZfSzhiTnRodmFiNTJEbUptQThvRFFjZ1FLdGtiOFlkZTlUMGE3Vl8xMl80d0xmTjllVVphTVQ0WlBVRTV3NHY4MkNMdzZYaEE?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 10,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [
+        "Chile"
+      ],
+      "matchedMarketTerms": [
+        "mining"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 10,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [
+            "Chile"
+          ],
+          "matchedMarketTerms": [
+            "mining"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "HIGH",
+      "categories": [
+        "MINE",
+        "SANCTION",
+        "COMPANY"
+      ],
+      "primaryCategory": "Sanctions",
+      "titleKo": "Chile's president seeks sanctions against copper mining company over polluting key river",
+      "summaryKo": "Chile's president seeks sanctions against copper mining company over polluting key river Alton Telegraph",
+      "marketImpact": "Bullish",
+      "impactReasonKo": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+      "procurementImpact": "NEGATIVE",
+      "procurementReasonKo": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+      "regions": [
+        "Chile"
+      ],
+      "companies": [],
+      "timeHorizon": "IMMEDIATE",
+      "confidence": "MEDIUM",
+      "signals": [
+        "Supply Tightening",
+        "Supply Disruption",
+        "Price Increase Risk",
+        "Sanctions"
+      ],
+      "keyEvidence": [
+        "sanction"
+      ],
+      "conflictingSignals": false,
+      "codexReviewEvent": true,
+      "urgent": true,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Sanctions",
+        "categories": [
+          "MINE",
+          "SANCTION",
+          "COMPANY"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Chile's president seeks sanctions against copper mining company over polluting key river Alton Telegraph",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "sanction"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk",
+          "Sanctions"
+        ],
+        "urgent": true
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Sanctions",
+        "categories": [
+          "MINE",
+          "SANCTION",
+          "COMPANY"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Chile's president seeks sanctions against copper mining company over polluting key river Alton Telegraph",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "sanction"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk",
+          "Sanctions"
+        ],
+        "urgent": true
+      },
+      "priority": 68,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "HIGH importance; Material event taxonomy; High-impact event requires evidence review",
+      "sent": true,
+      "sentAt": "2026-12-21T18:59:59.659Z"
+    },
+    {
+      "id": "38a364b5d5b93a7c69289156cb57858a94573df6bbb0e088cedaad78bf460cd2",
+      "titleSourceHash": "d5cbeee4711efe6dcdf111915daca8367f8052946490d200998ffaa4a1ccb3e1",
+      "eventId": "8323edd0923f7240227700495b8e50fc99051fc6b1d8fc574128df1f4fbc1129",
+      "title": "Stellantis Sells McEwen Copper Stake to Rio Tinto for US$228 Million",
+      "normalizedTitle": "stellantis sells mcewen copper stake to rio tinto for us$228 million",
+      "description": "Stellantis Sells McEwen Copper Stake to Rio Tinto for US$228 Million the deep dive",
+      "source": "the deep dive",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T18:06:18.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT2Q4eHk0T3JKb2tPU3IzSVRWSHZTbDl1d213a1hrR1F5ZDV2Vm1GTVgtd0tYajVzRVRyUVNXX0pVeThfd0JIU0Ffa1JyQUFqdThjZXJuT2l6b3B6N094SjFYUzZUcjUtLV9wajZxdVNic29GS29ReUpIaTg0OFpDdmhzcklMZlNvcm9EVmRmZUxaYXA5eFE?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [
+        "Rio Tinto"
+      ],
+      "matchedRegions": [],
+      "matchedMarketTerms": [],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [
+            "Rio Tinto"
+          ],
+          "matchedRegions": [],
+          "matchedMarketTerms": [],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "COMPANY"
+      ],
+      "primaryCategory": "General",
+      "titleKo": "Stellantis Sells McEwen Copper Stake to Rio Tinto for US$228 Million",
+      "summaryKo": "Stellantis Sells McEwen Copper Stake to Rio Tinto for US$228 Million the deep dive",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [
+        "Rio Tinto"
+      ],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Stellantis Sells McEwen Copper Stake to Rio Tinto for US$228 Million the deep dive",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Stellantis Sells McEwen Copper Stake to Rio Tinto for US$228 Million the deep dive",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 34,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "66ac8761000e48b30e9a95c227341acd98e17b48816fdac7fc2d2bae354cf61d",
+      "titleSourceHash": "cf85a7e1513346b7a533f9f64a9c3659068b0dabeeb9c08682a8f5b26f1d2f77",
+      "eventId": "cf2069370b2073ef5a533dcff810f9649cd719caf36bc843773383625e3de20f",
+      "title": "푸껫 채식 축제와 카투 주석 광산 마을의 인연",
+      "normalizedTitle": "푸껫 채식 축제와 카투 주석 광산 마을의 인연",
+      "description": "푸껫 채식 축제와 카투 주석 광산 마을의 인연 비건뉴스",
+      "source": "비건뉴스",
+      "feedSource": "Google News Metals KO",
+      "publishedAt": "2026-12-21T17:55:53.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SSVpPWXdINDhCZ1pyV1ZiYVVTcG5ZOTExUmE3Qk1sZXUxVXFQM3ZudENraW16MmNuUXlUNmQ1MnphNm03blRfRHU2SXlIUEZNVm1DbDAtUDBJUThHTFQwbm9xenp6dw?oc=5",
+      "language": "ko",
+      "commodity": "TIN",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "주석"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "광산"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "TIN",
+          "score": 9,
+          "matchedKeywords": [
+            "주석"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "광산"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "MINE"
+      ],
+      "primaryCategory": "Mine",
+      "titleKo": "푸껫 채식 축제와 카투 주석 광산 마을의 인연",
+      "summaryKo": "푸껫 채식 축제와 카투 주석 광산 마을의 인연 비건뉴스",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "푸껫 채식 축제와 카투 주석 광산 마을의 인연 비건뉴스",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "푸껫 채식 축제와 카투 주석 광산 마을의 인연 비건뉴스",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 34,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "cabc8b685af9a55757dec20f0623e0b9e7fdab9910ad51a57f3cdca23764a936",
+      "titleSourceHash": "fd418239a9032066b7f02a24c291906b9324d95b70a6f0c907e46a010b7622b9",
+      "eventId": "b2d73ce3ced5a78fdabe9c0a42ec324e92921f2b29ade5ed3bd776b0cf3aacdb",
+      "title": "Chile leader calls for 'exemplary sanctions' over copper mine spill",
+      "normalizedTitle": "chile leader calls for exemplary sanctions over copper mine spill",
+      "description": "Chile leader calls for 'exemplary sanctions' over copper mine spill KMVU FOX 26 Medford",
+      "source": "KMVU FOX 26 Medford",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T17:46:27.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmdZQjB6RzVDWEZCLVhpa0tHWHV0eGx0SGFVUHg4SkliQVlEdWZhX0VqQy1ncUxmalh4b0xfLXlzSDBwYmFtZjdZRERWRzFoWUVkZ3Rld2tGNWpkdC10cjJHc181dGp3SC1MMElyYzI0WWw2RWdvSlFaMVVJdGt3Y2RIYzJ0QW1mWXZCVnJndFhxUlkzMzhqU0VKU3h2d1BXM3Y3ajhfdDN5bW45UXZuWC1EUG85cjBuUVZ4WE85T2k5T0NlZjg5RTRFMEdlOVVfSTU0dDJpRVRnS2trTEZDTG1ycy12aS1qNnp2RVRQNA?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 14,
+      "matchedKeywords": [
+        "copper",
+        "copper mine"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [
+        "Chile"
+      ],
+      "matchedMarketTerms": [
+        "mine"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 14,
+          "matchedKeywords": [
+            "copper",
+            "copper mine"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [
+            "Chile"
+          ],
+          "matchedMarketTerms": [
+            "mine"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "HIGH",
+      "categories": [
+        "MINE",
+        "SANCTION"
+      ],
+      "primaryCategory": "Sanctions",
+      "titleKo": "Chile leader calls for 'exemplary sanctions' over copper mine spill",
+      "summaryKo": "Chile leader calls for 'exemplary sanctions' over copper mine spill KMVU FOX 26 Medford",
+      "marketImpact": "Bullish",
+      "impactReasonKo": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+      "procurementImpact": "NEGATIVE",
+      "procurementReasonKo": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+      "regions": [
+        "Chile"
+      ],
+      "companies": [],
+      "timeHorizon": "IMMEDIATE",
+      "confidence": "MEDIUM",
+      "signals": [
+        "Supply Tightening",
+        "Supply Disruption",
+        "Price Increase Risk",
+        "Sanctions"
+      ],
+      "keyEvidence": [
+        "sanction"
+      ],
+      "conflictingSignals": false,
+      "codexReviewEvent": true,
+      "urgent": true,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Sanctions",
+        "categories": [
+          "MINE",
+          "SANCTION"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Chile leader calls for 'exemplary sanctions' over copper mine spill KMVU FOX 26 Medford",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "sanction"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk",
+          "Sanctions"
+        ],
+        "urgent": true
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Sanctions",
+        "categories": [
+          "MINE",
+          "SANCTION"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Chile leader calls for 'exemplary sanctions' over copper mine spill KMVU FOX 26 Medford",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "sanction"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk",
+          "Sanctions"
+        ],
+        "urgent": true
+      },
+      "priority": 72,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "HIGH importance; Material event taxonomy; High-impact event requires evidence review",
+      "sent": true,
+      "sentAt": "2026-12-21T18:59:59.659Z"
+    },
+    {
+      "id": "7b96ecdc446f31ced18fc3230bb620f388cc398179e5aff20583dd924fad54be",
+      "titleSourceHash": "42c43bc5230743490c1e6068de8f61902bfced08ab485b6a3dfbd886d6f5b910",
+      "eventId": "c34ec67f5356ee9c7bed449e5b24e9f0c43fa48d01d7fe5cc3503820cfc16ab3",
+      "title": "Why Is McEwen (MUX) Stock Up Today? Rio Tinto's Copper Stake Buy Lifts Shares",
+      "normalizedTitle": "why is mcewen mux stock up today rio tinto s copper stake buy lifts shares",
+      "description": "Why Is McEwen (MUX) Stock Up Today? Rio Tinto's Copper Stake Buy Lifts Shares GuruFocus",
+      "source": "GuruFocus",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T17:25:17.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNEJUMTBkS3VYcDlXaGM5RGl1djJWTHR1cWZHb3Q5N2pHbWpaZnJuMzJKWmhkTldhVHh2Qy1BZUpOUTJWVDVua0ZRamdaRE5icllnWXFIclJPMldzUF95RFYzSkJWeTlJc1VGUDlBd0NaNW9OWlJodkpMOTN3WXlhSTg1cklfNTZSWlFNWmJzWXVQMlhKVFNrblE1RkVmRzhPS2tPQkxwOXZYMlp4VDNxLVlB?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [
+        "Rio Tinto"
+      ],
+      "matchedRegions": [],
+      "matchedMarketTerms": [],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [
+            "Rio Tinto"
+          ],
+          "matchedRegions": [],
+          "matchedMarketTerms": [],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "COMPANY"
+      ],
+      "primaryCategory": "General",
+      "titleKo": "Why Is McEwen (MUX) Stock Up Today? Rio Tinto's Copper Stake Buy Lifts Shares",
+      "summaryKo": "Why Is McEwen (MUX) Stock Up Today? Rio Tinto's Copper Stake Buy Lifts Shares GuruFocus",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [
+        "Rio Tinto"
+      ],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Why Is McEwen (MUX) Stock Up Today? Rio Tinto's Copper Stake Buy Lifts Shares GuruFocus",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Why Is McEwen (MUX) Stock Up Today? Rio Tinto's Copper Stake Buy Lifts Shares GuruFocus",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 34,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "cb0c73641ad70005129fa1a4a51aaa33544e9dddea04bc8001f6e41b8bfff51f",
+      "titleSourceHash": "fd718948d784136f973777b286b1eb7d4a842271f5f2ffa2e46e293e2351ec7d",
+      "eventId": "96103bb76d9104105e49d00c762bdb2128af73009fc3dc2d02b15690c43f62ad",
+      "title": "Chile Shut Down a Copper Mine. The Spill Kept Flowing Toward Santiago",
+      "normalizedTitle": "chile shut down a copper mine the spill kept flowing toward santiago",
+      "description": "Chile Shut Down a Copper Mine. The Spill Kept Flowing Toward Santiago LatinAmerican Post",
+      "source": "LatinAmerican Post",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T16:38:27.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUFRmMkRzX1FyQnhsNjdFM0ZEc25TS0YyQWZXSGdRYU5HQWw2a1ROQml5ZkdVUVV4S0EwbzFMWnlyQUQxVWx5ZlBIVllfRHVwTEhDU0lvdGVEa3R1WFJ1N1NvbXp0cllmdlYxcVliYkZiY0RYZHRXOUpjZVF6YnlSRUlrbXhadzJoMzdtR3BVMGllRFQwMVB3VE85a1MzVmx6VE5HNURpTG9yYzFBVHh5Zml4dWNJTmU3T1B2Sg?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 14,
+      "matchedKeywords": [
+        "copper",
+        "copper mine"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [
+        "Chile"
+      ],
+      "matchedMarketTerms": [
+        "mine"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 14,
+          "matchedKeywords": [
+            "copper",
+            "copper mine"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [
+            "Chile"
+          ],
+          "matchedMarketTerms": [
+            "mine"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "MINE"
+      ],
+      "primaryCategory": "Mine",
+      "titleKo": "Chile Shut Down a Copper Mine. The Spill Kept Flowing Toward Santiago",
+      "summaryKo": "Chile Shut Down a Copper Mine. The Spill Kept Flowing Toward Santiago LatinAmerican Post",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [
+        "Chile"
+      ],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Chile Shut Down a Copper Mine. The Spill Kept Flowing Toward Santiago LatinAmerican Post",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Chile Shut Down a Copper Mine. The Spill Kept Flowing Toward Santiago LatinAmerican Post",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 39,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": true,
+      "sentAt": "2026-12-21T18:59:59.659Z"
+    },
+    {
+      "id": "8b55c08a0033644eb5567eada1377db3055a522be44d53047090fbaf2a413947",
+      "titleSourceHash": "9337ead614c95a0cdb33b0b4ac1824e82b458408f07b75d145d7920d6760d7b5",
+      "eventId": "97907d8694a4818c4f8807cee8c4bf08211681259b07e491e45dbdef7e3deeb2",
+      "title": "McEwen climbs 8% as Rio Tinto raises McEwen Copper stake (MUX)",
+      "normalizedTitle": "mcewen climbs 8% as rio tinto raises mcewen copper stake mux",
+      "description": "McEwen climbs 8% as Rio Tinto raises McEwen Copper stake (MUX) Seeking Alpha",
+      "source": "Seeking Alpha",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T16:24:12.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWjVGTXFHNUZKOHJVU1FIQ3NXUDZSZVBYVDctY1JJQnFzLVRuOV9FNjFYdHo1NVVjYUgxUVNTcUVobl9OSnJubXJRUHFZTWE1MER0ODdtOVZvRC03c1BSOUVjNXVRUDM4eEt6Sm5wQi1aMFlHZnhrSVJBdzd1RlRRTzJVeFliTnp3R2pGTHpmeGFlZWtQRzAzLQ?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [
+        "Rio Tinto"
+      ],
+      "matchedRegions": [],
+      "matchedMarketTerms": [],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [
+            "Rio Tinto"
+          ],
+          "matchedRegions": [],
+          "matchedMarketTerms": [],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "COMPANY"
+      ],
+      "primaryCategory": "General",
+      "titleKo": "McEwen climbs 8% as Rio Tinto raises McEwen Copper stake (MUX)",
+      "summaryKo": "McEwen climbs 8% as Rio Tinto raises McEwen Copper stake (MUX) Seeking Alpha",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [
+        "Rio Tinto"
+      ],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "McEwen climbs 8% as Rio Tinto raises McEwen Copper stake (MUX) Seeking Alpha",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "McEwen climbs 8% as Rio Tinto raises McEwen Copper stake (MUX) Seeking Alpha",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 34,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "011710e16dc800f058fd46b31651719e42a24e3bb35d0f516e71f2142c22224c",
+      "titleSourceHash": "5cd76f0695f8b4fc7aeed97e33793b9f4e9519b4434754b9cd70db74c27f3c7b",
+      "eventId": "2665d9bf7501dbf152574e52ae394e919b556f5cb10e56ea9d6757c306d11d45",
+      "title": "Copper prices caught in tug of war between AI jitters and tight supply",
+      "normalizedTitle": "copper prices caught in tug of war between ai jitters and tight supply",
+      "description": "Copper prices caught in tug of war between AI jitters and tight supply Nikkei Asia",
+      "source": "Nikkei Asia",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T16:24:00.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmRaN3RPaFZnb1lRNnRORTV6a3MxZjdIejNOS25fOEx3Mkg2ZHRZYjdLalV3V1k0Nno5X2hjX1M5Y1VGaTlhUVN6LXduOU9rQVpQcTc5WGlJS3ZXQ3ktNFdfZGtTWGRPTDY1MTdsVWl1b3gtb3lMMFo2Nm9vR1AyN2tBaGI3NEhWdkNoNF9qcHY2bDNjQ3M1NGVKQlo5eGhXX3p0M25oY2M0MmRRbjhydDJuZURiYXp2Vy05aDlISFA?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "supply"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "supply"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "PRICE",
+        "SUPPLY"
+      ],
+      "primaryCategory": "Supply",
+      "titleKo": "Copper prices caught in tug of war between AI jitters and tight supply",
+      "summaryKo": "Copper prices caught in tug of war between AI jitters and tight supply Nikkei Asia",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "SHORT_TERM",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply",
+        "categories": [
+          "PRICE",
+          "SUPPLY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper prices caught in tug of war between AI jitters and tight supply Nikkei Asia",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply",
+        "categories": [
+          "PRICE",
+          "SUPPLY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper prices caught in tug of war between AI jitters and tight supply Nikkei Asia",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 34,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "660440a21dec9a346857cee06cbbd0b89a45fc7462abe33bad165e47a6d5b45d",
+      "titleSourceHash": "e62002345aa10db3969292d90e20eef4e4c6f13f2a78db9b97ae4fef9ec208ca",
+      "eventId": "4c5764757e0366f3afee8623a8cb768cb93caa0ddd5eef0a3378eb975ba8079b",
+      "title": "Rio Tinto buys Stellantis stake in McEwen Copper for $228M (MUX:NYSE)",
+      "normalizedTitle": "rio tinto buys stellantis stake in mcewen copper for $228m mux nyse",
+      "description": "Rio Tinto buys Stellantis stake in McEwen Copper for $228M (MUX:NYSE) Seeking Alpha",
+      "source": "Seeking Alpha",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T16:17:18.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeEJnUlNyczdHUzdlaWtpNU5ZRVR3NHRXeU81eEt2MzhPUkpzUzl2cUZPcVhSY3g3T3JFTnFrRlNYcWsxdlM0LVAtbDVsbGZUWTFXZnJvYUQ0ZXdpYWVKVTZRS0Uya0ItYTh4Yzk3S1lJY3lCZzdtTmtBTjZXcTJOYnlVNmE1YlFIaFNlNFE3eUFKdnROejZNS29jRQ?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [
+        "Rio Tinto"
+      ],
+      "matchedRegions": [],
+      "matchedMarketTerms": [],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [
+            "Rio Tinto"
+          ],
+          "matchedRegions": [],
+          "matchedMarketTerms": [],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "COMPANY"
+      ],
+      "primaryCategory": "General",
+      "titleKo": "Rio Tinto buys Stellantis stake in McEwen Copper for $228M (MUX:NYSE)",
+      "summaryKo": "Rio Tinto buys Stellantis stake in McEwen Copper for $228M (MUX:NYSE) Seeking Alpha",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [
+        "Rio Tinto"
+      ],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Rio Tinto buys Stellantis stake in McEwen Copper for $228M (MUX:NYSE) Seeking Alpha",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Rio Tinto buys Stellantis stake in McEwen Copper for $228M (MUX:NYSE) Seeking Alpha",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 34,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "1d7556fd0b514c1e957b3dcae02df1f66af7648394c484088b7e05978399b62e",
+      "titleSourceHash": "d1416ff13878dc372a64960bd7b74bd05c31d7b30821845efaa45a8a1310fdec",
+      "eventId": "5be833210ea89d1a292d3bdef1b06ef7a45097ae556e65bff9d5915a3df6cd15",
+      "title": "Government puts cost of Los Bronces halt at US$80mn: Chile´s copper and Codelco joint plan at risk",
+      "normalizedTitle": "government puts cost of los bronces stop at us$80mn chile ́s copper and codelco joint plan at risk",
+      "description": "Government puts cost of Los Bronces halt at US$80mn: Chile´s copper and Codelco joint plan at risk BNamericas",
+      "source": "BNamericas",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T16:07:30.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd1JfTHZ1MVFGbEp6Tm5hSDlGbjV2NGRnVDZBaDQ4WUg5bG8zMzVtZGtYZ2RsSUhKZHVFYWlMYnNBOGZEd2tKQk80R1FGa2dGckY3TGNJeW5WZ1d2d1JRUmhXOVQzVmdMZVJ4S0VyajNKaDd0NkRvN3AwYmh3TlVEMFNWWkplWXRPdlBzT1Q5eGdUbmRYV2pOa3B2TzNCSUJ3MEtnNXdNR3pNN1cxSjhlUUN3bjFXT1NJR1VwMlp6eW83T0dmTUpMcDdyZHl6NTA?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 10,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [
+        "Codelco"
+      ],
+      "matchedRegions": [
+        "Chile"
+      ],
+      "matchedMarketTerms": [],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 10,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [
+            "Codelco"
+          ],
+          "matchedRegions": [
+            "Chile"
+          ],
+          "matchedMarketTerms": [],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "DISRUPTION",
+        "POLICY"
+      ],
+      "primaryCategory": "Supply Disruption",
+      "titleKo": "Government puts cost of Los Bronces halt at US$80mn: Chile´s copper and Codelco joint plan at risk",
+      "summaryKo": "Government puts cost of Los Bronces halt at US$80mn: Chile´s copper and Codelco joint plan at risk BNamericas",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [
+        "Chile"
+      ],
+      "companies": [
+        "Codelco"
+      ],
+      "timeHorizon": "IMMEDIATE",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply Disruption",
+        "categories": [
+          "DISRUPTION",
+          "POLICY"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Government puts cost of Los Bronces halt at US$80mn: Chile´s copper and Codelco joint plan at risk BNamericas",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply Disruption",
+        "categories": [
+          "DISRUPTION",
+          "POLICY"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Government puts cost of Los Bronces halt at US$80mn: Chile´s copper and Codelco joint plan at risk BNamericas",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 35,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear; Material event taxonomy",
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "8e370483a64a5845625e15d98af5dd0fc16cba16391d7ffac0f997c18e73e47d",
+      "titleSourceHash": "5420f37cedcb2823e1a60f88172b2f9e7c618e6bc4523d8bc82e86a4fc3ddd66",
+      "eventId": "2ae686ab07851c04e1a84a6cedcf9d72c82321af1d408d8d42efebbb29cf56c5",
+      "title": "Activists protest against Anglo American's Los Bronces copper mine, in Santiago",
+      "normalizedTitle": "activists protest against anglo american s los bronces copper mine in santiago",
+      "description": "Activists protest against Anglo American's Los Bronces copper mine, in Santiago The Lufkin Daily News",
+      "source": "The Lufkin Daily News",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T15:40:51.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSXJCNThMTEdfbXNpWTNsckRrV0VLa3JFblVXcDZka0ZDRTFHNEhEV2F1cmZQcjd1MEgwVTMtWEFfdnE0akg3dWVWbjU5QkhrQVVRT3RQWmJDLWZCMGM5Ym85bHk5dnlQOFIybG1oc05wVWg4ZnVfTi12emV5TkkzVjNUeEJsNW5sVDhjekg2TUpXaVMxMnRBb0NQNWpEWHFEZTJGMC1wdDJZSnZKaks5eEZsdGJQY1ZzbGVDMm9OdGhCSGZCVXQwcl9IRHhMcUdqQ0QxZUFQZGVkX1hnSDQ2ekFvZWpZYnRZWjl0YnZGT3R3dGdMdkhFN0VUNFlfU0RMaV92cVZn?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 15,
+      "matchedKeywords": [
+        "copper",
+        "copper mine"
+      ],
+      "matchedCompanies": [
+        "Anglo American"
+      ],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "mine"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 15,
+          "matchedKeywords": [
+            "copper",
+            "copper mine"
+          ],
+          "matchedCompanies": [
+            "Anglo American"
+          ],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "mine"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "MINE"
+      ],
+      "primaryCategory": "Mine",
+      "titleKo": "Activists protest against Anglo American's Los Bronces copper mine, in Santiago",
+      "summaryKo": "Activists protest against Anglo American's Los Bronces copper mine, in Santiago The Lufkin Daily News",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [
+        "Anglo American"
+      ],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Activists protest against Anglo American's Los Bronces copper mine, in Santiago The Lufkin Daily News",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Activists protest against Anglo American's Los Bronces copper mine, in Santiago The Lufkin Daily News",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 40,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": true,
+      "sentAt": "2026-12-21T18:59:59.659Z"
+    },
+    {
+      "id": "e904a7070fc2575bd79613c9cecf4a84eb3f2ee209b0a5c38458fd7cb5fe54a2",
+      "titleSourceHash": "1a7d461699f4e93ccce33401b40ded0ddf13bf0fbca6d0eff90e538cc770dd81",
+      "eventId": "c2c9f2c004e4eb06cc1caf264dec979632720195329b7b5c47296addfc1ac6af",
+      "title": "Nuclidium and Siemens Healthineers establish Copper-61 supply partnership",
+      "normalizedTitle": "nuclidium and siemens healthineers establish copper-61 supply partnership",
+      "description": "Nuclidium and Siemens Healthineers establish Copper-61 supply partnership VC Magazin",
+      "source": "VC Magazin",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T15:38:20.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM05VRVZfWUt0M1hOeWZ1Vl9haGk0QnFpSmRjbjM1WjBpUGkxQ2tXSEhIUVVpVG9ibzQxSGd1dDh6blNVVlBCamxWdkRtVHdVQkxkNW40MjhhOHFZZlpBLW1zNWJTOFpYMXRpY0VCX0lBQ3FZRUtLb0FjdG10UEwxeVpMbm9wYmtUcWxHanJaSmd0MWExMEpxazBGandscGl6VWZ3c25fMXcyN0xqMHEwLUljQ083clk?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "supply"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "supply"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "SUPPLY"
+      ],
+      "primaryCategory": "Supply",
+      "titleKo": "Nuclidium and Siemens Healthineers establish Copper-61 supply partnership",
+      "summaryKo": "Nuclidium and Siemens Healthineers establish Copper-61 supply partnership VC Magazin",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply",
+        "categories": [
+          "SUPPLY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Nuclidium and Siemens Healthineers establish Copper-61 supply partnership VC Magazin",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply",
+        "categories": [
+          "SUPPLY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Nuclidium and Siemens Healthineers establish Copper-61 supply partnership VC Magazin",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 34,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "84a2941ed0be8514cc4eb8f3b8d3e684d1287b6f058528044d9a2b2fa46d9186",
+      "titleSourceHash": "8dc7218cd7c1ea475b98e6d7c9cddbadf945cb2d70c7fff993b64f019f3d0133",
+      "eventId": "12e1ac11d9930655c9a77a75d1d415fbf785f55c780b5a2b56fd4e91c566bc2a",
+      "title": "Lion Copper Corp. (3V3.F) stock price, news, quote and history",
+      "normalizedTitle": "lion copper corp 3v3 f stock price news quote and history",
+      "description": "Lion Copper Corp. (3V3.F) stock price, news, quote and history Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T15:20:04.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nXzhYT0MtMU1vVUlvRUpUWDhGVFVJZFEzTXQwbHlSWEVLVG1rODRUT0d2bDdZdEdqVXl0S3l5TXFRVkJIM21zQ1FmeHRsZ0lxQmZIU19jLUhQbGF5UTFuZXNpdw?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "price"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "price"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "PRICE"
+      ],
+      "primaryCategory": "General",
+      "titleKo": "Lion Copper Corp. (3V3.F) stock price, news, quote and history",
+      "summaryKo": "Lion Copper Corp. (3V3.F) stock price, news, quote and history Yahoo Finance UK",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "SHORT_TERM",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "PRICE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Lion Copper Corp. (3V3.F) stock price, news, quote and history Yahoo Finance UK",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "PRICE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Lion Copper Corp. (3V3.F) stock price, news, quote and history Yahoo Finance UK",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 34,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "1af1a7aa51f525690fc7dbce185d704ee0282669ab61be1ca0a938afcac65cda",
+      "titleSourceHash": "63cb71c44540ebbd499b643f1859882bce9261504bbcbecafd6e617c3a3e4401",
+      "eventId": "b35a133773e6da897f5e964d214534a186e0cf1cfae0e60e95ae99e34a41f8c8",
+      "title": "Ero Copper faces extended Brazil mine shutdown",
+      "normalizedTitle": "ero copper faces extended brazil mine stop",
+      "description": "Ero Copper faces extended Brazil mine shutdown The Northern Miner",
+      "source": "The Northern Miner",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T15:15:25.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOenM1S2lWQ25tRXM5QWo1SE5LMWJ0bFpmT1F1ejFaWFRfVVo4Y3NTRUdVamxoc2hRMUJxT3FKQ3k0WUM4NEVsRzQ4THJIU002OXY4MW0tY3dMRmFSVmdxb28ydUJPbDU1Yndmbno2MldUWW14bWNZQS1MQnBXT1ZuMEZCNWZFUko0X1FRUHJWb0VoVmxhNFY0aw?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "mine"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "mine"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "MINE",
+        "DISRUPTION"
+      ],
+      "primaryCategory": "Supply Disruption",
+      "titleKo": "Ero Copper faces extended Brazil mine shutdown",
+      "summaryKo": "Ero Copper faces extended Brazil mine shutdown The Northern Miner",
+      "marketImpact": "Bullish",
+      "impactReasonKo": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+      "procurementImpact": "NEGATIVE",
+      "procurementReasonKo": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "IMMEDIATE",
+      "confidence": "MEDIUM",
+      "signals": [
+        "Supply Tightening",
+        "Supply Disruption",
+        "Price Increase Risk"
+      ],
+      "keyEvidence": [
+        "mine shutdown"
+      ],
+      "conflictingSignals": false,
+      "codexReviewEvent": true,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Supply Disruption",
+        "categories": [
+          "MINE",
+          "DISRUPTION"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Ero Copper faces extended Brazil mine shutdown The Northern Miner",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "mine shutdown"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk"
+        ],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Supply Disruption",
+        "categories": [
+          "MINE",
+          "DISRUPTION"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Ero Copper faces extended Brazil mine shutdown The Northern Miner",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "mine shutdown"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk"
+        ],
+        "urgent": false
+      },
+      "priority": 42,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Material event taxonomy; High-impact event requires evidence review",
+      "sent": true,
+      "sentAt": "2026-12-21T18:59:59.659Z"
+    },
+    {
+      "id": "9438e7428debe37aa343b67e20b17a8755e2c4a4825aa11c2fb5a0240ecef45f",
+      "titleSourceHash": "a9805f753a9733e46132254c3807f94ba8e752cf4babf5696f002dcbffc71a0f",
+      "eventId": "62e52d49c9b47f9a95f6e605afd709cbbcb3b08e16b3345d28304f1b34ccb0b8",
+      "title": "McEwen: Rio Tinto raises its stake in McEwen Copper to 35.4% after buying 6 million shares for $228 million at $38 per share",
+      "normalizedTitle": "mcewen rio tinto raises its stake in mcewen copper to 35 4% after buying 6 million shares for $228 million at $38 per share",
+      "description": "McEwen: Rio Tinto raises its stake in McEwen Copper to 35.4% after buying 6 million shares for $228 million at $38 per share marketscreener.com",
+      "source": "marketscreener.com",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T14:21:04.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZk9BRGYyeXJxZEJxUFlPY0t4VUtrY09pY1NqbkM2YU5OR3hTcWtoYVU3dHBnTWw2SmlpRkt0R1Z2a0gtQXdxT18yS21mSmxhRGZPZXZXRkh2RDMxTjJKRzBRY0hmR09aeFpUOHphQXJGaUZYbngyMGhkbFQwbVU0R0h6NnplNXBXemY3VVZ4NDlZMXFfb2R5dUM0U2JaOUZyV3hwTUc1ejNwSVRwZ0xtRl9WLXMtcEI2TVhJUGZ3aU5YZGl0QkJlT3F2S1haSGVWMU5NQjVSX2lNQlc4bEJ5djFJSQ?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [
+        "Rio Tinto"
+      ],
+      "matchedRegions": [],
+      "matchedMarketTerms": [],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [
+            "Rio Tinto"
+          ],
+          "matchedRegions": [],
+          "matchedMarketTerms": [],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "COMPANY"
+      ],
+      "primaryCategory": "General",
+      "titleKo": "McEwen: Rio Tinto raises its stake in McEwen Copper to 35.4% after buying 6 million shares for $228 million at $38 per share",
+      "summaryKo": "McEwen: Rio Tinto raises its stake in McEwen Copper to 35.4% after buying 6 million shares for $228 million at $38 per share marketscreener.com",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [
+        "Rio Tinto"
+      ],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "McEwen: Rio Tinto raises its stake in McEwen Copper to 35.4% after buying 6 million shares for $228 million at $38 per share marketscreener.com",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "McEwen: Rio Tinto raises its stake in McEwen Copper to 35.4% after buying 6 million shares for $228 million at $38 per share marketscreener.com",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 34,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "952f5509f71ee81e69deaed5913af923c1ca0ea472676b7561b052508d51e752",
+      "titleSourceHash": "6cc0457a1e3c92130a71379e9ac569fd3077248ed9fd5cc7fd13213f218ac77a",
+      "eventId": "42db53839e0cdfaa4a579a1db70ce316ec81c9b083dde8f05d8448d8c4656160",
+      "title": "Rio Tinto raises McEwen Copper stake to 35.4% via Stellantis share buy",
+      "normalizedTitle": "rio tinto raises mcewen copper stake to 35 4% via stellantis share buy",
+      "description": "Rio Tinto raises McEwen Copper stake to 35.4% via Stellantis share buy StreetInsider",
+      "source": "StreetInsider",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T14:17:02.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWUpwNHdVQk1uU1VQUXM2UnoyVlhPc212Tkh5NXl2TnhGay1YVW5fZUdCcTJiZjNQQU81ZjdGOW4yaUIxeC1HV3lzQWotQmM3elFrNXZnR1l4eUdPRnJyY2pZWUJ3d01XYkFmOGplQVZpSExCR0tkSXFBam5zeTRBcnhRdFoydjlYRUxtVlVHTDlzMFlQNGlVODkyT212MlNpQ2N2QUtCVjhTUUhIa1NzTGhlbS16Nmt0LXNSZFczc1c4Rml1eE9rSk5Fbw?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [
+        "Rio Tinto"
+      ],
+      "matchedRegions": [],
+      "matchedMarketTerms": [],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [
+            "Rio Tinto"
+          ],
+          "matchedRegions": [],
+          "matchedMarketTerms": [],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "COMPANY"
+      ],
+      "primaryCategory": "General",
+      "titleKo": "Rio Tinto raises McEwen Copper stake to 35.4% via Stellantis share buy",
+      "summaryKo": "Rio Tinto raises McEwen Copper stake to 35.4% via Stellantis share buy StreetInsider",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [
+        "Rio Tinto"
+      ],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Rio Tinto raises McEwen Copper stake to 35.4% via Stellantis share buy StreetInsider",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Rio Tinto raises McEwen Copper stake to 35.4% via Stellantis share buy StreetInsider",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 34,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "4c1d7dfef8dc72a9e1e3c20081f9dd14d54eef8f9d0218eb7a9a09560ba00147",
+      "titleSourceHash": "368aed8f8fdf19541cff8e1c8760c437e84904cb88b7b4ee947779a260739442",
+      "eventId": "7d315f6ad7380798f3c36916b9a93bb407e9bdd58e0aedea14501c79899af0c5",
+      "title": "McEwen Copper: Rio Tinto Increases Interest to 35.4%",
+      "normalizedTitle": "mcewen copper rio tinto increases interest to 35 4%",
+      "description": "McEwen Copper: Rio Tinto Increases Interest to 35.4% GlobeNewswire",
+      "source": "GlobeNewswire",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T14:12:32.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUndaMVhaUDJIc0FsU3NNU0dBY0s2WjdDanF2amVZZUpMYndRZ1Nwdm5UbkRiRHRUZUpUaFQteXBRcERacWtMVjFlbmlxUHZNOUZBWUVwWEUyU0RaNXp0dDlwNEZwcXM5SHhiLXZwYnN5OFJyUmhyd3ZJdTRYZ2xkZk5kM0hkeHA4N2xLeU5hd3dwV0VQVFhpR2tTTllXOVFUa3IxVUpMcHdYdzhMSWlnMDAtLVlyU0FkSGFXdnZlRVNiY2Ro?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [
+        "Rio Tinto"
+      ],
+      "matchedRegions": [],
+      "matchedMarketTerms": [],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [
+            "Rio Tinto"
+          ],
+          "matchedRegions": [],
+          "matchedMarketTerms": [],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "COMPANY"
+      ],
+      "primaryCategory": "General",
+      "titleKo": "McEwen Copper: Rio Tinto Increases Interest to 35.4%",
+      "summaryKo": "McEwen Copper: Rio Tinto Increases Interest to 35.4% GlobeNewswire",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [
+        "Rio Tinto"
+      ],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "McEwen Copper: Rio Tinto Increases Interest to 35.4% GlobeNewswire",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "McEwen Copper: Rio Tinto Increases Interest to 35.4% GlobeNewswire",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 34,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "44dbf0b13ca6383bce1d3bf938c8a9e4e712cbc9feab1160d7d33c3a531b0f4f",
+      "titleSourceHash": "fd2ab13b416994ea59d286c9784bdc349ac01e32f50999c96d1701779c390d25",
+      "eventId": "ad46fd67e12598ce94b509dca39b985b93fcf32b578e56d07912c9debf5c046b",
+      "title": "Toyota Tsusho Enters Recycled Aluminum Alloy Business in Thailand with Joint Venture Partner Lizhong Alloy; Targeting Capacity of Over 100,000 Tons a Year",
+      "normalizedTitle": "toyota tsusho enters recycled aluminum alloy business in thailand with joint venture partner lizhong alloy targeting capacity of over 100 000 tons a year",
+      "description": "Toyota Tsusho Enters Recycled Aluminum Alloy Business in Thailand with Joint Venture Partner Lizhong Alloy; Targeting Capacity of Over 100,000 Tons a Year BigGo Finance",
+      "source": "BigGo Finance",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T13:25:00.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1aW13aGJiR1Q5VDRwaHljMTdSa0loR3VEX1N0UkF1MzNEWGxxX01xektMZFZHY3EtTHRlcnRBNTVlMTFQT1dYRm9pazAwRmVza2RUUmdTOXloQmpKX3VMVXlTaVdBZUFwMFRwT1lSb1Z4YktDT0E?oc=5",
+      "language": "en",
+      "commodity": "ALUMINUM",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "aluminum"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "capacity"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "ALUMINUM",
+          "score": 9,
+          "matchedKeywords": [
+            "aluminum"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "capacity"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "CAPACITY"
+      ],
+      "primaryCategory": "Capacity",
+      "titleKo": "Toyota Tsusho Enters Recycled Aluminum Alloy Business in Thailand with Joint Venture Partner Lizhong Alloy; Targeting Capacity of Over 100,000 Tons a Year",
+      "summaryKo": "Toyota Tsusho Enters Recycled Aluminum Alloy Business in Thailand with Joint Venture Partner Lizhong Alloy; Targeting Capacity of Over 100,000 Tons a Year BigGo Finance",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "LONG_TERM",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Capacity",
+        "categories": [
+          "CAPACITY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Toyota Tsusho Enters Recycled Aluminum Alloy Business in Thailand with Joint Venture Partner Lizhong Alloy; Targeting Capacity of Over 100,000 Tons a Year BigGo Finance",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "LONG_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Capacity",
+        "categories": [
+          "CAPACITY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Toyota Tsusho Enters Recycled Aluminum Alloy Business in Thailand with Joint Venture Partner Lizhong Alloy; Targeting Capacity of Over 100,000 Tons a Year BigGo Finance",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "LONG_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 34,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "09e70214e3dca1d295c5a411f7b6139d1e521939df28d9335f57fbf83242dbef",
+      "titleSourceHash": "fa958e6836194bc75c9d6e793149aaa1000900958a831255bd7f486c7b703f8b",
+      "eventId": "bdbb8579ca5a8a4faf840d07c86d0311a10e0dff88f8b99c2c93fe0d42797605",
+      "title": "CK Asset’s US$408 million bid for Hong Kong Sha Tin site meets expectations",
+      "normalizedTitle": "ck asset s us$408 million bid for hong kong sha tin site meets expectations",
+      "description": "CK Asset’s US$408 million bid for Hong Kong Sha Tin site meets expectations South China Morning Post",
+      "source": "South China Morning Post",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T12:35:30.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS01OYkd0VHVaUDdFUEgwdTJycjVTVm9RZmxvOGNMZTVUbGpnQ0JmVnFOVVY5NHhVZTRDWUhGTnhqRmxFQWtzNGl4Q29QRlNtRDhwTS11SWFjSUpBY2E2S0JnWnFRZVZyWG92N2RpUExVUnJaOGdsNklaWUI2cU83REtLU2Zyc0ZKQ2trZ0VUX0pIaWJEQlJmd0paQllfQnplYXk3cjZSQ1N6UU05VzVWZ2tReExsaGFMQUFVdzd1a0NVZDVWVF9EZzdWcHQxbFU2bGhiatIB1AFBVV95cUxNTVBTaVVBSUw4d2ctNUI5TDJndGllTnVGUGdpdGdTNDhIdlFiMzJoZXBXX2xDbDl2dmlXN0VScGtjaEJPM3hRaUdwN2JIYUVjX0RiRGtYejBtcjBqT0hwYkZJbnVwREg4VjBiN2xyaXFma0ZHeS1IVHdYc2luZDhrc2hhNVEwdHBxeWhiU1RXM2JqUTFJUmtsaUp5bDV4MHc0N0xzQ1ctajVFam1fVXRRM1pFalkxTUFfcmZ3Rk9FV0lDc2p3Q3N1NWlkMHRNcnVZc2RHMw?oc=5",
+      "language": "en",
+      "commodity": "TIN",
+      "relevanceScore": 8,
+      "matchedKeywords": [
+        "tin"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [
+        "China"
+      ],
+      "matchedMarketTerms": [],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "TIN",
+          "score": 8,
+          "matchedKeywords": [
+            "tin"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [
+            "China"
+          ],
+          "matchedMarketTerms": [],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "LOW",
+      "categories": [
+        "CHINA"
+      ],
+      "primaryCategory": "General",
+      "titleKo": "CK Asset’s US$408 million bid for Hong Kong Sha Tin site meets expectations",
+      "summaryKo": "CK Asset’s US$408 million bid for Hong Kong Sha Tin site meets expectations South China Morning Post",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [
+        "China"
+      ],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "LOW",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "CHINA"
+        ],
+        "region": "China",
+        "regions": [
+          "China"
+        ],
+        "summary": "CK Asset’s US$408 million bid for Hong Kong Sha Tin site meets expectations South China Morning Post",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "LOW",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "CHINA"
+        ],
+        "region": "China",
+        "regions": [
+          "China"
+        ],
+        "summary": "CK Asset’s US$408 million bid for Hong Kong Sha Tin site meets expectations South China Morning Post",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 14,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "07e2dd94e0f34317a58e310c9b47c04b6dc0d662ce4ad2cd39e1a0de5c72dd44",
+      "titleSourceHash": "dfcb56ebcfeeeceefeb0b57e6c737d264869a3549c15523711a7b1856a238a68",
+      "eventId": "b0d94220b7803d13d87f76182542d440fe8231f100b598c6ef55cb1017cde571",
+      "title": "Selkirk Copper Mines Inc.: Selkirk Copper Intersects High-Grade Copper-Gold-Silver Mineralization Across Four Key Resource Areas",
+      "normalizedTitle": "selkirk copper mines inc selkirk copper intersects high-grade copper-gold-silver mineralization across four key resource areas",
+      "description": "Selkirk Copper Mines Inc.: Selkirk Copper Intersects High-Grade Copper-Gold-Silver Mineralization Across Four Key Resource Areas FinanzNachrichten.de",
+      "source": "FinanzNachrichten.de",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T12:02:00.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQeFdHZWV2dDRreHplRHNCWjljbjNTeG0xdkxhRE1DcVpIZE5sR0Jjb0dJNWxXS09WenlPcW1EeVhSODBlUDBtbVZWU3RtRHhPVWZVMWxoQUZkUUI1VFNFdlVXOFd2LUpqbWpWTzNzNDQwTENDRlYzLU1oaFF6SjhNQm9Ma1JFY2FCNkxxNG1UNS1SdUlaSjc0YjA1VUoteVlLUUlMcDhLOHpWa1pvazc0Z1QxMDlIbng0RGp0NUNReHR0c2dobldweFB2SWlGR0R4V3otd1RJQlJjZWVlT1Fvb0s2V1R0OVNiNkZJY3VMSVJlQ1RiVGlnY3J4b1pBejFIVmFhencxMTNydkUxOTVGblN2TVphNXRMRjhGNHJ6Q0k5QQ?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 7,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 7,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "LOW",
+      "categories": [
+        "MINE"
+      ],
+      "primaryCategory": "Mine",
+      "titleKo": "Selkirk Copper Mines Inc.: Selkirk Copper Intersects High-Grade Copper-Gold-Silver Mineralization Across Four Key Resource Areas",
+      "summaryKo": "Selkirk Copper Mines Inc.: Selkirk Copper Intersects High-Grade Copper-Gold-Silver Mineralization Across Four Key Resource Areas FinanzNachrichten.de",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "LOW",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Selkirk Copper Mines Inc.: Selkirk Copper Intersects High-Grade Copper-Gold-Silver Mineralization Across Four Key Resource Areas FinanzNachrichten.de",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "LOW",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Selkirk Copper Mines Inc.: Selkirk Copper Intersects High-Grade Copper-Gold-Silver Mineralization Across Four Key Resource Areas FinanzNachrichten.de",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 13,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "68ca520f0d14b5a8868dd331d55db3af8bb9ec2febbac353b105d19423419e7f",
+      "titleSourceHash": "10527e147ccd4f6fd5c5bd82ea9be7ab38c3caea7eb05b7b85487e443ff6d893",
+      "eventId": "98aef1449f533649fce3aa9b899b3908a63deda3e907e222dac07429c9425aa2",
+      "title": "Copper Climbed After Chile Shut A Key Mine",
+      "normalizedTitle": "copper climbed after chile shut a key mine",
+      "description": "Copper Climbed After Chile Shut A Key Mine Finimize",
+      "source": "Finimize",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T11:10:27.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KaE00M1FOa0tkM2R5R0laNTRTSWx5QU43dDZrRzVmRGxLeFNaZUhWekRveGV3MUlGRGtuT3FadGVsMV9rQWcxTDhoWVJGMDdrQnRqY3RlbVMtNlpXQnlJMkIzSGdEckRXa0JHSGdDcEwwTVk2dVBIUXpPRQ?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 10,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [
+        "Chile"
+      ],
+      "matchedMarketTerms": [
+        "mine"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 10,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [
+            "Chile"
+          ],
+          "matchedMarketTerms": [
+            "mine"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "MINE"
+      ],
+      "primaryCategory": "Mine",
+      "titleKo": "Copper Climbed After Chile Shut A Key Mine",
+      "summaryKo": "Copper Climbed After Chile Shut A Key Mine Finimize",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [
+        "Chile"
+      ],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Copper Climbed After Chile Shut A Key Mine Finimize",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Copper Climbed After Chile Shut A Key Mine Finimize",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 31,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "494130b9cee6e690d2fb8272d9f3ef086158522dda31a59f474e7085529b984f",
+      "titleSourceHash": "1d8a86ac0846286a50b5c2193676f8935adc1d2f2df2b95a5b97d2b531914321",
+      "eventId": "4f19e855e0098855fa1c58dda9ef0f7d06756b3a46890b354a92a3ededb592e1",
+      "title": "Copper drifts higher on suspension of Chilean mine and weaker dollar",
+      "normalizedTitle": "copper drifts higher on suspension of chile mine and weaker dollar",
+      "description": "Copper drifts higher on suspension of Chilean mine and weaker dollar TradingView",
+      "source": "TradingView",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T10:56:31.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcG42YWNMSkE4QkxmRENraWVPRkRlcDRHT0xiRHBLUEFqQ203RWZ3Q2RBWGFCcXFyd2VhTzFPblJlLU5wOGh2TERMTEZXV00xNWtRRkdMT1MxaUp0dGhRcGI4MFRxemZRSWhmT2NZNkZkVVpxakVWUVlTaDByN05lNHJ6Z3ZLTTMwYXliLUM1TzNxWkFVZWlmUFJQUU82ZnZlLU9TNDBvMWpZMXhCM3U5RG42OTdGRnRad09kdVAwUEhLVzhONmV0enV2eWFMNFluX0tnWQ?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "mine"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "mine"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "MINE",
+        "FX"
+      ],
+      "primaryCategory": "Mine",
+      "titleKo": "Copper drifts higher on suspension of Chilean mine and weaker dollar",
+      "summaryKo": "Copper drifts higher on suspension of Chilean mine and weaker dollar TradingView",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE",
+          "FX"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper drifts higher on suspension of Chilean mine and weaker dollar TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE",
+          "FX"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper drifts higher on suspension of Chilean mine and weaker dollar TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 30,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "5202f37a97002f1e964126c64cbdb65e3e984eea6a4b8d4f79ca55896272276b",
+      "titleSourceHash": "65cb01b6e3b559daf6a70fbcff7ab7dd9d4d7734bb48af75ebeb4ebf6bc48e8d",
+      "eventId": "414c2f9976c09fbcd492dd77ea3b7e6f000c02d9c8f4e4bec31f3dc1c17679dd",
+      "title": "Copper Fox Metals Inc (HPU.HM) Stock Price, News, Quote & History",
+      "normalizedTitle": "copper fox metals inc hpu hm stock price news quote & history",
+      "description": "Copper Fox Metals Inc (HPU.HM) Stock Price, News, Quote & History Yahoo! Finance Canada",
+      "source": "Yahoo! Finance Canada",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T10:21:01.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xZlI0MTNRRjh2czhHZ1Nzemhqc080V0N4YTlvVXo1U1dRQS1BVWtFVWY0dm90UUdZanVHVmVMdmxDeFhOakR6MGhJdlhSWld1THk3Qg?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "price"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "price"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "PRICE"
+      ],
+      "primaryCategory": "General",
+      "titleKo": "Copper Fox Metals Inc (HPU.HM) Stock Price, News, Quote & History",
+      "summaryKo": "Copper Fox Metals Inc (HPU.HM) Stock Price, News, Quote & History Yahoo! Finance Canada",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "SHORT_TERM",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "PRICE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper Fox Metals Inc (HPU.HM) Stock Price, News, Quote & History Yahoo! Finance Canada",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "PRICE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper Fox Metals Inc (HPU.HM) Stock Price, News, Quote & History Yahoo! Finance Canada",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 30,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "28405d6e67b74e24e1b195c7eae8ed05fcd11e9148bcfe75a1a831987b2a8de4",
+      "titleSourceHash": "125aeb1f17955dba02621c593c3912283749ae2abc3c30955e493340d2dc2931",
+      "eventId": "2ffb0134773ca9e741e7f8a1e55d1c69c321819880d538d9527cfa51a6e3b36a",
+      "title": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
+      "normalizedTitle": "anglo american shuts chile copper mine as pollution crisis deepens",
+      "description": "Anglo American shuts Chilean copper mine as pollution crisis deepens Financial Times",
+      "source": "Financial Times",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T09:23:21.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalFoTVBXSVhpc0ZQRkdkZUpsMWNNSFhvMzR0NnBNaWpieVNETE1qX0pqRlU2M0pGNHpfZkQtNEplWVl6WWVIbnhVU2c1WEN1T3hIQkJFcE9YWWtjTE9KT1FGWkc3SVRwTS1mTWo5cXp1Y2RDTkJtOHRrSG5VdXM4emwtQXc?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 15,
+      "matchedKeywords": [
+        "copper",
+        "copper mine"
+      ],
+      "matchedCompanies": [
+        "Anglo American"
+      ],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "mine"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 15,
+          "matchedKeywords": [
+            "copper",
+            "copper mine"
+          ],
+          "matchedCompanies": [
+            "Anglo American"
+          ],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "mine"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "MINE"
+      ],
+      "primaryCategory": "Mine",
+      "titleKo": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
+      "summaryKo": "Anglo American shuts Chilean copper mine as pollution crisis deepens Financial Times",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [
+        "Anglo American"
+      ],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Anglo American shuts Chilean copper mine as pollution crisis deepens Financial Times",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Anglo American shuts Chilean copper mine as pollution crisis deepens Financial Times",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 36,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "b18f1ad006a442903ee48d5b16e11b7bb97fbc9073caaf7b0e78181bd09209d5",
+      "titleSourceHash": "c07b5006187836731484c06ee51fb8967e9e1ca7bd30038bb643a06a9daaba61",
+      "eventId": "24ded2280cabadddc0523ee8e06e6885ab781a8bafdd12ff7ca8e48778073f37",
+      "title": "As US weighs military action against China’s ally Cuba, it receives 12,000 tonnes of copper from Beijing’s African mining stronghold",
+      "normalizedTitle": "as us weighs military action against china s ally cuba it receives 12 000 tonnes of copper from beijing s african mining stronghold",
+      "description": "As US weighs military action against China’s ally Cuba, it receives 12,000 tonnes of copper from Beijing’s African mining stronghold Business Insider Africa",
+      "source": "Business Insider Africa",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T09:19:52.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPODQydlFHY19neHJQdTE1R0dFSUIxQTNpZVFZMjBYa1N2Smh1LUVZWjNmRDd4TDZhVndzRWJkSVJQc2pfOFBYRG5iRFRXUmVqTTRzaThGYVFNRWpZSmVRSkhsVVFFYTFXQ2habmxfNkpZQnBJYW5EenY1MFQwVlo0RkRGQzYzTHUwV3FxWkl6amh3MDhId0JxSjhhc1Rqc016cFdtSEZkSWEzUF9OcVRMYmZyamhheXg5QVhGUUl6eHA3WjdNNTdYNVZyNlQtWGtEU0ZVZA?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 10,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [
+        "China"
+      ],
+      "matchedMarketTerms": [
+        "mining"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 10,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [
+            "China"
+          ],
+          "matchedMarketTerms": [
+            "mining"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "MINE",
+        "CHINA"
+      ],
+      "primaryCategory": "Mine",
+      "titleKo": "As US weighs military action against China’s ally Cuba, it receives 12,000 tonnes of copper from Beijing’s African mining stronghold",
+      "summaryKo": "As US weighs military action against China’s ally Cuba, it receives 12,000 tonnes of copper from Beijing’s African mining stronghold Business Insider Africa",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [
+        "China"
+      ],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE",
+          "CHINA"
+        ],
+        "region": "China",
+        "regions": [
+          "China"
+        ],
+        "summary": "As US weighs military action against China’s ally Cuba, it receives 12,000 tonnes of copper from Beijing’s African mining stronghold Business Insider Africa",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE",
+          "CHINA"
+        ],
+        "region": "China",
+        "regions": [
+          "China"
+        ],
+        "summary": "As US weighs military action against China’s ally Cuba, it receives 12,000 tonnes of copper from Beijing’s African mining stronghold Business Insider Africa",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 31,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "2dfbe29919045f51536fcfe57da933408382a299266bdcd78321a26d1fad7ac9",
+      "titleSourceHash": "67688470b19928f6cadbaf7f0549947cf7ea0b6a68f893affbb3a17facf97985",
+      "eventId": "c1032f8c1c30e4e48bbd57fb3cce6b85ae434e7477f5e198264caf46e9b8eb68",
+      "title": "베트남 조국전선 주석 부이 티 민 호아이는 중국 전국인민정치협상회의 주석 왕 후닝과 회담을 가졌다.",
+      "normalizedTitle": "베트남 조국전선 주석 부이 티 민 호아이는 중국 전국인민정치협상회의 주석 왕 후닝과 회담을 가졌다",
+      "description": "베트남 조국전선 주석 부이 티 민 호아이는 중국 전국인민정치협상회의 주석 왕 후닝과 회담을 가졌다. Vietnam.vn",
+      "source": "Vietnam.vn",
+      "feedSource": "Google News Metals KO",
+      "publishedAt": "2026-12-21T08:58:22.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNlU4eXhrbUU1cTEwTlZaZDIzMW43bzNHc1pRMFEyY29KU3dqYlViOC05VGhka0ZPNVVnRGtONjhOQ2tlTmZiQXVRcWx5SDQwaTF0MGtiWDBSZzFIRXhuQkZWR0J6ZVc5WEloZjEwaWhsWmNZcmdMT3FyeDJKdmk2Rnl1LXpBSmNPaDF6S2EwN3Y1ejZidW5QNktDZWVpemNQUVVPR29SUjVVYmkyc2hxMnpHeF96UjBCRVRIMUhIb2I0Nkx0VEZaMQ?oc=5",
+      "language": "ko",
+      "commodity": "TIN",
+      "relevanceScore": 6,
+      "matchedKeywords": [
+        "주석"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "TIN",
+          "score": 6,
+          "matchedKeywords": [
+            "주석"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "LOW",
+      "categories": [
+        "CHINA"
+      ],
+      "primaryCategory": "General",
+      "titleKo": "베트남 조국전선 주석 부이 티 민 호아이는 중국 전국인민정치협상회의 주석 왕 후닝과 회담을 가졌다.",
+      "summaryKo": "베트남 조국전선 주석 부이 티 민 호아이는 중국 전국인민정치협상회의 주석 왕 후닝과 회담을 가졌다. Vietnam.vn",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "LOW",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "CHINA"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "베트남 조국전선 주석 부이 티 민 호아이는 중국 전국인민정치협상회의 주석 왕 후닝과 회담을 가졌다. Vietnam.vn",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "LOW",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "CHINA"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "베트남 조국전선 주석 부이 티 민 호아이는 중국 전국인민정치협상회의 주석 왕 후닝과 회담을 가졌다. Vietnam.vn",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 12,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "b88d09694e8c855493cbcd9a5b57cbc2f191c18d68d0ecac5cd2b4da86a1c48e",
+      "titleSourceHash": "70522b325f2b8f734d93adcb8b24acfd476c61dde8890b5576c153954d35499d",
+      "eventId": "d0a89cdfd16fc6a8c5e7ed3c8c35d5824d0435455c3f41b322aa2ef9334520a3",
+      "title": "LME aluminium may fall into $2,264-$2,463 range in Q1",
+      "normalizedTitle": "lme aluminum may fall into $2 264-$2 463 range in q1",
+      "description": "LME aluminium may fall into $2,264-$2,463 range in Q1 TradingView",
+      "source": "TradingView",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T08:55:01.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMnNpZEdYb09HYUpJZlhpLU1FSTBfTHd1RXJFMkVBTGYtMnFYWUZaMjVaMkhFaVY1MFAzN05vb2FSMUN3TWpyd0VlbWt2Q215UlZJdmFDU2ZZVjNEUXhNY0U1YlhfbmtoM1U3YkhYZ1dWZXNfdTdKWmlEZTBndlludjJWREFadHp6ZnRUYjUzckJyaUJLallfSnRpbGhPREZqem9ueWdlSm9ZMWV3cG5KQ2ljRDB1eWZIenFIWlNn?oc=5",
+      "language": "en",
+      "commodity": "ALUMINUM",
+      "relevanceScore": 11,
+      "matchedKeywords": [
+        "aluminium",
+        "LME aluminium"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "ALUMINUM",
+          "score": 11,
+          "matchedKeywords": [
+            "aluminium",
+            "LME aluminium"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "COMPANY"
+      ],
+      "primaryCategory": "General",
+      "titleKo": "LME aluminium may fall into $2,264-$2,463 range in Q1",
+      "summaryKo": "LME aluminium may fall into $2,264-$2,463 range in Q1 TradingView",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "LME aluminium may fall into $2,264-$2,463 range in Q1 TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "LME aluminium may fall into $2,264-$2,463 range in Q1 TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 32,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
     {
       "id": "0f36d873b0f36457da967d5b30f7a166ccfcd4b19d27b481a983b3b0c8dd8ea6",
       "titleSourceHash": "31bc868ce9f7bf8c0bd328f09b72f8ebe39967688406a595996ae8654aceb076",
@@ -415,7 +3480,7 @@
       "source": "Evertiq",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-21T08:15:00.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaVlFTUZVRzNmTFAyQno1WWdyTU9SRG9FWUN2Q2RvWFczNlVkbl8xblBoTGNub1ZKR0FnX0Q1em04RHI0S1dKZllUenZOemJRQ1RSMjFMYmszZ2hhZFZhRl9tMlppeEszNWtPRGk3MGhHYmFjMHNGMW1EaXB0Q3EwQm9GSlNBaUpCWEw2Qlp6U2xtYzY0bjd1aVNEYlNGN3lPcEpKUg?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -519,9 +3584,9 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 35,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear",
+      "priority": 31,
+      "codexStatus": null,
+      "codexReviewReason": null,
       "sent": false,
       "sentAt": null
     },
@@ -771,7 +3836,7 @@
       "source": "FXEmpire",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-21T07:39:33.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWlBIR0NsTlVuUFdrQkozNmc3TktJS1JqZ01FMmoxY3FVNkxHcERPU3hUU2FwNmlRLVlDTmxtSklZTnZWNFlWUUNZV056NnpSNXl0dlRPWjV2QTZTRU5QLWR4RzNKdEQyM2lDV3JOMEdCamxmbE5QbEpudUpxdjgzczZBZ3FyRE1qak9yRVlEd19vdU55Q1NnRUVDSXRLRG5NSkp5cGxYczFVY0pmUHdjd3NwVmt6UQ?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -869,7 +3934,7 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 38,
+      "priority": 34,
       "codexStatus": "PENDING",
       "codexReviewReason": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
       "sent": false,
@@ -885,7 +3950,7 @@
       "source": "TradingView",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-21T07:33:00.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX19JV19kWEFRWDFJeW01VXcxN3puZkNlX1BCTzlfaFFObEo5Vk44dWFqTl82bmYyM1AyM182UWQxWlRIYlUwejZPOUVSLXVMclZyMnl5N2hqc0NlbUphcG1LNTM2N09GdmRiNVY5S1FSLVloRVZjWE80VUl6NTMwSG1VdU5WaXN1alEyc19GdEJsWVZCSlphUENSQlFnYnZxU0t6S2dkYnRXTWtzeDBTdUI2eHZFSHEzUWFkaTJGVTRTLXZlcl9IUXNzVXZUXy1O?oc=5",
       "language": "en",
       "commodity": "TIN",
@@ -981,9 +4046,9 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 34,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear",
+      "priority": 30,
+      "codexStatus": null,
+      "codexReviewReason": null,
       "sent": false,
       "sentAt": null
     },
@@ -997,7 +4062,7 @@
       "source": "Vietnam.vn",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-21T07:12:09.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmtDVW9KN3RtQ01UWW1zb0kxaXFib2RweFhaTnM3OU0zczN6c3lvOF9IMi1Xb3pOX0wwQjF2Q240cXZIcWo5Zm42TnVnTU9GT1VkcXUteEl1TV9fZjBORlVZSVJtdmoxRHJ3bHRZSzFIZmtDN09jRm94WUVIQlJhdEVvLVpXT2s4UUdaSWwtNzVReGpobWFFczQyT3RHN1RoSGo1V3ZXcWVJc1FudDJRQ1Jqa05RTFU?oc=5",
       "language": "ko",
       "commodity": "TIN",
@@ -1084,7 +4149,219 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 16,
+      "priority": 12,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "0288dfda1814f85e46b64fa5b66389a17d52d9c526c883ae27b80a474f5ff63b",
+      "titleSourceHash": "42667046f2f01ab396cadc7af22d1cefba67f357252a98b0d313984475efb4c0",
+      "eventId": "23955d103044153a468f9a40b21f700e03eb9185f6346d7ce235a4a6890249c5",
+      "title": "Copper Kings hockey earns win, tie against downstate teams",
+      "normalizedTitle": "copper kings hockey earns win tie against downstate teams",
+      "description": "Copper Kings hockey earns win, tie against downstate teams The Mining Gazette",
+      "source": "The Mining Gazette",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T06:53:13.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmFrOGVUc0VCQTZ4VU9taUhHcW13c2VMdDVSdjFZbmd2SzM1MlYyMFJ1dGhOYU52NTIyYmo0SzRoRnhvV1FqVmprNld2QkRuR3lsNHlkSkx0NXpiR205Xy10WnZ1RlJwLW11Y3RpWVJ6Rkh3NDZxQVplZmhRUE45V3BuY2pwdVpSTlBON1lobUtob0RjWERRWUU2SFhuV0pRa2x5NjJHWXFwWTNGR3M2SVc4NGhMcms?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "mining"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "mining"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "MINE"
+      ],
+      "primaryCategory": "Mine",
+      "titleKo": "Copper Kings hockey earns win, tie against downstate teams",
+      "summaryKo": "Copper Kings hockey earns win, tie against downstate teams The Mining Gazette",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper Kings hockey earns win, tie against downstate teams The Mining Gazette",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper Kings hockey earns win, tie against downstate teams The Mining Gazette",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 30,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "11ed1e787696d83649e082f1a13d4653dd84bbdeccbe491e2b16fb55c6b301da",
+      "titleSourceHash": "701c1188d71fe38f10f1d8007f4d5e822bd460c92c7269c08a4e0da0b0670d61",
+      "eventId": "a6da9417d8c847d777d2afb2a9d630630156f4d449053d6149d19c65dc6b7be0",
+      "title": "LME aluminium may test resistance at $2,750 this week",
+      "normalizedTitle": "lme aluminum may test resistance at $2 750 this week",
+      "description": "LME aluminium may test resistance at $2,750 this week TradingView",
+      "source": "TradingView",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T06:32:00.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORWhoeUFZazJkaHktNFhPNkllTzZfSEM5SFQtQ01oajF4dERvYUdEWmFTcFIyUkt4R1pzMVM2bVMwZXNMQXFCdXJZMXZtbDk0d0xOeldOZk1TaDNmSGxrNk9NdWNqdTBJcUdMQllxNDl1M0NKc2RWLS1IMkIwNUtxZlJ0N0x0TlFHZnNZZW9oVm9BZE9rVWtjaFFZUFp3OTRnRXFLcUhFenRJODhCalNnOTczdFltQUJ5TzB2MnVQVQ?oc=5",
+      "language": "en",
+      "commodity": "ALUMINUM",
+      "relevanceScore": 11,
+      "matchedKeywords": [
+        "aluminium",
+        "LME aluminium"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "ALUMINUM",
+          "score": 11,
+          "matchedKeywords": [
+            "aluminium",
+            "LME aluminium"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "COMPANY"
+      ],
+      "primaryCategory": "General",
+      "titleKo": "LME aluminium may test resistance at $2,750 this week",
+      "summaryKo": "LME aluminium may test resistance at $2,750 this week TradingView",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "LME aluminium may test resistance at $2,750 this week TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "LME aluminium may test resistance at $2,750 this week TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 32,
       "codexStatus": null,
       "codexReviewReason": null,
       "sent": false,
@@ -1100,7 +4377,7 @@
       "source": "동아일보",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-21T06:19:00.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhT2h0VDZxY3Fwel9xTjBnMndBRkN3LUhDTlBsd2tma2tKNFJmaGNRLTFrNGdFb0F3MTJtY1hDMVQyVFJFOF9jWlhmNm8xZE1kNzdTSm9qR1pCNDFwX0dXTy1ud1htWmZiTkk5MGFNNlF2ODVPLXfSAWZBVV95cUxNX3MwTF9mYXFtRFdUY3NJMGtGekxQMlFWYm0yZWJUT2FVWGxBbEtRM1JlNGR6dnJTY2NyVENfNEpvSnJTSDBEelFzQjZhYmdxNDFUUE1oU3VtUVdzWEZaMnBtUE5YTVE?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -1191,9 +4468,9 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 34,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear",
+      "priority": 30,
+      "codexStatus": null,
+      "codexReviewReason": null,
       "sent": false,
       "sentAt": null
     },
@@ -1207,7 +4484,7 @@
       "source": "뷰어스",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-21T06:13:05.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Hei1UN2djQzg0T1h5cFVhSXdxX3Nma3RjZWNPVFRobll1Zk5iVElwRVFWX21seFpQeW9GME9NeE1weVBCdGl0SVRzYm9rRHJGR0dCMGxSNXk?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -1298,9 +4575,9 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 34,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear",
+      "priority": 30,
+      "codexStatus": null,
+      "codexReviewReason": null,
       "sent": false,
       "sentAt": null
     },
@@ -1423,7 +4700,7 @@
       "source": "파이낸셜포스트",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-21T05:50:48.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uZmxHQ2lFZnZ1bTExWFo4RGtzNU5SSWlaSVEyNlFTczJIT0g0SjQ4OC1RTlZYX0FzS0NhLW1keWx0ZDJOQjlSQlBNQW51a3h0d0FlVk4tSlhDWmhqT1pGb1dMUmdrUTkxNEN3X3FJV1dzSWRk?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -1517,9 +4794,9 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 34,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear",
+      "priority": 30,
+      "codexStatus": null,
+      "codexReviewReason": null,
       "sent": false,
       "sentAt": null
     },
@@ -1640,7 +4917,7 @@
       "source": "TradingView",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-21T05:00:00.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWnNNQ2kwZl92WDhFd3hIWUk1c0lOSTRyQlJNdHlGQTZHbHNSbktfMFpwaXlnXzRDQ2ZZaDNHQ3Q1Qk9DWTVwQURFempiekNQbGdpTGJJOXRJZTVhZkNTSVFmRVo4YTdpQ0dnaFlmVDIwT2k5UU9QdzJFNVEzUkZsMnRpbDVpXzROS1Rvb2pxU1JUSXRQRlRWWkZ6anlaWXgwWnQ4X0tDTGtLUlBIQzUzYnA2NFpRajRvLU1wUnQ4NWR3THRpOVJGT2dVckpOdjJSOHNFc1ZSeERLVVU?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -1733,9 +5010,114 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 34,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear",
+      "priority": 30,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "a1af86208305322fccf8e43f0c2b132d665c953d5d97e95ab298da81b382a34c",
+      "titleSourceHash": "ddf3f64c022e73a5f261bebeae1bcf47959d94ca7b12fd09255d5698f5fd9c1f",
+      "eventId": "13ec2d08522c7f776a7ed3c0cadc9dc095adb0a40311eb0c54fe557296284fe7",
+      "title": "LME copper may rise into $12,369-$12,563 range",
+      "normalizedTitle": "lme copper may rise into $12 369-$12 563 range",
+      "description": "LME copper may rise into $12,369-$12,563 range TradingView",
+      "source": "TradingView",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-21T04:36:00.000Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYW1fd0Z4QzQyeWNmNWxYel96TUdNMkVheXE5OVRmZDRCNU51Z0t3T1VzMzVLeVI4M0tlU0hQdEVUTlYwajI5eDg5Mm1OV3htNS1hYzdKXzY1bHc3aDFSTmZjYUhtM2R1bkxaT2ROcDdfcC1jeTZOMVZBR0FMOXN3aWZGQkZFNEdENFpfWkp1bWNQTjB5WHRjWVEwVFNVeDEyTnhySUNCeGxwbFVCR0xZY2xCUW8?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 11,
+      "matchedKeywords": [
+        "copper",
+        "LME copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 11,
+          "matchedKeywords": [
+            "copper",
+            "LME copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "COMPANY"
+      ],
+      "primaryCategory": "General",
+      "titleKo": "LME copper may rise into $12,369-$12,563 range",
+      "summaryKo": "LME copper may rise into $12,369-$12,563 range TradingView",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "LME copper may rise into $12,369-$12,563 range TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "LME copper may rise into $12,369-$12,563 range TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 32,
+      "codexStatus": null,
+      "codexReviewReason": null,
       "sent": false,
       "sentAt": null
     },
@@ -1856,7 +5238,7 @@
       "source": "Vietnam.vn",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-21T03:31:07.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclAzcTVnOEh4SElOX0VYU3BjWWxqYXRiaXRtUEJfMzkwd1IxdFVRU3MyNjkwQ0lBLUcxOGRkLWhvcTlVOVV3b1RIOUFUcWhPYWxnb0JhRjRkeC1UcURLUldycVJVeDItWEhWbTl0d2t1d1FZZ0cyM1ZrVlBuMWd3dFk5Ui1Wa3JSS3pEYWV2OGc5Wl9tc3Q2TDFB?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -1950,9 +5332,9 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 34,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear",
+      "priority": 30,
+      "codexStatus": null,
+      "codexReviewReason": null,
       "sent": false,
       "sentAt": null
     },
@@ -1966,7 +5348,7 @@
       "source": "investingLive",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-21T03:30:09.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYVJCdDc1NmtpUDVfbkdBYlM0WTBMbU9SdHJTTjV3ck1rS2FMYzN4X0RKUlBlYWlHekIzbmNXYXJkZ29qWDZmcjRSVDd6QWZJMUY2WEJIWHlWbFRtYUVLYW5ERE51bDMzRlRjcUJxLVc4c0ZCczlWNkJVSm4xTGhUM0hmcVhWaHFWUTdvMERHemdXOHk5Q2NFSlU2SFR2QVZ0WHNPTkFKeDhkTGtfcXBZU2lDNA?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -2062,9 +5444,9 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 34,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear",
+      "priority": 30,
+      "codexStatus": null,
+      "codexReviewReason": null,
       "sent": false,
       "sentAt": null
     },
@@ -2078,7 +5460,7 @@
       "source": "TradingView",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-21T02:54:00.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hRU1RSVZoZzVaeDI4QkdTUFpxckt6a0ZUTUV5cDdaanNFb01HSFdIREF2R2U5c1BDenZQcEFDVk9TSXNJR2VFVGtOZGJBY1NKYVFNWWhMcUV1RHk4NHdERWNhXzRyUTRjSkNDU1YzT3ZBejVYNWZpRg?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -2427,7 +5809,7 @@
       "source": "24/7 Wall St.",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-21T02:05:00.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNWXZCbTZHWVdNNjVYX2UyT2k1OUZKYUtYNmtNbmUybWJObWlDbTc1NmF6clBlNEZ0bFdDampFakZJbzlrN3dnV1I2RWZ0Q0l0MHUwT0ZwZUxTOHg3dURwdGpWYjltUU5RanY4LVV4MGM3WWlab3RwRmxsZ3FIa1BtS2l0SWh6VE9oNlRxUDc1aF9FSjJQWnlqOFNuZk52LTFjSGdYenR3Rmg5OVJYN3R6b2QyckdVaElYNmtCYUhCLTNPSzBCOWtpcFBYb19rSDRNTVUwVm1IVmFHeXEtZ05EUmNyZUlkRmlFLVlUZjNId1pLQTJ5aVFISlRCbVVLeWhxVTRFUVJZU3ZEdDRFV1dwYXlKaWl2WW5zWkFBb3Nwa055U2JoTVdTaFZn?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -2762,7 +6144,7 @@
       "source": "뉴시스",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-21T01:23:49.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BbEJnUEVDSWQ1bmNZS21yTzIwT3ctaXRpeFFZR0xIRDNMeGxSZW9MNVNtdnJNb1JROS1xdjJqaUU3OW0zdEZzNlYzWXkyWlgtRWxIcnZHdmhqTVhXemZnUkJRbkQ0WEJmaTFrc1JSdjZwNWtyMzRMVdIBeEFVX3lxTE5BbEJnUEVDSWQ1bmNZS21yTzIwT3ctaXRpeFFZR0xIRDNMeGxSZW9MNVNtdnJNb1JROS1xdjJqaUU3OW0zdEZzNlYzWXkyWlgtRWxIcnZHdmhqTVhXemZnUkJRbkQ0WEJmaTFrc1JSdjZwNWtyMzRMVQ?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -3117,7 +6499,7 @@
       "source": "IDNFinancials",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-21T01:00:00.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRXRURkdjZ2ZENjYxMUt2QkhGOURtSU9hS2c0NDRTamhNZ3V3Y0UyOGtBRXlDTExuR2tMc2NmUUlEbXlfa1czSW9vNWR0bUpPYUlnYUdfRWVzbG5IWVlLNDNFZ0RzQngyeVg1LVJTX1k3RkVfOUJZeHBGNjFoX1ZLaGFtNFJPc1ZnT09lZW5nNHhZUjVLVDJSZHFYYmRKckF0UlpwQ2prdC13WktFMmx3MDU1SVRmcnpSNFZLc1hIQ1RnNXk3OGhGT2hTU1FZTDlZTEVrM0dNMUEyWG44QTJUTTQtRDBUYXgwc2tTT0lkdm95Ull2cW9VbEFTaS03MkRWcl9vWW0tcy05X1ox?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -3331,7 +6713,7 @@
       "source": "리드경제",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-21T00:20:00.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zVVUyS3hTQV9BX2p5VGM3TXFDd1J6b0traWRUUHZLa21OVFhNQXZUd2ZzdFppYmVlaHFXY1NOVEx2T3FTc2NxRXdhYjZPeTNMWGpfQXNnVTNlWE9GU0dPdE5CX2Vad3A2N2JYOHRUMkE?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -3545,7 +6927,7 @@
       "source": "더구루",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-20T23:33:18.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwaG5RblRrVFpScUkyQTJERHNVcjJQRWMxY05nN2tGM0FQRFBJWFhId3RZZjk4ckpUWGJJT3ZsWG5oOVZLd09qdFNqS3VFYlFBbUJqTTVxczY2SS1tNWc?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -3655,7 +7037,7 @@
       "source": "산업일보",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-20T22:43:07.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1JWWpGS0J4V3VDMndWa2FkdzlTdkNkenJIcDlWdFJUdGZvOG5aV1lyaEtXOHYtOGZWWU9FWkxwWm9oZl9q?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -4090,113 +7472,6 @@
       "codexReviewReason": "Rule direction is unclear",
       "sent": true,
       "sentAt": "2026-12-20T22:52:29.211Z"
-    },
-    {
-      "id": "0288dfda1814f85e46b64fa5b66389a17d52d9c526c883ae27b80a474f5ff63b",
-      "titleSourceHash": "42667046f2f01ab396cadc7af22d1cefba67f357252a98b0d313984475efb4c0",
-      "eventId": "23955d103044153a468f9a40b21f700e03eb9185f6346d7ce235a4a6890249c5",
-      "title": "Copper Kings hockey earns win, tie against downstate teams",
-      "normalizedTitle": "copper kings hockey earns win tie against downstate teams",
-      "description": "Copper Kings hockey earns win, tie against downstate teams The Mining Gazette",
-      "source": "The Mining Gazette",
-      "feedSource": "Google News Metals EN",
-      "publishedAt": "2026-12-20T20:31:42.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmFrOGVUc0VCQTZ4VU9taUhHcW13c2VMdDVSdjFZbmd2SzM1MlYyMFJ1dGhOYU52NTIyYmo0SzRoRnhvV1FqVmprNld2QkRuR3lsNHlkSkx0NXpiR205Xy10WnZ1RlJwLW11Y3RpWVJ6Rkh3NDZxQVplZmhRUE45V3BuY2pwdVpSTlBON1lobUtob0RjWERRWUU2SFhuV0pRa2x5NjJHWXFwWTNGR3M2SVc4NGhMcms?oc=5",
-      "language": "en",
-      "commodity": "COPPER",
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "copper"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "mining"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 9,
-          "matchedKeywords": [
-            "copper"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "mining"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "MINE"
-      ],
-      "primaryCategory": "Mine",
-      "titleKo": "Copper Kings hockey earns win, tie against downstate teams",
-      "summaryKo": "Copper Kings hockey earns win, tie against downstate teams The Mining Gazette",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Copper Kings hockey earns win, tie against downstate teams The Mining Gazette",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Copper Kings hockey earns win, tie against downstate teams The Mining Gazette",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 30,
-      "codexStatus": null,
-      "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
     },
     {
       "id": "c6ebd19ba2f61da6faae9e4ee93d55edb6c838f33131eb4f1f81982894480ae1",
@@ -25533,7 +28808,7 @@
       "source": "Georgia Laurie",
       "feedSource": "International Tin Association",
       "publishedAt": "2026-12-15T12:23:53.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
+      "fetchedAt": "2026-12-21T18:59:59.659Z",
       "url": "https://www.internationaltin.org/tin-could-help-turn-waste-heat-into-electricity",
       "language": "en",
       "commodity": "TIN",
@@ -29875,1114 +33150,6 @@
       "codexReviewReason": "Rule direction is unclear",
       "sent": false,
       "sentAt": null
-    },
-    {
-      "id": "20ddffdf5605d2ddde788332d5354df80aaf03153c61f959346ceb83feab3b3c",
-      "titleSourceHash": "7bd9a71077f0cc2d12dc4f8d2facb7cef2699cb930326d127c1b6fa445191a2e",
-      "eventId": "e3c1bb7ee81175b80b5278c9a8fc0e38fe1fd5f44badca85f284c7bbfdba6ff7",
-      "title": "Copper Price December 15 2026",
-      "normalizedTitle": "copper price december 15 2026",
-      "description": "Copper Price December 15 2026 Robinhood",
-      "source": "Robinhood",
-      "feedSource": "Google News Metals EN",
-      "publishedAt": "2026-12-14T18:54:05.000Z",
-      "fetchedAt": "2026-12-15T11:28:35.415Z",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUhOX1drRllfa1B5dkxCNVpKMEJrM1AxN3JUWXBFYnZ1UU1MYlVsN1JUamdDODJqNy15cmdkbXJ0bDJGTUthSklpUk1lR2tTaWN5cVNLNlJIQmFNcVZxTEdQZkl2Uml6XzlkX2FVNkhwWFRFRzd2S2RubTFHUFJMTkhSR0NJaTA1RGRTc0xndzRUS2tXOHNTQ01Rdm1yaEVxOUw1MzZ3?oc=5",
-      "language": "en",
-      "commodity": "COPPER",
-      "relevanceScore": 13,
-      "matchedKeywords": [
-        "copper",
-        "copper price"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "price"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 13,
-          "matchedKeywords": [
-            "copper",
-            "copper price"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "price"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "PRICE"
-      ],
-      "primaryCategory": "General",
-      "titleKo": "Copper Price December 15 2026",
-      "summaryKo": "Copper Price December 15 2026 Robinhood",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "SHORT_TERM",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Copper Price December 15 2026 Robinhood",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Copper Price December 15 2026 Robinhood",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 34,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear",
-      "sent": false,
-      "sentAt": null
-    },
-    {
-      "id": "554d658986ce302b827c8a3cb953ddbb62b40b8f830a9b564ba79ee5abf33835",
-      "titleSourceHash": "df6a55d81cc75cba8ea18d7357841fe04650ba7b99f8dc30f0fe209b47c9fd41",
-      "eventId": "6beb677257ccced7949e8ed832065ee5ffdc202d44bf915cc2fa4245c18dfa8b",
-      "title": "Rio Tinto bets $4 billion on copper growth in $12 billion shake-up",
-      "normalizedTitle": "rio tinto bets $4 billion on copper growth in $12 billion shake-up",
-      "description": "Rio Tinto bets $4 billion on copper growth in $12 billion shake-up Mining.com",
-      "source": "Mining.com",
-      "feedSource": "Google News Metals EN",
-      "publishedAt": "2026-12-14T18:33:57.000Z",
-      "fetchedAt": "2026-12-15T11:28:35.415Z",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcUNNZW0yQ3d0M0dVNXUyelZmZWxZcFBFcW9Ib182c1BwWDZqU29wNllnUkxlMUFJZnN4Y3FjSDNVWDZNUmtLQzJCcG10a1hFQnNSUjJfWUVMRHMwT2VhRlM4bHNvZlhOUEtTekJRSFluRVNwNlFwRkxKWnExRGVVLTB0VTYtV1ZTSjVCSEFneHJsQQ?oc=5",
-      "language": "en",
-      "commodity": "COPPER",
-      "relevanceScore": 11,
-      "matchedKeywords": [
-        "copper"
-      ],
-      "matchedCompanies": [
-        "Rio Tinto"
-      ],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "mining"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 11,
-          "matchedKeywords": [
-            "copper"
-          ],
-          "matchedCompanies": [
-            "Rio Tinto"
-          ],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "mining"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "MINE"
-      ],
-      "primaryCategory": "Mine",
-      "titleKo": "Rio Tinto bets $4 billion on copper growth in $12 billion shake-up",
-      "summaryKo": "Rio Tinto bets $4 billion on copper growth in $12 billion shake-up Mining.com",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [
-        "Rio Tinto"
-      ],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Rio Tinto bets $4 billion on copper growth in $12 billion shake-up Mining.com",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Rio Tinto bets $4 billion on copper growth in $12 billion shake-up Mining.com",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 32,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear",
-      "sent": false,
-      "sentAt": null
-    },
-    {
-      "id": "121b392eca00e52731340596d5f6e4bce83006b2dfdacaa1d8707c149fe9eb00",
-      "titleSourceHash": "e022f102a80f46cb8856714f2aac2abe51fdbb83536edd0687ff6cfddecb2389",
-      "eventId": "a7b75893b1ae4e68ae2ae67bcc96fc3a0a9daa2ec15c4b1aed422ddbab65fee5",
-      "title": "리오틴토, 16조 자본 확보 추진…구리 생산에 5조 추가 투자",
-      "normalizedTitle": "리오틴토 16조 자본 확보 추진 구리 생산에 5조 추가 투자",
-      "description": "리오틴토, 16조 자본 확보 추진…구리 생산에 5조 추가 투자 글로벌이코노믹",
-      "source": "글로벌이코노믹",
-      "feedSource": "Google News Metals KO",
-      "publishedAt": "2026-12-14T16:00:00.000Z",
-      "fetchedAt": "2026-12-15T11:28:35.415Z",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUWNJbGN3cTFLOGd4V1ZOcThraWVIdG83TkZzbmlEcWtNNTExZzF6UVhfQTdhM3hHRHFueVItd2lqQ1JwX2lvaEJnNFgyWFJkTzFyMGtYTnhKQWJCRUFMTlc3RGdabVlxa0VfNXdtS182TnB2bEctbGppOHNzbkdyRUdB?oc=5",
-      "language": "ko",
-      "commodity": "COPPER",
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "구리"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "생산"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 9,
-          "matchedKeywords": [
-            "구리"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "생산"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "PRODUCTION"
-      ],
-      "primaryCategory": "Production",
-      "titleKo": "리오틴토, 16조 자본 확보 추진…구리 생산에 5조 추가 투자",
-      "summaryKo": "리오틴토, 16조 자본 확보 추진…구리 생산에 5조 추가 투자 글로벌이코노믹",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Production",
-        "categories": [
-          "PRODUCTION"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "리오틴토, 16조 자본 확보 추진…구리 생산에 5조 추가 투자 글로벌이코노믹",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Production",
-        "categories": [
-          "PRODUCTION"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "리오틴토, 16조 자본 확보 추진…구리 생산에 5조 추가 투자 글로벌이코노믹",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 30,
-      "codexStatus": null,
-      "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
-    },
-    {
-      "id": "b0a0154082672ef464ebc89b8a9a99505c2a422a9012e2de5514a5694be715d4",
-      "titleSourceHash": "4081392579795c7f69a4bcca00db6cc0a24d3021db4e49f78e4c74e9ab440945",
-      "eventId": "8ed3b3c03da7c7503dd55d995a362fdb776c81a87fcc8e3a53a1a66b58090093",
-      "title": "웰스파고, 구리 강세론에 의문 제기…주요 광산업체 투자의견 하향",
-      "normalizedTitle": "웰스파고 구리 강세론에 의문 제기 주요 광산업체 투자의견 하향",
-      "description": "웰스파고, 구리 강세론에 의문 제기…주요 광산업체 투자의견 하향 Investing.com 한국어",
-      "source": "Investing.com 한국어",
-      "feedSource": "Google News Metals KO",
-      "publishedAt": "2026-12-14T15:32:00.000Z",
-      "fetchedAt": "2026-12-15T11:28:35.415Z",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vakVFdnJlRW9QZ0ZjTGpTbXRfVnduVHh3ZHg0QU9NTEdZRnJmZzg1ZkdkcmdIV3BSeUp0Qkd3MFd2bU9qY24weFpiY3N0bm9rb1ViMmxtV1ZGNjlZdGtldUxYelBsb0IweFN1a0Z4WFM?oc=5",
-      "language": "ko",
-      "commodity": "COPPER",
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "구리"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "광산"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 9,
-          "matchedKeywords": [
-            "구리"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "광산"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "MINE"
-      ],
-      "primaryCategory": "Mine",
-      "titleKo": "웰스파고, 구리 강세론에 의문 제기…주요 광산업체 투자의견 하향",
-      "summaryKo": "웰스파고, 구리 강세론에 의문 제기…주요 광산업체 투자의견 하향 Investing.com 한국어",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "웰스파고, 구리 강세론에 의문 제기…주요 광산업체 투자의견 하향 Investing.com 한국어",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "웰스파고, 구리 강세론에 의문 제기…주요 광산업체 투자의견 하향 Investing.com 한국어",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 30,
-      "codexStatus": null,
-      "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
-    },
-    {
-      "id": "dbeebf5fac228a06097572643a1a9595f1928b8072ca986c48f997bfb296a87b",
-      "titleSourceHash": "432857f7eb5e8afaa0407f1aec84f02ed716ec1d01d41eb749c0f6ae18ba9d38",
-      "eventId": "dbb4f0baadb2dab3b963ff81ef87acb68bb706efed9e893d16744195929664dc",
-      "title": "Novelis aluminium helps protect Venice’s waterways",
-      "normalizedTitle": "novelis aluminum helps protect venice s waterways",
-      "description": "Novelis aluminium helps protect Venice’s waterways Aluminium International Today",
-      "source": "Aluminium International Today",
-      "feedSource": "Google News Metals EN",
-      "publishedAt": "2026-12-14T14:01:06.000Z",
-      "fetchedAt": "2026-12-15T11:28:35.415Z",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUkFFSmtUS2ZXVVI4VXdxSnplSHVES3laWmE2a3ZUM1lDTXJuVGV2SnowY0JRVVVYVmpzVDlIdkdBcjh4dUdvOFB5dHdiN3Z6NHotSmcwNHJ4cXpLbmdLcTllUjVnclpsWkxqNXI2U3B2bmsybU9fSzZDSVhrd0lkcVl3TTFYTHI2?oc=5",
-      "language": "en",
-      "commodity": "ALUMINUM",
-      "relevanceScore": 5,
-      "matchedKeywords": [
-        "aluminium"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "ALUMINUM",
-          "score": 5,
-          "matchedKeywords": [
-            "aluminium"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "LOW",
-      "categories": [
-        "COMPANY"
-      ],
-      "primaryCategory": "General",
-      "titleKo": "Novelis aluminium helps protect Venice’s waterways",
-      "summaryKo": "Novelis aluminium helps protect Venice’s waterways Aluminium International Today",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "LOW",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "COMPANY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Novelis aluminium helps protect Venice’s waterways Aluminium International Today",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "LOW",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "COMPANY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Novelis aluminium helps protect Venice’s waterways Aluminium International Today",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 11,
-      "codexStatus": null,
-      "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
-    },
-    {
-      "id": "0440138d39cf70f721434358f56b44fcaea86a3acf09f466d20549839756bcc0",
-      "titleSourceHash": "d9dfbda28095fad479b21ab9ab62df8b318f3188ea3856609996d9eeab09317d",
-      "eventId": "47542d50bb173ab9f6a5f9cc83f250c37d3e58acbc08d1af2f2507164565900c",
-      "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
-      "normalizedTitle": "rio tinto bets $4 billion on copper growth despite ai jitters",
-      "description": "Rio Tinto bets $4 billion on copper growth despite AI jitters CNBC",
-      "source": "CNBC",
-      "feedSource": "Google News Metals EN",
-      "publishedAt": "2026-12-14T11:57:02.000Z",
-      "fetchedAt": "2026-12-16T05:14:38.726Z",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVDBJY3JkU3lodE02aExqaG5OeE16clRBZGFjcEVzamlYVDkybnlCZFFoaUgyazBkMWpwUUJSaTV4cWl1N3l4OHN2a3JVVUFIWkkzemF5cktiUzdHSjFHTzZyMmxuODBwSVoyRnJMREJDZE92YThURmMzdDlMZlV2UXl4OXFhV0RScktQTnV5ejI2UlYxdmtB0gGcAUFVX3lxTE9sNm1NTWxfT2l4X3dOcExPYXFFd3RaUnd1Z19ydHRMbHczZjlGQUh5R3JfbUUtUFloWi01ZDRsaVp5c1ZQWGh6R0lSaUN2NUh2eUtkV1lITm9pTlpiUnpyTDNCcVNQY3E5ZF9mU3kxdUpIMXItT2VMWGVCSHZfNjhvc1B3RlBnQjhjMXRjcldKS3ZuN0xQdVZzeG93cQ?oc=5",
-      "language": "en",
-      "commodity": "COPPER",
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "copper"
-      ],
-      "matchedCompanies": [
-        "Rio Tinto"
-      ],
-      "matchedRegions": [],
-      "matchedMarketTerms": [],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 9,
-          "matchedKeywords": [
-            "copper"
-          ],
-          "matchedCompanies": [
-            "Rio Tinto"
-          ],
-          "matchedRegions": [],
-          "matchedMarketTerms": [],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "COMPANY"
-      ],
-      "primaryCategory": "General",
-      "titleKo": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
-      "summaryKo": "Rio Tinto bets $4 billion on copper growth despite AI jitters CNBC",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [
-        "Rio Tinto"
-      ],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "COMPANY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Rio Tinto bets $4 billion on copper growth despite AI jitters CNBC",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "COMPANY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Rio Tinto bets $4 billion on copper growth despite AI jitters CNBC",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 26,
-      "codexStatus": null,
-      "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
-    },
-    {
-      "id": "80f08ec0a59a0d133e9d244fe2debe01cb490929f88211a6ac6665f9e19492c0",
-      "titleSourceHash": "ea2de8d82b1092d6d40837750f98154035ce28fcfa803f8230034e92822a4a21",
-      "eventId": "0e22992d4522aea490a82ffae6194c23dc65bdcf937463c220715e6914eb3b3e",
-      "title": "Wells Fargo, 알루미늄 전망에 Kaiser Aluminum 투자의견 상향",
-      "normalizedTitle": "wells fargo 알루미늄 전망에 kaiser aluminum 투자의견 상향",
-      "description": "Wells Fargo, 알루미늄 전망에 Kaiser Aluminum 투자의견 상향 Investing.com 한국어",
-      "source": "Investing.com 한국어",
-      "feedSource": "Google News Metals KO",
-      "publishedAt": "2026-12-14T11:27:00.000Z",
-      "fetchedAt": "2026-12-14T14:11:19.384Z",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jYXJVcnVKM245Y3dvYklHTGhJTldGZXVWYmYtMUxCRzAtbUVidnB0VnZZek5uZUFYRkZKQngydEN6ZzBGOVg1R2RMV1QtTXlmaWw5d0ZOZ1U0ZHhDZ2JIQVNDbDFJWTNXSGtRY0dZRDVoSDBU?oc=5",
-      "language": "ko",
-      "commodity": "ALUMINUM",
-      "relevanceScore": 11,
-      "matchedKeywords": [
-        "aluminum",
-        "알루미늄"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "ALUMINUM",
-          "score": 11,
-          "matchedKeywords": [
-            "aluminum",
-            "알루미늄"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "COMPANY"
-      ],
-      "primaryCategory": "General",
-      "titleKo": "Wells Fargo, 알루미늄 전망에 Kaiser Aluminum 투자의견 상향",
-      "summaryKo": "Wells Fargo, 알루미늄 전망에 Kaiser Aluminum 투자의견 상향 Investing.com 한국어",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "COMPANY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Wells Fargo, 알루미늄 전망에 Kaiser Aluminum 투자의견 상향 Investing.com 한국어",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "COMPANY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Wells Fargo, 알루미늄 전망에 Kaiser Aluminum 투자의견 상향 Investing.com 한국어",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 36,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear",
-      "sent": true,
-      "sentAt": "2026-12-14T14:11:19.384Z"
-    },
-    {
-      "id": "196461dc710278d8ad2888445f8aee869ee54500bffa071d209791386c61fde2",
-      "titleSourceHash": "31d1cbb516080ca1eb3c0322ddeed4b18ced953b1e755d09e070957365469032",
-      "eventId": "e9ed22bd55d2bc5fb432412e0e83628124720c0b4b1a2b540c0befae9b834a37",
-      "title": "Wells Fargo, 구리 공급 증가 전망에 Freeport-McMoRan 투자의견 하향",
-      "normalizedTitle": "wells fargo 구리 공급 증가 전망에 freeport-mcmoran 투자의견 하향",
-      "description": "Wells Fargo, 구리 공급 증가 전망에 Freeport-McMoRan 투자의견 하향 Investing.com 한국어",
-      "source": "Investing.com 한국어",
-      "feedSource": "Google News Metals KO",
-      "publishedAt": "2026-12-14T11:21:00.000Z",
-      "fetchedAt": "2026-12-14T14:11:19.384Z",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YQS1VYlVPNnpzeDJjeHpCTzVna2Nfb3A5SUl0M3BPeVlCOWM2TkhwUW5iMWpid3Q0SFFJeTRBV2NQTldYTjhUb0VZdUMtZzktRDV2UW1mdVNmdGVEaEg1X0RfOXV3allTa0FpenZaYTFsbjc5?oc=5",
-      "language": "ko",
-      "commodity": "COPPER",
-      "relevanceScore": 15,
-      "matchedKeywords": [
-        "구리",
-        "구리 공급"
-      ],
-      "matchedCompanies": [
-        "Freeport-McMoRan"
-      ],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "공급"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 15,
-          "matchedKeywords": [
-            "구리",
-            "구리 공급"
-          ],
-          "matchedCompanies": [
-            "Freeport-McMoRan"
-          ],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "공급"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "SUPPLY",
-        "LOGISTICS"
-      ],
-      "primaryCategory": "Supply",
-      "titleKo": "Wells Fargo, 구리 공급 증가 전망에 Freeport-McMoRan 투자의견 하향",
-      "summaryKo": "Wells Fargo, 구리 공급 증가 전망에 Freeport-McMoRan 투자의견 하향 Investing.com 한국어",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [
-        "Freeport-McMoRan"
-      ],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply",
-        "categories": [
-          "SUPPLY",
-          "LOGISTICS"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Wells Fargo, 구리 공급 증가 전망에 Freeport-McMoRan 투자의견 하향 Investing.com 한국어",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply",
-        "categories": [
-          "SUPPLY",
-          "LOGISTICS"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Wells Fargo, 구리 공급 증가 전망에 Freeport-McMoRan 투자의견 하향 Investing.com 한국어",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 40,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear",
-      "sent": true,
-      "sentAt": "2026-12-14T14:11:19.384Z"
-    },
-    {
-      "id": "ab51f37991c59ccee0a2bbd2a3dfa24f6ed2182d7c777b5691455f23510e1b3c",
-      "titleSourceHash": "1edf7c6c7bbde08425e42b7df2ca9eb3dd267661c0d5e26878f6778433d8987f",
-      "eventId": "bd65df66a2cbeaa5842266428fb56d678db0910008a30f24877df21d531965b9",
-      "title": "중국 구리 제련소, 제련수수료 마이너스 지속에 10% 감산 제안 - 뉴스 및 통계",
-      "normalizedTitle": "중국 구리 제련소 제련수수료 마이너스 지속에 10% 감산 제안 - 뉴스 및 통계",
-      "description": "중국 구리 제련소, 제련수수료 마이너스 지속에 10% 감산 제안 - 뉴스 및 통계 IndexBox",
-      "source": "IndexBox",
-      "feedSource": "Google News Metals KO",
-      "publishedAt": "2026-12-14T10:50:29.000Z",
-      "fetchedAt": "2026-12-14T14:11:19.384Z",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTZWd3ZOMllLRXBuZjZiYnVIaV9sdjFmR3FIYW10dGhTUGZxSnFTekdwVDdHbHU4NHRwVVduSHZRV2x2dUtTLVhoUnRPTDZyY05ES0FmRnhUR3ZIWTNVdFptRTk2NDM3R29lNVRLOVEyZXU4NUdnZG9sbHJFNTZkWTItMWFWNGlRZEFaV3pVTjhveE1uM0ZEX2pCeTVYdjVJWm5HM3dUd0VhSWRXOExJ?oc=5",
-      "language": "ko",
-      "commodity": "COPPER",
-      "relevanceScore": 13,
-      "matchedKeywords": [
-        "구리",
-        "제련수수료"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "제련"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 13,
-          "matchedKeywords": [
-            "구리",
-            "제련수수료"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "제련"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "SMELTER",
-        "CHINA"
-      ],
-      "primaryCategory": "Smelter",
-      "titleKo": "중국 구리 제련소, 제련수수료 마이너스 지속에 10% 감산 제안 - 뉴스 및 통계",
-      "summaryKo": "중국 구리 제련소, 제련수수료 마이너스 지속에 10% 감산 제안 - 뉴스 및 통계 IndexBox",
-      "marketImpact": "Bullish",
-      "impactReasonKo": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
-      "procurementImpact": "NEGATIVE",
-      "procurementReasonKo": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "MEDIUM",
-      "signals": [
-        "Supply Tightening",
-        "Supply Disruption",
-        "Price Increase Risk"
-      ],
-      "keyEvidence": [
-        "감산"
-      ],
-      "conflictingSignals": false,
-      "codexReviewEvent": true,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Bullish",
-        "procurementImpact": "NEGATIVE",
-        "category": "Smelter",
-        "categories": [
-          "SMELTER",
-          "CHINA"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "중국 구리 제련소, 제련수수료 마이너스 지속에 10% 감산 제안 - 뉴스 및 통계 IndexBox",
-        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
-        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
-        "keyEvidence": [
-          "감산"
-        ],
-        "confidence": "MEDIUM",
-        "timeHorizon": "UNCLEAR",
-        "signals": [
-          "Supply Tightening",
-          "Supply Disruption",
-          "Price Increase Risk"
-        ],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Bullish",
-        "procurementImpact": "NEGATIVE",
-        "category": "Smelter",
-        "categories": [
-          "SMELTER",
-          "CHINA"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "중국 구리 제련소, 제련수수료 마이너스 지속에 10% 감산 제안 - 뉴스 및 통계 IndexBox",
-        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
-        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
-        "keyEvidence": [
-          "감산"
-        ],
-        "confidence": "MEDIUM",
-        "timeHorizon": "UNCLEAR",
-        "signals": [
-          "Supply Tightening",
-          "Supply Disruption",
-          "Price Increase Risk"
-        ],
-        "urgent": false
-      },
-      "priority": 46,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "High-impact event requires evidence review",
-      "sent": true,
-      "sentAt": "2026-12-14T14:11:19.384Z"
-    },
-    {
-      "id": "e99a14df4636d74b1743e1fe6f73945a788b0b25f1c0fb67a2ea5f8d23dd3b27",
-      "titleSourceHash": "2aaf8b54771341274a1188b73a09c1d13d9ac72bc4e0ff87dcfd62688e6476d8",
-      "eventId": "849a9d7e31aaef7ab4e8f2f2f693b17ad5d68020ee6193a036c5584d62be6048",
-      "title": "캐나다 관세 완화 기대에 미국 알루미늄 비용 하락 - 뉴스 및 통계",
-      "normalizedTitle": "캐나다 관세 완화 기대에 미국 알루미늄 비용 하락 - 뉴스 및 통계",
-      "description": "캐나다 관세 완화 기대에 미국 알루미늄 비용 하락 - 뉴스 및 통계 IndexBox",
-      "source": "IndexBox",
-      "feedSource": "Google News Metals KO",
-      "publishedAt": "2026-12-14T10:00:56.000Z",
-      "fetchedAt": "2026-12-14T14:11:19.384Z",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbGdmSURQTjJ4Z041cDdtZTJOS3R2dVA4cDRjM01Eb3Q2emhwbWVEd09WajJDVmR1NmVHRmRodVFRdzhEQ0xlcDNXVVBmdXBpbV9RSUpSUE1KWGFsWTdOcHR1d0xNN1drZklrNmcyc05pN2N4NlRMNUJRb2hNa0s5R3l0WTY0MHc5NXktMWdmcWx3MUlOTThrdk5wUQ?oc=5",
-      "language": "ko",
-      "commodity": "ALUMINUM",
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "알루미늄"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "관세"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "ALUMINUM",
-          "score": 9,
-          "matchedKeywords": [
-            "알루미늄"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "관세"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "TARIFF"
-      ],
-      "primaryCategory": "Tariff",
-      "titleKo": "캐나다 관세 완화 기대에 미국 알루미늄 비용 하락 - 뉴스 및 통계",
-      "summaryKo": "캐나다 관세 완화 기대에 미국 알루미늄 비용 하락 - 뉴스 및 통계 IndexBox",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": true,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Tariff",
-        "categories": [
-          "TARIFF"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "캐나다 관세 완화 기대에 미국 알루미늄 비용 하락 - 뉴스 및 통계 IndexBox",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Tariff",
-        "categories": [
-          "TARIFF"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "캐나다 관세 완화 기대에 미국 알루미늄 비용 하락 - 뉴스 및 통계 IndexBox",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 34,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "sent": true,
-      "sentAt": "2026-12-14T14:11:19.384Z"
     }
   ]
 }
