@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:59:59.659Z",
+  "generatedAt": "2026-12-22T01:27:54.293Z",
   "items": [
     {
       "id": "cabc8b685af9a55757dec20f0623e0b9e7fdab9910ad51a57f3cdca23764a936",
@@ -1004,42 +1004,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-21T08:57:50.405Z",
       "updatedAt": "2026-12-21T08:57:50.405Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "5eb7a0fb21cf37bb0186e179b2d836bfea7550213ebc18800c82b5b9a75eb864",
-      "commodity": "ALUMINUM",
-      "subCommodity": null,
-      "title": "[글로벌 리스크 예측] 캐나다 알루미늄 50% 관세 유지 확률 35%…하루 새 14%p 하락",
-      "summary": "[글로벌 리스크 예측] 캐나다 알루미늄 50% 관세 유지 확률 35%…하루 새 14%p 하락 코인리더스",
-      "source": "코인리더스",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBhMllrWW9lcXdPbWJWblNjNDdlaE9ibjVITy1tX1pqc1VSb3lDNUV6ekdfYmVPLVZDMTZkU25sTnlvUlRnNUUtOEF3?oc=5",
-      "publishedAt": "2026-11-21T23:04:44.000Z",
-      "priority": 49,
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "ruleAnalysis": {
-        "importance": "HIGH",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Tariff",
-        "categories": [
-          "TARIFF"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "[글로벌 리스크 예측] 캐나다 알루미늄 50% 관세 유지 확률 35%…하루 새 14%p 하락 코인리더스",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-22T00:21:11.749Z",
-      "updatedAt": "2026-11-22T00:21:11.749Z",
       "analyzedAt": null
     },
     {
@@ -2683,6 +2647,49 @@
       "analyzedAt": null
     },
     {
+      "id": "0ba976bafecd1d12450354e074c76b03995cab95f198be2e621d4dd4b3672d72",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "AIC Mines Says Iris Drilling Extended Copper Strike",
+      "summary": "AIC Mines Says Iris Drilling Extended Copper Strike Finimize",
+      "source": "Finimize",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMXdEVERmV0EwVU82b0V6Qkl3ZGRlU2dQa3M0TEJBUWdJbTdfamtjNk94QVk1Tk5heWN2M25PRUJLWkstRzZpbmtyWHNVekphaUVUVTRTclI0N3JncnJwSEpuWndiTkR0YUg1WEROYlE2QWhkVFFWaUV2Y0JYMTRfTW1peU53V1U?oc=5",
+      "publishedAt": "2026-12-21T23:24:07.000Z",
+      "priority": 42,
+      "reasonForCodexReview": "Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Labor Disruption",
+        "categories": [
+          "MINE",
+          "STRIKE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "AIC Mines Says Iris Drilling Extended Copper Strike Finimize",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "strike"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk"
+        ],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-22T01:27:54.293Z",
+      "updatedAt": "2026-12-22T01:27:54.293Z",
+      "analyzedAt": null
+    },
+    {
       "id": "3d6f50be2a3a813984ef7fea74040a3375ccab8516632acfe9f87c54e179041d",
       "commodity": "ALUMINUM",
       "subCommodity": null,
@@ -3908,6 +3915,82 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-21T18:59:59.659Z",
       "updatedAt": "2026-12-21T18:59:59.659Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "17ff250cac63e26f1a7752ceed6236f17714a863922bb4be73284597c951fc85",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Anglo CEO Rushes To Chile This Week As Copper Mine Spill Crisis Deepens - Bloomberg News",
+      "summary": "Anglo CEO Rushes To Chile This Week As Copper Mine Spill Crisis Deepens - Bloomberg News TradingView",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ09XZTdSZzBtUHB4T1dGVEo4bXpXLTBJclVjN2N4UDNGV1ZRNlY2emlOV1BmSnpONG1Za3NTZkNnWEszZ3p2eG5EQ1NnWFp4NzQ0YXBMSTBKMlRmeEtKdFhBbVE2VDdUUm9TczF2dWc4LTdxZzkyeUhhRzFNNlpCMFVpdTRqenlLOW5EUFc3TGxKRU5rb2JGT25oVG43TDU0ZDg5STJhTEI5bnV2Ymo4aGZVeHg5dVhPcWNqSDczMHZ0UTg3ZGhSZUlfMHRoLXduNE1rZFRYYm02OFI0S2NVeVctckhHTXhkZ3VVdw?oc=5",
+      "publishedAt": "2026-12-21T20:00:35.000Z",
+      "priority": 39,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Anglo CEO Rushes To Chile This Week As Copper Mine Spill Crisis Deepens - Bloomberg News TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-22T01:27:54.293Z",
+      "updatedAt": "2026-12-22T01:27:54.293Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "862f32e914440cf09f8ec54c59f5657c812bd769686cf34b7afcdd555aca11c9",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Clashes erupt during protest over copper mine spill in Chile",
+      "summary": "Clashes erupt during protest over copper mine spill in Chile Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vc1pydnFheThvdWZJVXBmbDQ4ZFJzNmtJRDk3ZjBTS2NXT0UtVFJKeDh2WXQtdzRNbWFlY1k0SXVsZXNoY2drSERwR3NQeW9pWVJCZDVRWVNvT21xTHp4MmVUajJNMDNvZDB5ODZmZ0p1Z0tzU2ZZ?oc=5",
+      "publishedAt": "2026-12-21T19:44:17.000Z",
+      "priority": 39,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Clashes erupt during protest over copper mine spill in Chile Reuters",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-22T01:27:54.293Z",
+      "updatedAt": "2026-12-22T01:27:54.293Z",
       "analyzedAt": null
     },
     {
@@ -6347,6 +6430,43 @@
       "analyzedAt": null
     },
     {
+      "id": "706bf13ab807a0c7c950f7cad30efa85ca3595772333dcb6a1f223881b858d6d",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Why Shanghai’s Copper Premium Is Rising Despite a Global Supply Surplus",
+      "summary": "Why Shanghai’s Copper Premium Is Rising Despite a Global Supply Surplus Investing.com",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY2JTYjNwc1JiR2d0cmJ6dkpUc0RRZHpxZVRQMHBTS285bUV4Wl9NMG5PeU9lRHg3ZTkzbGY4dURDY05pQzVRem9pcV9FcU5yODlqNUJkZlN4cEgxLVdyZjdwckZjamlkS2J2S0t2ZEJtR2hNX19GTlh6Ykc3OHp1OXNLSHJQX2tUN05DdDE1ZnFpQVA4Wm1oT3U3elZZTklXdU1HVXBXY1hYakZ4S2t2YmVreEUwZw?oc=5",
+      "publishedAt": "2026-12-21T22:15:16.000Z",
+      "priority": 38,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply",
+        "categories": [
+          "PRICE",
+          "SUPPLY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Why Shanghai’s Copper Premium Is Rising Despite a Global Supply Surplus Investing.com",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-22T01:27:54.293Z",
+      "updatedAt": "2026-12-22T01:27:54.293Z",
+      "analyzedAt": null
+    },
+    {
       "id": "7132269689c5a4da10bf08c8d10a553061a7f6a4603fe7f00f1cf5c40b99fc40",
       "commodity": "ALUMINUM",
       "subCommodity": null,
@@ -8180,7 +8300,44 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-21T18:59:59.659Z",
-      "updatedAt": "2026-12-21T18:59:59.659Z",
+      "updatedAt": "2026-12-22T01:27:54.293Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "6b4b74bc58567c36a35d5629ab126f04b103f0899d36b6bb72ec0ef3ccdd9708",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "알루미늄 공급 불안 커지나…알루미늄 수요 확대에 소재주 관심",
+      "summary": "알루미늄 공급 불안 커지나…알루미늄 수요 확대에 소재주 관심 핀포인트뉴스",
+      "source": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZNTF2UTNrMjJ6UWNJYjh6emJqZndYZUlybGpJdkd3MUVOb0lIZ3lYTDVFd1NvY2FqZVhaLThsbTlreVRiYjlweFJoVTlBbkRTWDBWdEt0LXMtUXRMWWd0ajlxQ2w3bV9rVFhvOXNQNzhsR0HSAXdBVV95cUxNZUZ1Z3lqQWNLR2hRaHJjYnhkdm4xckRWQ1BlZGIxOE1ydjFHSHBKWGhueHBJbURPSDBUSFk1NUJZTEJ3elFHWTFMdTlnZkR2NlY5TExpU0tvWHdZeFlySTRQWFlMeV9tVUZlbm5VR096VEE5czlidw?oc=5",
+      "publishedAt": "2026-12-21T22:18:31.000Z",
+      "priority": 36,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Demand",
+        "categories": [
+          "SUPPLY",
+          "DEMAND"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "알루미늄 공급 불안 커지나…알루미늄 수요 확대에 소재주 관심 핀포인트뉴스",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-22T01:27:54.293Z",
+      "updatedAt": "2026-12-22T01:27:54.293Z",
       "analyzedAt": null
     },
     {
@@ -9312,45 +9469,6 @@
       "analyzedAt": null
     },
     {
-      "id": "1d7556fd0b514c1e957b3dcae02df1f66af7648394c484088b7e05978399b62e",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Government puts cost of Los Bronces halt at US$80mn: Chile´s copper and Codelco joint plan at risk",
-      "summary": "Government puts cost of Los Bronces halt at US$80mn: Chile´s copper and Codelco joint plan at risk BNamericas",
-      "source": "BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd1JfTHZ1MVFGbEp6Tm5hSDlGbjV2NGRnVDZBaDQ4WUg5bG8zMzVtZGtYZ2RsSUhKZHVFYWlMYnNBOGZEd2tKQk80R1FGa2dGckY3TGNJeW5WZ1d2d1JRUmhXOVQzVmdMZVJ4S0VyajNKaDd0NkRvN3AwYmh3TlVEMFNWWkplWXRPdlBzT1Q5eGdUbmRYV2pOa3B2TzNCSUJ3MEtnNXdNR3pNN1cxSjhlUUN3bjFXT1NJR1VwMlp6eW83T0dmTUpMcDdyZHl6NTA?oc=5",
-      "publishedAt": "2026-12-21T16:07:30.000Z",
-      "priority": 35,
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply Disruption",
-        "categories": [
-          "DISRUPTION",
-          "POLICY"
-        ],
-        "region": "Chile",
-        "regions": [
-          "Chile"
-        ],
-        "summary": "Government puts cost of Los Bronces halt at US$80mn: Chile´s copper and Codelco joint plan at risk BNamericas",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "IMMEDIATE",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-21T18:59:59.659Z",
-      "updatedAt": "2026-12-21T18:59:59.659Z",
-      "analyzedAt": null
-    },
-    {
       "id": "49489a825853004bf4c861cc038a958a29df4c655ba75dbc225ff595cbec33c4",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -9384,7 +9502,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-21T08:57:50.405Z",
-      "updatedAt": "2026-12-21T18:59:59.659Z",
+      "updatedAt": "2026-12-22T01:27:54.293Z",
       "analyzedAt": null
     },
     {
@@ -9422,42 +9540,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-07T13:31:19.711Z",
       "updatedAt": "2026-12-08T03:12:36.139Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "d613d734fc38bd77c0580de4ed64fbd26c895ec557920fe3025aa2b621cded29",
-      "commodity": "TIN",
-      "subCommodity": null,
-      "title": "알파민 리소시스(TSXV:AFM), 주석 공급 계약 체결로 주가가 저평가되었을 가능성",
-      "summary": "알파민 리소시스(TSXV:AFM), 주석 공급 계약 체결로 주가가 저평가되었을 가능성 Simply Wall St",
-      "source": "Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeEJWLXhKWDBQenJwaXdIMGdyQ0lYMmI5ZDJCNkJ4YWZTWmdFVkZCdTRDU0psVXhKcE9KMXdxVElBTEd6ZFVONGVIZW9pbzlmV2ZBWTdrdzJJV3JjckY1S0hZbFdpaFpkeGg0azJOVTJySHo0VTg2TnRrTEtyUzZDQ0lHQ2M4cDFHREZTcVVwdTdsLVh2WVBNcHlRS0NFTXpMUWJn0gGoAUFVX3lxTFA2TzBteDlUSm5sVDhtMS1kR3gxcmRlZmt0MTV3c0pWaFd0RktEUkhEZEZ2cDFvT2RDS1NDS2ZVMHl4OXVMWGlFTXI3WUc0aXJyaGRSZDlsN3RERTJlaEFPbk9uQk13X0xMSFdlanZmMEhlNF9RaVNNZ0hseEZKeGFCTUdrSDdwdXhLSTlna0FPelhzZDdUN3I0aWhhRjdwWjloRExqUVhqdQ?oc=5",
-      "publishedAt": "2026-11-21T21:07:36.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply",
-        "categories": [
-          "SUPPLY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "알파민 리소시스(TSXV:AFM), 주석 공급 계약 체결로 주가가 저평가되었을 가능성 Simply Wall St",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-22T00:21:11.749Z",
-      "updatedAt": "2026-11-22T00:21:11.749Z",
       "analyzedAt": null
     },
     {
@@ -18135,42 +18217,6 @@
       "analyzedAt": null
     },
     {
-      "id": "6c234faa28fe25c72ac20dda967bca8d082894f3e06eea8988403d77cbb21095",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "구리 광산 오염수 유출, 소 대피시키는 사람들",
-      "summary": "구리 광산 오염수 유출, 소 대피시키는 사람들 뉴시스",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BbEJnUEVDSWQ1bmNZS21yTzIwT3ctaXRpeFFZR0xIRDNMeGxSZW9MNVNtdnJNb1JROS1xdjJqaUU3OW0zdEZzNlYzWXkyWlgtRWxIcnZHdmhqTVhXemZnUkJRbkQ0WEJmaTFrc1JSdjZwNWtyMzRMVdIBeEFVX3lxTE5BbEJnUEVDSWQ1bmNZS21yTzIwT3ctaXRpeFFZR0xIRDNMeGxSZW9MNVNtdnJNb1JROS1xdjJqaUU3OW0zdEZzNlYzWXkyWlgtRWxIcnZHdmhqTVhXemZnUkJRbkQ0WEJmaTFrc1JSdjZwNWtyMzRMVQ?oc=5",
-      "publishedAt": "2026-12-21T01:23:49.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "구리 광산 오염수 유출, 소 대피시키는 사람들 뉴시스",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-21T08:57:50.405Z",
-      "updatedAt": "2026-12-21T18:59:59.659Z",
-      "analyzedAt": null
-    },
-    {
       "id": "38a364b5d5b93a7c69289156cb57858a94573df6bbb0e088cedaad78bf460cd2",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -18207,42 +18253,6 @@
       "analyzedAt": null
     },
     {
-      "id": "66ac8761000e48b30e9a95c227341acd98e17b48816fdac7fc2d2bae354cf61d",
-      "commodity": "TIN",
-      "subCommodity": null,
-      "title": "푸껫 채식 축제와 카투 주석 광산 마을의 인연",
-      "summary": "푸껫 채식 축제와 카투 주석 광산 마을의 인연 비건뉴스",
-      "source": "비건뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SSVpPWXdINDhCZ1pyV1ZiYVVTcG5ZOTExUmE3Qk1sZXUxVXFQM3ZudENraW16MmNuUXlUNmQ1MnphNm03blRfRHU2SXlIUEZNVm1DbDAtUDBJUThHTFQwbm9xenp6dw?oc=5",
-      "publishedAt": "2026-12-21T17:55:53.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "푸껫 채식 축제와 카투 주석 광산 마을의 인연 비건뉴스",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-21T18:59:59.659Z",
-      "updatedAt": "2026-12-21T18:59:59.659Z",
-      "analyzedAt": null
-    },
-    {
       "id": "7b96ecdc446f31ced18fc3230bb620f388cc398179e5aff20583dd924fad54be",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -18264,115 +18274,6 @@
         "region": "Unclear",
         "regions": [],
         "summary": "Why Is McEwen (MUX) Stock Up Today? Rio Tinto's Copper Stake Buy Lifts Shares GuruFocus",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-21T18:59:59.659Z",
-      "updatedAt": "2026-12-21T18:59:59.659Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "8b55c08a0033644eb5567eada1377db3055a522be44d53047090fbaf2a413947",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "McEwen climbs 8% as Rio Tinto raises McEwen Copper stake (MUX)",
-      "summary": "McEwen climbs 8% as Rio Tinto raises McEwen Copper stake (MUX) Seeking Alpha",
-      "source": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWjVGTXFHNUZKOHJVU1FIQ3NXUDZSZVBYVDctY1JJQnFzLVRuOV9FNjFYdHo1NVVjYUgxUVNTcUVobl9OSnJubXJRUHFZTWE1MER0ODdtOVZvRC03c1BSOUVjNXVRUDM4eEt6Sm5wQi1aMFlHZnhrSVJBdzd1RlRRTzJVeFliTnp3R2pGTHpmeGFlZWtQRzAzLQ?oc=5",
-      "publishedAt": "2026-12-21T16:24:12.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "COMPANY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "McEwen climbs 8% as Rio Tinto raises McEwen Copper stake (MUX) Seeking Alpha",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-21T18:59:59.659Z",
-      "updatedAt": "2026-12-21T18:59:59.659Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "011710e16dc800f058fd46b31651719e42a24e3bb35d0f516e71f2142c22224c",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Copper prices caught in tug of war between AI jitters and tight supply",
-      "summary": "Copper prices caught in tug of war between AI jitters and tight supply Nikkei Asia",
-      "source": "Nikkei Asia",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmRaN3RPaFZnb1lRNnRORTV6a3MxZjdIejNOS25fOEx3Mkg2ZHRZYjdLalV3V1k0Nno5X2hjX1M5Y1VGaTlhUVN6LXduOU9rQVpQcTc5WGlJS3ZXQ3ktNFdfZGtTWGRPTDY1MTdsVWl1b3gtb3lMMFo2Nm9vR1AyN2tBaGI3NEhWdkNoNF9qcHY2bDNjQ3M1NGVKQlo5eGhXX3p0M25oY2M0MmRRbjhydDJuZURiYXp2Vy05aDlISFA?oc=5",
-      "publishedAt": "2026-12-21T16:24:00.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply",
-        "categories": [
-          "PRICE",
-          "SUPPLY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Copper prices caught in tug of war between AI jitters and tight supply Nikkei Asia",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-21T18:59:59.659Z",
-      "updatedAt": "2026-12-21T18:59:59.659Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "660440a21dec9a346857cee06cbbd0b89a45fc7462abe33bad165e47a6d5b45d",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Rio Tinto buys Stellantis stake in McEwen Copper for $228M (MUX:NYSE)",
-      "summary": "Rio Tinto buys Stellantis stake in McEwen Copper for $228M (MUX:NYSE) Seeking Alpha",
-      "source": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeEJnUlNyczdHUzdlaWtpNU5ZRVR3NHRXeU81eEt2MzhPUkpzUzl2cUZPcVhSY3g3T3JFTnFrRlNYcWsxdlM0LVAtbDVsbGZUWTFXZnJvYUQ0ZXdpYWVKVTZRS0Uya0ItYTh4Yzk3S1lJY3lCZzdtTmtBTjZXcTJOYnlVNmE1YlFIaFNlNFE3eUFKdnROejZNS29jRQ?oc=5",
-      "publishedAt": "2026-12-21T16:17:18.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "COMPANY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Rio Tinto buys Stellantis stake in McEwen Copper for $228M (MUX:NYSE) Seeking Alpha",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
@@ -18496,42 +18397,6 @@
       "analyzedAt": null
     },
     {
-      "id": "952f5509f71ee81e69deaed5913af923c1ca0ea472676b7561b052508d51e752",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Rio Tinto raises McEwen Copper stake to 35.4% via Stellantis share buy",
-      "summary": "Rio Tinto raises McEwen Copper stake to 35.4% via Stellantis share buy StreetInsider",
-      "source": "StreetInsider",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWUpwNHdVQk1uU1VQUXM2UnoyVlhPc212Tkh5NXl2TnhGay1YVW5fZUdCcTJiZjNQQU81ZjdGOW4yaUIxeC1HV3lzQWotQmM3elFrNXZnR1l4eUdPRnJyY2pZWUJ3d01XYkFmOGplQVZpSExCR0tkSXFBam5zeTRBcnhRdFoydjlYRUxtVlVHTDlzMFlQNGlVODkyT212MlNpQ2N2QUtCVjhTUUhIa1NzTGhlbS16Nmt0LXNSZFczc1c4Rml1eE9rSk5Fbw?oc=5",
-      "publishedAt": "2026-12-21T14:17:02.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "COMPANY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Rio Tinto raises McEwen Copper stake to 35.4% via Stellantis share buy StreetInsider",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-21T18:59:59.659Z",
-      "updatedAt": "2026-12-21T18:59:59.659Z",
-      "analyzedAt": null
-    },
-    {
       "id": "4c1d7dfef8dc72a9e1e3c20081f9dd14d54eef8f9d0218eb7a9a09560ba00147",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -18601,6 +18466,152 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-21T18:59:59.659Z",
       "updatedAt": "2026-12-21T18:59:59.659Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "3e3bb07e78cc0bfa66587d2339dba25afa6c1eea5d5ddcd17f9d8f45b5eb1a15",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Rio Tinto pays US$228mn to raise stake in McEwen Copper, owner of Argentina's Los Azules project, to 35.4%",
+      "summary": "Rio Tinto pays US$228mn to raise stake in McEwen Copper, owner of Argentina's Los Azules project, to 35.4% BNamericas",
+      "source": "BNamericas",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSXhkZGNmM0ZVWXdEbFFycFZnU1g1NWhlMHFkS3drUmZSQXhqRlNoT0xkeGFkM3htcjY0MHNHOWhweWxEeGtld1FrOHhzaHVwZzZmWEdXX21MTmxaM1hGREdWVGlSZktCOS1ldGhRajk1YWU0TkZHS3RHRXh6dnNrZnlEY214aTU0VXp6TVJqZkZOUHpsWXNsQUFsWHAwQ1lWd1U2dU1PUVlUS1Fhb01JVUlXRlNwQ3h5Q3E4RENGblRRZ2QwU3hVbjNkZlZJSnF6?oc=5",
+      "publishedAt": "2026-12-22T01:15:22.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "PROJECT"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Rio Tinto pays US$228mn to raise stake in McEwen Copper, owner of Argentina's Los Azules project, to 35.4% BNamericas",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "MEDIUM_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-22T01:27:54.293Z",
+      "updatedAt": "2026-12-22T01:27:54.293Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "32ed825a32f3b7fdf6764198cb988f3dd5cc13781d6b96ff6699b47102b4dd0c",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "앵글로아메리칸 CEO, 칠레 구리광산 환경오염 사태 수습 위해 현지 방문",
+      "summary": "앵글로아메리칸 CEO, 칠레 구리광산 환경오염 사태 수습 위해 현지 방문 더구루",
+      "source": "더구루",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zTDctNmcxY2xZSVFmamVCYzA3UWJqaWFKZGEzdVVDNzFfMkMtVXZRbHdlejVDLUxJbGE4UjVlQWdRVVpnR0ozSWJwWGpGaEJuSVNtMEppaS1nYXhQYmNRdFQ5UQ?oc=5",
+      "publishedAt": "2026-12-22T00:45:12.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "앵글로아메리칸 CEO, 칠레 구리광산 환경오염 사태 수습 위해 현지 방문 더구루",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-22T01:27:54.293Z",
+      "updatedAt": "2026-12-22T01:27:54.293Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "4768f91a508fa82400ea7521013cb3fd855836fa78da4b176b75a139c9909293",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "비철 시황 - 칠레 광산 중단에 구리 상승",
+      "summary": "비철 시황 - 칠레 광산 중단에 구리 상승 Investing.com 한국어",
+      "source": "Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rU28xc3JaNkNLeFlEcVZRV2E1Q1kxeEZNSmt1WDBHWDl5d1JZNzI5S29qd0JJVWxVX1o0TFhjUXVVWm1fWjVnT0tyS2FrdFo3U0RRUktvaTFBM2dTTmRYcA?oc=5",
+      "publishedAt": "2026-12-22T00:17:00.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply Disruption",
+        "categories": [
+          "MINE",
+          "DISRUPTION"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "비철 시황 - 칠레 광산 중단에 구리 상승 Investing.com 한국어",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-22T01:27:54.293Z",
+      "updatedAt": "2026-12-22T01:27:54.293Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "4887fb08a6360dad02a37ab3cb773ea44cf44cbdc74835aa53777f4cf1676274",
+      "commodity": "TIN",
+      "subCommodity": null,
+      "title": "베트남 총리·국회의장, 중국 정협 주석과 회담…농수산물 수입 확대 합의",
+      "summary": "베트남 총리·국회의장, 중국 정협 주석과 회담…농수산물 수입 확대 합의 씬짜오베트남",
+      "source": "씬짜오베트남",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56UV9mQTlxdGpUYnhlZmVjUjFMNklHVTFjcFA2OWF3cmY0cnhOSkFxenZDWk1fODFWRkdRR2lFVUN3c28tcDBWWQ?oc=5",
+      "publishedAt": "2026-12-22T00:04:16.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "IMPORT",
+          "CHINA"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "베트남 총리·국회의장, 중국 정협 주석과 회담…농수산물 수입 확대 합의 씬짜오베트남",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-22T01:27:54.293Z",
+      "updatedAt": "2026-12-22T01:27:54.293Z",
       "analyzedAt": null
     }
   ]
