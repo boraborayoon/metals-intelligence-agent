@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:29:31.830Z",
+  "generatedAt": "2026-12-23T01:47:10.297Z",
   "items": [
     {
       "id": "cabc8b685af9a55757dec20f0623e0b9e7fdab9910ad51a57f3cdca23764a936",
@@ -812,49 +812,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-20T08:45:50.028Z",
       "updatedAt": "2026-12-20T08:45:50.028Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "c7c6ab4ba888c9425391eea37483afd3cbb192e5ce3527718a59ddf4bf7298e6",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "BHP doubles down on major SA copper mine expansion plans",
-      "summary": "BHP doubles down on major SA copper mine expansion plans InDaily South Australia",
-      "source": "InDaily South Australia",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLUZKZU9acmoxV1dUR256NVN5LUVOZm00VnFTRWxFYzFhekd3NzlVMlJrOTIyaGdnQUxFQWU0d2JqSGk5YkF5cmlubElBWmpSRE1pQ0x0RWxjbmx6WVhjNW43a2VsOTF4S2RWMm1ZNG9rVGNZdlZsMk5mU2wyQ3NuYWExbm9kM0FTX3YwZmVRWTFTZ2lEZGlnTS1oZDNlTlViVGRyZzNFaC1nTWlQOEpz?oc=5",
-      "publishedAt": "2026-11-22T22:40:07.000Z",
-      "priority": 55,
-      "reasonForCodexReview": "HIGH importance",
-      "ruleAnalysis": {
-        "importance": "HIGH",
-        "marketImpact": "Bearish",
-        "procurementImpact": "POSITIVE",
-        "category": "Capacity",
-        "categories": [
-          "MINE",
-          "CAPACITY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "BHP doubles down on major SA copper mine expansion plans InDaily South Australia",
-        "marketImpactReason": "공급 확대, 수요 둔화 또는 재고 증가를 나타내는 명시적 사건 근거를 확인했습니다.",
-        "procurementImpactReason": "공급 확대 또는 가격 하락 압력은 구매조건과 가용성에 유리할 수 있습니다.",
-        "keyEvidence": [
-          "mine expansion"
-        ],
-        "confidence": "MEDIUM",
-        "timeHorizon": "MEDIUM_TERM",
-        "signals": [
-          "Supply Loosening",
-          "New Capacity",
-          "Price Decline Opportunity"
-        ],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-23T01:59:28.282Z",
-      "updatedAt": "2026-11-23T01:59:28.282Z",
       "analyzedAt": null
     },
     {
@@ -1806,6 +1763,42 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-19T20:33:42.277Z",
       "updatedAt": "2026-12-19T20:33:42.277Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "5522dbe080b621a9e517b4b879fc0f273165840425abe020e7eedb7af124ad25",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "[글로벌 리스크 예측] 캐나다 알루미늄 관세 20~40%대 전망 26%로 9%p 하락",
+      "summary": "[글로벌 리스크 예측] 캐나다 알루미늄 관세 20~40%대 전망 26%로 9%p 하락 코인리더스",
+      "source": "코인리더스",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtUDdyVjdaNTJMcmJRTDNCSDNCOVZoSzRabTBhWGF0cTlEUmRqLWEwd2VKRXlRcEtDOW1RcmRZOGpyd1dPbUlrY3RR?oc=5",
+      "publishedAt": "2026-12-22T23:05:20.000Z",
+      "priority": 49,
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "[글로벌 리스크 예측] 캐나다 알루미늄 관세 20~40%대 전망 26%로 9%p 하락 코인리더스",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-23T01:47:10.297Z",
+      "updatedAt": "2026-12-23T01:47:10.297Z",
       "analyzedAt": null
     },
     {
@@ -2870,6 +2863,47 @@
       "analyzedAt": null
     },
     {
+      "id": "1a6f3babb1f5e78441a0de8e0aaa518b9e7681d24f5029bc817fe56e93cb090c",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "[구리 시황] 미국 반도체 수출 규제에 1만2,000달러 붕괴…알루미늄도 하락",
+      "summary": "[구리 시황] 미국 반도체 수출 규제에 1만2,000달러 붕괴…알루미늄도 하락 산업일보",
+      "source": "산업일보",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBPdEQ5NGFxSmNQTTQweUlMNE11QU1wTXBGNkZJVGFVeFA3QjVuWkprcGhEX3BhbUVld2JrNExtYk1Qc2VY?oc=5",
+      "publishedAt": "2026-12-22T23:44:44.000Z",
+      "priority": 42,
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Operational Accident",
+        "categories": [
+          "ACCIDENT",
+          "EXPORT",
+          "REGULATION",
+          "FX"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "[구리 시황] 미국 반도체 수출 규제에 1만2,000달러 붕괴…알루미늄도 하락 산업일보",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Export Restriction"
+        ],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-23T01:47:10.297Z",
+      "updatedAt": "2026-12-23T01:47:10.297Z",
+      "analyzedAt": null
+    },
+    {
       "id": "3d6f50be2a3a813984ef7fea74040a3375ccab8516632acfe9f87c54e179041d",
       "commodity": "ALUMINUM",
       "subCommodity": null,
@@ -3244,6 +3278,44 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-22T07:58:47.626Z",
       "updatedAt": "2026-12-22T07:58:47.626Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "dc669885ef7e262cf8b8d374363c9923c2e4ca4418ff17a32beab7a7e566e92e",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Chile files criminal complaint against Anglo American execs over copper mine spill (AAUKF:OTCMKTS)",
+      "summary": "Chile files criminal complaint against Anglo American execs over copper mine spill (AAUKF:OTCMKTS) Seeking Alpha",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVlBWR2JRM0M3NHotZWdRX1NXV0dUbVRNcmRXRmVVV3dNbnctd28ta0FnMDEtNVJRM0RyM3l6WTlEMnFfNUljVHRlZm8xeXBCLTNiSWRsUVc5OGRKaFhIcHRKYTN2eTduSEpsU0kyU0Q0Ql9mZzhJanNxSmVnZjN5NzFpYW5GdjFtbDlfd05SLTJQZk5xSXMtR2tIZjVZeWx1bXlRamNVUUxkdVJNS19xZXJYcEt0aG1NOHZtUg?oc=5",
+      "publishedAt": "2026-12-22T23:36:40.000Z",
+      "priority": 41,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Chile files criminal complaint against Anglo American execs over copper mine spill (AAUKF:OTCMKTS) Seeking Alpha",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-23T01:47:10.297Z",
+      "updatedAt": "2026-12-23T01:47:10.297Z",
       "analyzedAt": null
     },
     {
@@ -3718,42 +3790,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-21T18:59:59.659Z",
       "updatedAt": "2026-12-21T18:59:59.659Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "ea0e1068f9383dd586e009a36d00541b326e92678a3202b758ebd5954d73a922",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Ero Copper (TSX:ERO) Stock May Be Below Fair Value After Copper Price Slide",
-      "summary": "Ero Copper (TSX:ERO) Stock May Be Below Fair Value After Copper Price Slide Simply Wall St",
-      "source": "Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOazc1YTMzbkRCeWE1VWo4V2pMMjl0d0syZlJoQkVkWUNPSUtZSmNheFdNWDYxS3drVE9ocVZZdmhrUXZjQ2F2blM5aVYtMm9UQm9ya2ZMZTl4cklRYzNzbUxGVjdxUVBHajVocS1ncTFTdzVCaWhOWFYtNWhiVTBoZWZGak15YnNZWWVBNDdDMEQ5OGZyS0FaNU4tVjZyOGFISmoxVnZ6WTRmY0RTcGpVeW5MejNhODU0dUR4R21JRHU4eEJWYjk5dTMwYzBVZ9IB0wFBVV95cUxPRzJfOGZLRVFzOGRsUDFaNzNNZFNNZWd2MS0ydnpZME9UNEZhSFlfSUZIUVAydjNFclBrNUlIQW1halcyRXhSdkxpeW1jRHM1SnE1LXFKU05UZE1zY1piUS1wMmRGclhSWVlILW9Kd2JPZjJ3UXlqSXZuSk1udm1UUC1BVGJrSV9TNThWcF9KTTBsV01DMEUwSVBmUXZLZGM2QVFlUHJGNzZicFNxcnBaenZQYlJYT1ZWcER0Y0VkUHNabHdseno2dTVzNERsdVBJbDEw?oc=5",
-      "publishedAt": "2026-11-23T01:07:24.000Z",
-      "priority": 39,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Ero Copper (TSX:ERO) Stock May Be Below Fair Value After Copper Price Slide Simply Wall St",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-23T01:59:28.282Z",
-      "updatedAt": "2026-11-23T01:59:28.282Z",
       "analyzedAt": null
     },
     {
@@ -6838,7 +6874,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-22T15:53:58.123Z",
-      "updatedAt": "2026-12-22T15:53:58.123Z",
+      "updatedAt": "2026-12-23T01:47:10.297Z",
       "analyzedAt": null
     },
     {
@@ -7256,78 +7292,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-09T00:59:41.784Z",
       "updatedAt": "2026-12-09T12:48:36.588Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "ae08f8b800a3c6600043ab680d08d92fe7575c6f0dd88a0a50d611df7ac96909",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "BHP unveils plans to double copper output in South Australia by 2040",
-      "summary": "BHP unveils plans to double copper output in South Australia by 2040 The Edge Malaysia",
-      "source": "The Edge Malaysia",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pWHQyYXl6U1ZxU2RTTDJITlp3ekpUOUI0Tmt5M3BTOHhVOTAwMmRhM2RsSE9EWlBuWVI4a251dGZwS1J0TlN1ajRveHJORTBl?oc=5",
-      "publishedAt": "2026-11-23T01:01:25.000Z",
-      "priority": 36,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Production",
-        "categories": [
-          "PRODUCTION"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "BHP unveils plans to double copper output in South Australia by 2040 The Edge Malaysia",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-23T01:59:28.282Z",
-      "updatedAt": "2026-11-23T01:59:28.282Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "11829f5109d087b60e90eb5e0a2ad177f5b042cf6822d6a1dfc5328a477b7342",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "BHP: Copper SA targets 500 ktpa copper by 2035 and up to 650 ktpa by 2040",
-      "summary": "BHP: Copper SA targets 500 ktpa copper by 2035 and up to 650 ktpa by 2040 TradingView",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNkJTUDhnZjJjbmpDa2RuUlFHWE1wQW54cUNLdEV3ZlJDM2ZkN1Nka1dYX3hmRDZ5WndGZnh6QUFjc3E5WXV5ZzZ5VTdfenlGQVJSckRGQ2VtdGdkQ1NOdWpZLXY2N1U0Y1VDUlJTM3NlX201V1BqRXVWUFY1Vk5jOTNjVXMtdHNwOUQ0STVfUzZGdF9SZmNpM0F6Vk95NmROQmY0OU84Z3FQa2FGX01YM1NiMzA5NE5rck10dVZoOUtmR2RfeVRvalltREVVZ09YcnZDRTFTanFOYl9pb0w1aGMtVGtxOFE4RkY0?oc=5",
-      "publishedAt": "2026-11-22T21:50:27.000Z",
-      "priority": 36,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "COMPANY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "BHP: Copper SA targets 500 ktpa copper by 2035 and up to 650 ktpa by 2040 TradingView",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-23T01:59:28.282Z",
-      "updatedAt": "2026-11-23T01:59:28.282Z",
       "analyzedAt": null
     },
     {
@@ -9952,7 +9916,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-22T15:53:58.123Z",
-      "updatedAt": "2026-12-22T21:29:31.830Z",
+      "updatedAt": "2026-12-23T01:47:10.297Z",
       "analyzedAt": null
     },
     {
@@ -10027,151 +9991,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-07T13:31:19.711Z",
       "updatedAt": "2026-12-08T03:12:36.139Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "0af81dcafe7b2846f0bf016bcddd858e59a85eaac5583711d084b1e230ea4c1f",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Capstone Copper Corp. Cuts 2026 Production Guidance Floor to 195,000 Tonnes After Pinto Valley Crusher Delay",
-      "summary": "Capstone Copper Corp. Cuts 2026 Production Guidance Floor to 195,000 Tonnes After Pinto Valley Crusher Delay Kalkine",
-      "source": "Kalkine",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcHFFb1k5ZzZfeVUwWnE0dVk1Q1QtRG80eGhpd1lVRmZNc2d1OW1TUDMyVURLZVBKa3JVSTlHbEZXYlN2amtPbTEweVpRSk94bEtZSHVrZDk0eWdLREZGSWZtUWJzN3lGaEwzSXRrOURyRml1Z1RnZTI3SWR6dVUwejE4OHNmNXl3dkxZSlVWeHZjcEcta2VRc0F4NkM3WUJzZkRoTGt0U3JMRHVYQ3dCZHkybzdmRkM4ZElEV1dBN1N5R0xDSDVnZFd6R2tKOHNfaXN5eWdUZ1k4X3VSVDlVMmlB?oc=5",
-      "publishedAt": "2026-11-22T23:15:02.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Production Guidance",
-        "categories": [
-          "PRODUCTION",
-          "GUIDANCE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Capstone Copper Corp. Cuts 2026 Production Guidance Floor to 195,000 Tonnes After Pinto Valley Crusher Delay Kalkine",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-23T01:59:28.282Z",
-      "updatedAt": "2026-11-23T01:59:28.282Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "92af180410b9baa60913f640c9413cf40e3f327092b244a814bacf14149887a7",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "BHP Group Hosts Two-Day Copper South Australia Investor and Analyst Site Tour on 23–24 November 2026",
-      "summary": "BHP Group Hosts Two-Day Copper South Australia Investor and Analyst Site Tour on 23–24 November 2026 Kalkine",
-      "source": "Kalkine",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbkN4MUJQdTJUMldKZnNHV1EzWDhtSGdBQUlpNEloTDhNcUdldS1leDlwSlRJSktEZ1ZBV3hPMUxvbmVKa0w0bUs0M2NjU000QzFhYWRTYmNPdVFlYUxVT2R6c05IdXZkMkt2NnU4Q0M3aTB6WFpKOFNvREtzTDRxV1pOa0w5UmF5QXFXRVgzSjFlWkNqSllDUGxIVEk2VnJpTnFMbjFLb2ppY3JtYjFJMnpFMTJJN0VncWttamVYZUgwYjEwdk9pc2VUakNMempHampZMkVfb0U?oc=5",
-      "publishedAt": "2026-11-22T23:15:02.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "COMPANY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "BHP Group Hosts Two-Day Copper South Australia Investor and Analyst Site Tour on 23–24 November 2026 Kalkine",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-23T01:59:28.282Z",
-      "updatedAt": "2026-11-23T01:59:28.282Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "989e26acf84ce1f18f814beb81463de156d505c1cee7790643057c349a49e0a2",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Nasty period for copper and gold",
-      "summary": "Nasty period for copper and gold Mining News Net",
-      "source": "Mining News Net",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN01SNE8tY0Y0MG9XUmtSaXNUSnUxWmRaUGVYVTluZnNXMjN1dXc3MGdVTFlKT2RhZU1DaFp0MFNnVW8zbS1QU3d0ZVNqMnVMd2VlVWlVZjRJT0ZwazFVZzhjeWpCNjllM2xaQXdKbWRLS2dLNjRtN2pEdUpZci1BSDNubF9rNTlaVnRNVUU1akFrUms?oc=5",
-      "publishedAt": "2026-11-22T22:58:25.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Nasty period for copper and gold Mining News Net",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-23T01:59:28.282Z",
-      "updatedAt": "2026-11-23T01:59:28.282Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "eae6137d1e97821545f0276ceabb68840239917e27bc7b8f9d4a4ac81f11e434",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Renascor Resources secures funding to chase South Australian copper",
-      "summary": "Renascor Resources secures funding to chase South Australian copper Mining Magazine Australia",
-      "source": "Mining Magazine Australia",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZmh6NzRSWnBDT05PdV9CRFJjQXdNa3F4V3BxUk8xUGFxaFhDSVh0UEFydGpqWEwwcGE4cF8xQ1BSSmpMZEZXSFNQZGZKanJfZjJ0djVUNlNveEZLOGw0YWROU29PckhYOXRta3cxRWlYNEwwYmJwSEZFNkhvNE00cW5kR2tQN2NocFRUZ2twaU5PVkNzakZzZ1Zuc2xONDg?oc=5",
-      "publishedAt": "2026-11-22T22:02:18.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Renascor Resources secures funding to chase South Australian copper Mining Magazine Australia",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-23T01:59:28.282Z",
-      "updatedAt": "2026-11-23T01:59:28.282Z",
       "analyzedAt": null
     },
     {
@@ -18660,6 +18479,187 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-21T18:59:59.659Z",
       "updatedAt": "2026-12-21T18:59:59.659Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "4f21da195b4fe315d5b1aae768c0de8be3139c5d767fc13d8bafeb6b85bf0f09",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "앵글로아메리칸 CEO, 칠레 구리광산 오염에 결국 사과…주가 9% 넘게 급락",
+      "summary": "앵글로아메리칸 CEO, 칠레 구리광산 오염에 결국 사과…주가 9% 넘게 급락 더구루",
+      "source": "더구루",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pcWdicnU2TG4taUc1VURpeXlKLVhhbWF2UURVakJOd2RQcG9PTHpuUzJLQkJwZlJQaVpTLU9PcGN5RW1GdGM2MFZkSnNnOEZUcmpVZzNDbDNVRWhFTW5jdlRQWQ?oc=5",
+      "publishedAt": "2026-12-23T00:55:16.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "앵글로아메리칸 CEO, 칠레 구리광산 오염에 결국 사과…주가 9% 넘게 급락 더구루",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-23T01:47:10.297Z",
+      "updatedAt": "2026-12-23T01:47:10.297Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "b8fe729cc99f00766fedbd0cfacaa11f5300cfcda7003bf590f1ae376f882cf9",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Lloyds Metals signs agreement to redevelop copper-gold mine in Papua New Guinea",
+      "summary": "Lloyds Metals signs agreement to redevelop copper-gold mine in Papua New Guinea TradingView",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTUR3RGdwMHhoN2E0ODYtaGlFWGdXNGVEbEJRbnljNjk1ckcxRmE3NXgzMmxHdm40UnlYajhjUEIwd01PaVFwUjBxQmVRaTRBbnd5aWcxakdUN0ZlRjA0d0k4VUU1bm5SYXdmY0xGZzN5X2ZGekdac2tCVzlVWmNVOXhXaWdxUGxYWXRkUjJrejdZaXpyVTFNMkZyNm10VElUemhBQ2xVTy03aHRuTXZobWF2N0QxVEpmR3lKWGpreC1USjBRd29Wak5QTWVMSjQzcnc?oc=5",
+      "publishedAt": "2026-12-22T23:40:54.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Lloyds Metals signs agreement to redevelop copper-gold mine in Papua New Guinea TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-23T01:47:10.297Z",
+      "updatedAt": "2026-12-23T01:47:10.297Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "d7fb67e780cc6d9a7c00ac450ce1f725605199e413adad83b79ea323a5a6cff9",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Core Critical Metals Closes Oversubscribed $7.07 Million No-Warrant Flow-Through Financing at $0.70, a Premium to Market, to Drill Three Porphyry Copper-Molybdenum Centres at Lucky Mike, British Columbia",
+      "summary": "Core Critical Metals Closes Oversubscribed $7.07 Million No-Warrant Flow-Through Financing at $0.70, a Premium to Market, to Drill Three Porphyry Copper-Molybdenum Centres at Lucky Mike, British Columbia TradingView",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWjRfSWNPRXBYSVRHZWYzS2Zya2U1aERFbDVieDFRZ0l2VWZoaFA1eDA1QmxLc0NoNDE1U1dvUXhGSHR0NzJjUldnWlFPSnBEcTRDRkU0UVk2T0Z6UFlNMEpHU2h3cGJLSTJVRVNsamNyQURMYmVUelRTdHR3Rlg4NmlpeEJuSFlDR2pTX2FxUy1veFZ1Sy10RTA4SUJZbGtJWXl4cTVudHpsMUJoZ2pkWXlBamptUmVoaXNucU9UT20zSXYyOVJCRGxhUWF3bmJmVzZPTXVLLWhyVGxBc3ZsTHRueXlPNW9NekthYno3SGdSWmpPMUNkcmJvLVNvem9fTWVybVB6dmZYUVhJTHpGbHNjV3ZOMHByUDBDZWpjX1kxNXdkT0RSek1zMkRwekRsSWlnVU9KcVQxOFA0RXNRYUZqOUlOakZPb1BqclVYUEZmbnpBdHpHYXRnR3ZDV0VtTkxFZ0FIV2dmNDlrdVMyd2FBRjk?oc=5",
+      "publishedAt": "2026-12-22T21:30:00.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "PRICE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Core Critical Metals Closes Oversubscribed $7.07 Million No-Warrant Flow-Through Financing at $0.70, a Premium to Market, to Drill Three Porphyry Copper-Molybdenum Centres at Lucky Mike, British Columbia TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-23T01:47:10.297Z",
+      "updatedAt": "2026-12-23T01:47:10.297Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "8caec5d191f3b4bbeaa719d53e492f7bb8175d45b9af49d93892f9fd4308b3a3",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Copper Prices Rebound as Supply Concerns Boost Markets",
+      "summary": "Copper Prices Rebound as Supply Concerns Boost Markets StreetInsider",
+      "source": "StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdzR3QkM4eWRROU5SSDh5VEZBVktkSU81M2hZMGFudi12czFmbjQxVXZZZ1RHMDJWQ3pNd3o4MDZNMlZBaFhNVkZya1lFcmdUUTY4djBkckdiSWE0b0F6ekpucEhRXzRaWW5EREdRdGhXbW0tVEJoTm5uZEhwNzBNYTFvWXp0LWZYdTI2eGRkRG5STHpxNUtSa1RPRmdFa1N6VGR4eFQwcjZmcnVqTDItNnZHUVdXU2hyR0FBa1Bn?oc=5",
+      "publishedAt": "2026-12-22T21:00:49.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply",
+        "categories": [
+          "PRICE",
+          "SUPPLY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper Prices Rebound as Supply Concerns Boost Markets StreetInsider",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-23T01:47:10.297Z",
+      "updatedAt": "2026-12-23T01:47:10.297Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "bbb7743126e7e43f548d8e0abc1a11beaf4089f303dd53267b13f203250beb87",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "Squeeze threatens LME aluminium benchmark status, sources say",
+      "summary": "Squeeze threatens LME aluminium benchmark status, sources say Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0U1aVNUU2Y5dUpQbWZKdm0zT0g1ZDZFZFpGWVQwc1J3TlJpTWp5RW44c3luWmpUMzhVOUVKNUhSVEJmYXJtYldDV2FSMkx5c0V4dnpIVVZuNWlQZE41d09UX25MMmZkaGotLTAwZnBCd3Y1TXEwLTZzSF93eDVRZFhTanN3WWVlbWxlYzB6WXp6QkFXY0pSclJ4ekF6ZWhNUWt3MW8zcDdqRUc4?oc=5",
+      "publishedAt": "2026-12-22T12:44:58.000Z",
+      "priority": 32,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Squeeze threatens LME aluminium benchmark status, sources say Reuters",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-23T01:47:10.297Z",
+      "updatedAt": "2026-12-23T01:47:10.297Z",
       "analyzedAt": null
     }
   ]

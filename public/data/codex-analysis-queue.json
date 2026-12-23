@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:29:31.830Z",
+  "generatedAt": "2026-12-23T01:47:10.297Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -195,16 +195,6 @@
       "codexStatus": "PENDING",
       "source": "The Manila Times",
       "publishedAt": "2026-12-20T07:50:00.000Z"
-    },
-    {
-      "id": "c7c6ab4ba888c9425391eea37483afd3cbb192e5ce3527718a59ddf4bf7298e6",
-      "commodity": "COPPER",
-      "importance": "HIGH",
-      "title": "BHP doubles down on major SA copper mine expansion plans",
-      "reasonForCodexReview": "HIGH importance",
-      "codexStatus": "PENDING",
-      "source": "InDaily South Australia",
-      "publishedAt": "2026-11-22T22:40:07.000Z"
     },
     {
       "id": "948a88f7cb8ece9d7d6718229e49aa7031906ec44ffdcfa511a331c1f848caf2",
@@ -455,6 +445,16 @@
       "codexStatus": "PENDING",
       "source": "AL Circle",
       "publishedAt": "2026-12-19T17:20:00.000Z"
+    },
+    {
+      "id": "5522dbe080b621a9e517b4b879fc0f273165840425abe020e7eedb7af124ad25",
+      "commodity": "ALUMINUM",
+      "importance": "HIGH",
+      "title": "[글로벌 리스크 예측] 캐나다 알루미늄 관세 20~40%대 전망 26%로 9%p 하락",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "코인리더스",
+      "publishedAt": "2026-12-22T23:05:20.000Z"
     },
     {
       "id": "d6c0ab155a5b3ea55724c02887246dcc1f97c849dabc735436808e8cace6a576",
@@ -717,6 +717,16 @@
       "publishedAt": "2026-12-22T17:24:15.000Z"
     },
     {
+      "id": "1a6f3babb1f5e78441a0de8e0aaa518b9e7681d24f5029bc817fe56e93cb090c",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "[구리 시황] 미국 반도체 수출 규제에 1만2,000달러 붕괴…알루미늄도 하락",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "산업일보",
+      "publishedAt": "2026-12-22T23:44:44.000Z"
+    },
+    {
       "id": "3d6f50be2a3a813984ef7fea74040a3375ccab8516632acfe9f87c54e179041d",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -815,6 +825,16 @@
       "codexStatus": "PENDING",
       "source": "BigGo Finance",
       "publishedAt": "2026-12-22T02:25:00.000Z"
+    },
+    {
+      "id": "dc669885ef7e262cf8b8d374363c9923c2e4ca4418ff17a32beab7a7e566e92e",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Chile files criminal complaint against Anglo American execs over copper mine spill (AAUKF:OTCMKTS)",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Seeking Alpha",
+      "publishedAt": "2026-12-22T23:36:40.000Z"
     },
     {
       "id": "1bd8f18d34874d325e0f232f2e4ab08dd1e57e4cf3bbff45f29802e1f11770f5",
@@ -945,16 +965,6 @@
       "codexStatus": "PENDING",
       "source": "The Lufkin Daily News",
       "publishedAt": "2026-12-21T15:40:51.000Z"
-    },
-    {
-      "id": "ea0e1068f9383dd586e009a36d00541b326e92678a3202b758ebd5954d73a922",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Ero Copper (TSX:ERO) Stock May Be Below Fair Value After Copper Price Slide",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Simply Wall St",
-      "publishedAt": "2026-11-23T01:07:24.000Z"
     },
     {
       "id": "8e33ee9af8de92b1a895d5dbda355de9f59f7fab211f03277dc85c5d899c58e9",
@@ -1897,26 +1907,6 @@
       "publishedAt": "2026-12-08T22:39:00.000Z"
     },
     {
-      "id": "ae08f8b800a3c6600043ab680d08d92fe7575c6f0dd88a0a50d611df7ac96909",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BHP unveils plans to double copper output in South Australia by 2040",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "The Edge Malaysia",
-      "publishedAt": "2026-11-23T01:01:25.000Z"
-    },
-    {
-      "id": "11829f5109d087b60e90eb5e0a2ad177f5b042cf6822d6a1dfc5328a477b7342",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BHP: Copper SA targets 500 ktpa copper by 2035 and up to 650 ktpa by 2040",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "TradingView",
-      "publishedAt": "2026-11-22T21:50:27.000Z"
-    },
-    {
       "id": "6c89b7a56708ac9c556a39bc90f59f48e91a78c2257ab4f5e430d6aaffcddd40",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -2635,46 +2625,6 @@
       "codexStatus": "PENDING",
       "source": "The Media Line",
       "publishedAt": "2026-12-07T08:56:50.000Z"
-    },
-    {
-      "id": "0af81dcafe7b2846f0bf016bcddd858e59a85eaac5583711d084b1e230ea4c1f",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Capstone Copper Corp. Cuts 2026 Production Guidance Floor to 195,000 Tonnes After Pinto Valley Crusher Delay",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "Kalkine",
-      "publishedAt": "2026-11-22T23:15:02.000Z"
-    },
-    {
-      "id": "92af180410b9baa60913f640c9413cf40e3f327092b244a814bacf14149887a7",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BHP Group Hosts Two-Day Copper South Australia Investor and Analyst Site Tour on 23–24 November 2026",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Kalkine",
-      "publishedAt": "2026-11-22T23:15:02.000Z"
-    },
-    {
-      "id": "989e26acf84ce1f18f814beb81463de156d505c1cee7790643057c349a49e0a2",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Nasty period for copper and gold",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Mining News Net",
-      "publishedAt": "2026-11-22T22:58:25.000Z"
-    },
-    {
-      "id": "eae6137d1e97821545f0276ceabb68840239917e27bc7b8f9d4a4ac81f11e434",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Renascor Resources secures funding to chase South Australian copper",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Mining Magazine Australia",
-      "publishedAt": "2026-11-22T22:02:18.000Z"
     },
     {
       "id": "547f98f62b2ff328620c0be1485d60be9a79b3702c9a4d0b5060833d60fd13a4",
@@ -5005,6 +4955,56 @@
       "codexStatus": "PENDING",
       "source": "BigGo Finance",
       "publishedAt": "2026-12-21T13:25:00.000Z"
+    },
+    {
+      "id": "4f21da195b4fe315d5b1aae768c0de8be3139c5d767fc13d8bafeb6b85bf0f09",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "앵글로아메리칸 CEO, 칠레 구리광산 오염에 결국 사과…주가 9% 넘게 급락",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "더구루",
+      "publishedAt": "2026-12-23T00:55:16.000Z"
+    },
+    {
+      "id": "b8fe729cc99f00766fedbd0cfacaa11f5300cfcda7003bf590f1ae376f882cf9",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Lloyds Metals signs agreement to redevelop copper-gold mine in Papua New Guinea",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "TradingView",
+      "publishedAt": "2026-12-22T23:40:54.000Z"
+    },
+    {
+      "id": "d7fb67e780cc6d9a7c00ac450ce1f725605199e413adad83b79ea323a5a6cff9",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Core Critical Metals Closes Oversubscribed $7.07 Million No-Warrant Flow-Through Financing at $0.70, a Premium to Market, to Drill Three Porphyry Copper-Molybdenum Centres at Lucky Mike, British Columbia",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "TradingView",
+      "publishedAt": "2026-12-22T21:30:00.000Z"
+    },
+    {
+      "id": "8caec5d191f3b4bbeaa719d53e492f7bb8175d45b9af49d93892f9fd4308b3a3",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper Prices Rebound as Supply Concerns Boost Markets",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "StreetInsider",
+      "publishedAt": "2026-12-22T21:00:49.000Z"
+    },
+    {
+      "id": "bbb7743126e7e43f548d8e0abc1a11beaf4089f303dd53267b13f203250beb87",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "Squeeze threatens LME aluminium benchmark status, sources say",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Reuters",
+      "publishedAt": "2026-12-22T12:44:58.000Z"
     }
   ]
 }
