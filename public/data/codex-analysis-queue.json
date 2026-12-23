@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:47:10.297Z",
+  "generatedAt": "2026-12-23T07:55:45.880Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -65,6 +65,16 @@
       "codexStatus": "PENDING",
       "source": "임팩트온",
       "publishedAt": "2026-12-21T01:04:00.000Z"
+    },
+    {
+      "id": "98a7009068a9dba90afee4a61407fdfd93e4fba85dfe1fffa14ff1b242d622e7",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "민주콩고, '무더기 구리 수출 금지'서 한발 물러나…코발트는 여전히 봉쇄",
+      "reasonForCodexReview": "HIGH importance; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "더구루",
+      "publishedAt": "2026-12-23T01:56:09.000Z"
     },
     {
       "id": "429866f6707505a935abf6e0ad092b807ae6add9b067ac2b6426c368f90d0d95",
@@ -507,16 +517,6 @@
       "publishedAt": "2026-12-22T04:10:00.000Z"
     },
     {
-      "id": "66c0829d2ac2cf31bfa801e1195cf0d3df6ae4f9f09e0d7049a61e758683cb62",
-      "commodity": "ALUMINUM",
-      "importance": "HIGH",
-      "title": "[글로벌 리스크 예측] 캐나다산 알루미늄 50% 관세 유지 확률 69%…하루 새 22%p 상승",
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "코인리더스",
-      "publishedAt": "2026-11-23T04:04:54.000Z"
-    },
-    {
       "id": "d8ce86813de31bda69bf62a9dea5619a1265af6e10394323899c434b20d275d5",
       "commodity": "ALUMINUM",
       "importance": "HIGH",
@@ -725,6 +725,16 @@
       "codexStatus": "PENDING",
       "source": "산업일보",
       "publishedAt": "2026-12-22T23:44:44.000Z"
+    },
+    {
+      "id": "b8f56aee6d76c5fdd9dca5619fe38dae3fcabcea548f98c12a93d4dabdbff4d2",
+      "commodity": "MOLYBDENUM",
+      "importance": "MEDIUM",
+      "title": "SMM Molybdenum Flash | Los Bronces Executives Face Criminal Complaint Following Mine Shutdown",
+      "reasonForCodexReview": "Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "Shanghai Metals Market",
+      "publishedAt": "2026-12-23T02:00:00.000Z"
     },
     {
       "id": "3d6f50be2a3a813984ef7fea74040a3375ccab8516632acfe9f87c54e179041d",
@@ -1115,6 +1125,16 @@
       "codexStatus": "PENDING",
       "source": "Latin America Reports",
       "publishedAt": "2026-12-22T16:10:52.000Z"
+    },
+    {
+      "id": "6e3027bb6b33c5cc7667b4066e463ee0e931abe1bdb27ae93b250ccf4c45cb9b",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Chile files criminal complaint over discharges from Los Bronces copper mine",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Goa Chronicle",
+      "publishedAt": "2026-12-23T05:16:40.000Z"
     },
     {
       "id": "3e51a7748f0274329dd11d7d962f8242cabe553128982159aeb0876df2df3c7f",
@@ -1817,6 +1837,16 @@
       "publishedAt": "2026-12-22T08:28:21.000Z"
     },
     {
+      "id": "af902c169013630fff47b7787e25fb4f9ad5c4e0806c4af7a57b73d0273e6854",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "칠레 수도 식수원에 구리 광산 오염수… 채굴 차질에 세계 공급망 '흔들'",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "한국일보",
+      "publishedAt": "2026-12-23T02:21:00.000Z"
+    },
+    {
       "id": "7132269689c5a4da10bf08c8d10a553061a7f6a4603fe7f00f1cf5c40b99fc40",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -1925,56 +1955,6 @@
       "codexStatus": "PENDING",
       "source": "marketscreener.com",
       "publishedAt": "2026-11-23T08:24:44.000Z"
-    },
-    {
-      "id": "a961ff22cab93d0c94b2c3a9fe2ae4001223ec252bce0f83dcd65eba6882940f",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BHP outlines huge SA copper expansion",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Mining Magazine",
-      "publishedAt": "2026-11-23T07:51:30.000Z"
-    },
-    {
-      "id": "9be14f44b5f67789445c66c9530c4d87ac2cfa6fa96b82a8eff7e9c103e8ac98",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BHP unveils $17.4bn plan to double South Australian copper output by 2040",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Mining Weekly",
-      "publishedAt": "2026-11-23T06:42:00.000Z"
-    },
-    {
-      "id": "5d9fe3ff91b08b2934071c824d929f4096a75cca070cf28b15a05270e484c256",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "LME copper briefly falls below $12,000 a ton as tech selloff deepens",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Investing.com",
-      "publishedAt": "2026-11-23T06:07:10.000Z"
-    },
-    {
-      "id": "68a722e9f96a08f3373da6bed1f240608d28c4ba442f00624b1e439162be96e6",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "Alcoa Corporation (ASX:AAI): Third-Quarter Cash Flow and Aluminium Output Shape 2026 Update",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Kalkine",
-      "publishedAt": "2026-11-23T05:18:00.000Z"
-    },
-    {
-      "id": "a89ac1a7ede0ea269541cc58dfb60e8925a99676e17ff39cf01530575108c7be",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "LME Aluminium Draws Fresh Attention as Prices Diverge From Other Base Metals",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "kalkine.co.uk",
-      "publishedAt": "2026-11-23T05:15:00.000Z"
     },
     {
       "id": "a2b9504e9c490c9677893cf1c091e99f789f846b7f7bfaab682237110905eb3c",
@@ -2645,46 +2625,6 @@
       "codexStatus": "PENDING",
       "source": "www.marketscreener.com",
       "publishedAt": "2026-11-23T09:36:22.000Z"
-    },
-    {
-      "id": "20a0ff4b6802d4f4772aa49074df3c4f616542bc686014d7073a591e772622cd",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "World’s largest miner unveils US$17.4b plan to double South Australian copper output by 2040",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "The Straits Times",
-      "publishedAt": "2026-11-23T07:33:00.000Z"
-    },
-    {
-      "id": "58bec6c61c2fa57f48b9f098d482f5205597c6d08faa0e373c87b2dc447c5ad4",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Polycab share price target cut 11% by ICICI Securities; Copper sell-off continues - CNBC TV18",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "LinkedIn",
-      "publishedAt": "2026-11-23T07:04:21.000Z"
-    },
-    {
-      "id": "94598b440758be1ef6cfa5802bdd81bab7afe42728060bcadd53f3124ca8bf85",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "REG - Kefi Gold and Copper - Statement re Share Price Movement",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "TradingView",
-      "publishedAt": "2026-11-23T07:00:00.000Z"
-    },
-    {
-      "id": "2254b2ff9b84727b8bb94369e73ecd342adf7d196bb24c6309a17a7a5b6b0801",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Copper rises after last week’s 9% drop on AI demand concerns By Investing.com",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Investing.com South Africa",
-      "publishedAt": "2026-11-23T06:49:55.000Z"
     },
     {
       "id": "9280573489c6518f78dc6fe9a51b2338fa39411321e2894a941f7b9166621aff",
@@ -4967,16 +4907,6 @@
       "publishedAt": "2026-12-23T00:55:16.000Z"
     },
     {
-      "id": "b8fe729cc99f00766fedbd0cfacaa11f5300cfcda7003bf590f1ae376f882cf9",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Lloyds Metals signs agreement to redevelop copper-gold mine in Papua New Guinea",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "TradingView",
-      "publishedAt": "2026-12-22T23:40:54.000Z"
-    },
-    {
       "id": "d7fb67e780cc6d9a7c00ac450ce1f725605199e413adad83b79ea323a5a6cff9",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -4987,14 +4917,64 @@
       "publishedAt": "2026-12-22T21:30:00.000Z"
     },
     {
-      "id": "8caec5d191f3b4bbeaa719d53e492f7bb8175d45b9af49d93892f9fd4308b3a3",
+      "id": "e7031ba04579885830ab777331df86c5aaab72d1ce5384cfa8e956f6e69718a0",
       "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "Copper Prices Rebound as Supply Concerns Boost Markets",
+      "title": "Copper Kings girls advance thanks to stout defense",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "StreetInsider",
-      "publishedAt": "2026-12-22T21:00:49.000Z"
+      "source": "The Mining Gazette",
+      "publishedAt": "2026-12-23T07:04:58.000Z"
+    },
+    {
+      "id": "3f7b2f3aa89d5adcbe75fc779a6d11039a916b7ad41f4c8c5dcce46a44ede9af",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "Vedanta Aluminium Share Price Trades Flat After ₹3,400 Crore Buyback Approval; Stock Down 34% Since Listing",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Kotak Neo",
+      "publishedAt": "2026-12-23T06:13:58.000Z"
+    },
+    {
+      "id": "d491572cf50f0eae189c2c17af5021f2e820c117baa6fc75823e5d92233c9efa",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "AI 붐에 구리 부족 전망…채굴 늘리는 칠레 광산",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "조선일보",
+      "publishedAt": "2026-12-23T04:09:39.000Z"
+    },
+    {
+      "id": "47a86a731ba6e54e6efadbd68747270ad1600f5fc53659b2d764fb0a227f724f",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Rio Tinto ups stake in Argentine copper project",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "LatinFinance",
+      "publishedAt": "2026-12-23T03:47:36.000Z"
+    },
+    {
+      "id": "949659338f9b5f70ba36a18a20f11cf3997012da21f22ff0973be425191b653f",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Polypropylene Glycol Frother Market Growth Backed by Rising Copper and Gold Mining Output and Flotation Demand in 2035 - News and Statistics",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "IndexBox",
+      "publishedAt": "2026-12-23T03:16:16.000Z"
+    },
+    {
+      "id": "c4d342fb8e6fe4347fbb581dfe54e5e35d2d82d7c901aa9904988efb8d0357d9",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "DEQ: Proposed Blue Copper project on private land near Avon simpatico with Montana Mining Act",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Bozeman Daily Chronicle",
+      "publishedAt": "2026-12-23T02:40:00.000Z"
     },
     {
       "id": "bbb7743126e7e43f548d8e0abc1a11beaf4089f303dd53267b13f203250beb87",
@@ -5005,6 +4985,26 @@
       "codexStatus": "PENDING",
       "source": "Reuters",
       "publishedAt": "2026-12-22T12:44:58.000Z"
+    },
+    {
+      "id": "a1ee5b12ed7a2095eb4d9ca5485b0b6da8d32b79d3087c325875c86f7234138b",
+      "commodity": "MOLYBDENUM",
+      "importance": "MEDIUM",
+      "title": "중국 주취안강철 STS 부문, 1월분 페로몰리브덴 구매 추진",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "스틸데일리",
+      "publishedAt": "2026-12-22T23:16:24.000Z"
+    },
+    {
+      "id": "b8fe729cc99f00766fedbd0cfacaa11f5300cfcda7003bf590f1ae376f882cf9",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Lloyds Metals signs agreement to redevelop copper-gold mine in Papua New Guinea",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "TradingView",
+      "publishedAt": "2026-12-22T23:40:54.000Z"
     }
   ]
 }
