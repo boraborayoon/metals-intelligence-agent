@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:54:08.976Z",
+  "generatedAt": "2026-12-24T16:31:17.323Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -15,6 +15,16 @@
       "codexStatus": "PENDING",
       "source": "KMVU FOX 26 Medford",
       "publishedAt": "2026-12-21T17:46:27.000Z"
+    },
+    {
+      "id": "59f5031c654ab59381a3c23d0db33c703dbc9d329e3aed2dbf6eb573c3fff582",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "Copper Price Forecast: Rebound Builds as Chile Extends Mine Shutdown",
+      "reasonForCodexReview": "HIGH importance; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "FXEmpire",
+      "publishedAt": "2026-12-24T10:47:27.000Z"
     },
     {
       "id": "f891dcbc97efa6ba50c099c3eed4cbdd6a9f5496bb48582f144fd19481846202",
@@ -247,16 +257,6 @@
       "publishedAt": "2026-12-16T00:56:27.000Z"
     },
     {
-      "id": "8ab9780c5ed978e90fd5d395bcf1bd692218e79bf5a8797b7943867ce18e6ca1",
-      "commodity": "COPPER",
-      "importance": "HIGH",
-      "title": "Glencore remains a 'buy' at Deutsche Bank despite price target cut as copper growth takes centre stage",
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "Yahoo Finance UK",
-      "publishedAt": "2026-11-24T12:30:00.000Z"
-    },
-    {
       "id": "6f1ea6c049d265a4de2e8a6475ccc3a14cdacd9669c48d8832ef57306314d31d",
       "commodity": "ALUMINUM",
       "importance": "HIGH",
@@ -285,6 +285,16 @@
       "codexStatus": "PENDING",
       "source": "TradingView",
       "publishedAt": "2026-12-21T07:54:00.000Z"
+    },
+    {
+      "id": "acab610a1e5801f1adabac8ca1fdad75ad80ebf91c3e202212bf389606e50b92",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "Copper climbs on Chilean mine halt, US-China trade truce",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "TradingView",
+      "publishedAt": "2026-12-24T10:33:19.000Z"
     },
     {
       "id": "f9f7b98217a9c609e0a9d97650865ce0d44e87ac37e3938216a4766663ca4cea",
@@ -495,16 +505,6 @@
       "codexStatus": "PENDING",
       "source": "France 24",
       "publishedAt": "2026-12-19T17:47:34.000Z"
-    },
-    {
-      "id": "100a5a81b0b8de6541b283eb84146eb5b991eb90aed577e9e7d206ba64889523",
-      "commodity": "COPPER",
-      "importance": "HIGH",
-      "title": "BHP Maps Out Major Expansion of South Australian Copper Production",
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "The Assay",
-      "publishedAt": "2026-11-24T09:18:22.000Z"
     },
     {
       "id": "db56509ebf0237055ff580984bd3b4778187a4aad9b00c306f04fba264045476",
@@ -767,14 +767,24 @@
       "publishedAt": "2026-12-24T02:21:30.000Z"
     },
     {
-      "id": "3d6f50be2a3a813984ef7fea74040a3375ccab8516632acfe9f87c54e179041d",
-      "commodity": "ALUMINUM",
+      "id": "e27ec0d179ae1e9bd029f3b654d3d9e4a6a4f53612f432f7bd77adb8a347b56c",
+      "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "Rio Tinto provides update on New Zealand Aluminium Smelter",
-      "reasonForCodexReview": "Rule direction is unclear",
+      "title": "콩고민주공화국, 구리 수출 규제 일부 해제…中 공급망 불안 완화",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
       "codexStatus": "PENDING",
-      "source": "Aluminium International Today",
-      "publishedAt": "2026-11-24T12:26:29.000Z"
+      "source": "국제통상신문",
+      "publishedAt": "2026-12-24T15:01:00.000Z"
+    },
+    {
+      "id": "1b0ca68776f3fc6322f42900428f0cba5857235413ede6d5baee8bf2929cabf3",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "Average global copper prices surge 35.6% as US stockpiles copper and African nation approves $258 million energy expansion",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "Business Insider Africa",
+      "publishedAt": "2026-12-24T10:07:06.000Z"
     },
     {
       "id": "012649e798b50e3c04b99fdca89952d46f79b68e515baf4669cb1c01ebaced8b",
@@ -895,6 +905,16 @@
       "codexStatus": "PENDING",
       "source": "WSJ",
       "publishedAt": "2026-12-24T07:45:00.000Z"
+    },
+    {
+      "id": "42ea9b49ba058596e1b2d082d58e74d2170a20ca19b19bfa3db0c7de5057f9c3",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Chile orders Anglo American’s Los Bronces copper mine shut until it can operate safely",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "IntelliNews",
+      "publishedAt": "2026-12-24T12:45:02.000Z"
     },
     {
       "id": "1bd8f18d34874d325e0f232f2e4ab08dd1e57e4cf3bbff45f29802e1f11770f5",
@@ -1205,16 +1225,6 @@
       "codexStatus": "PENDING",
       "source": "Goa Chronicle",
       "publishedAt": "2026-12-23T05:16:40.000Z"
-    },
-    {
-      "id": "2e7c2180efaad0042cbce7d68a27108c5fcd09e0f13938e23bda370c79416aa5",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Urges the Government to Take Ownership Stake in the Nussir Copper Mine",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "High North News",
-      "publishedAt": "2026-11-24T14:35:52.000Z"
     },
     {
       "id": "ded7789ec625a50c664a129295437b985442078a471259b8fd61b6627df3bb40",
@@ -1937,6 +1947,16 @@
       "publishedAt": "2026-12-24T08:00:00.000Z"
     },
     {
+      "id": "e779be754c1f07f85229ce2276dd23eb902abfd60e2310261adbb1237fd984de",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Los Bronces copper mine spill fallout timeline",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Startup Fortune",
+      "publishedAt": "2026-12-24T14:25:50.000Z"
+    },
+    {
       "id": "7132269689c5a4da10bf08c8d10a553061a7f6a4603fe7f00f1cf5c40b99fc40",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -2035,6 +2055,16 @@
       "codexStatus": "PENDING",
       "source": "Yahoo",
       "publishedAt": "2026-12-22T23:37:41.000Z"
+    },
+    {
+      "id": "2281f5ae0e7f9df94b7e657f9674167cc4ccb0b52c6f91b3d849d41bf345c19f",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "LME aluminium price drops to $2,770/t as Asian Ref Price slips 2.16% on Dec 23",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "AL Circle",
+      "publishedAt": "2026-12-24T05:25:00.000Z"
     },
     {
       "id": "9ff24e7b07cb6b37b8799d23120a6a91939dc630e473c01041627242dd70681d",
@@ -2357,6 +2387,16 @@
       "publishedAt": "2026-12-23T16:50:00.000Z"
     },
     {
+      "id": "d7a2c7f1fb17c2701f648d04d41b39867e22e97486dad45c391b6d8e03132c4a",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "Vedanta Aluminium clears ₹34bn buyback for primary aluminium production",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "AL Circle",
+      "publishedAt": "2026-12-24T11:15:00.000Z"
+    },
+    {
       "id": "5f5873edd844a9755a40f6a1519a4fbffde972a2dcc528ec2f02956cbe6e94cd",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -2677,36 +2717,6 @@
       "publishedAt": "2026-12-07T08:56:50.000Z"
     },
     {
-      "id": "f14ec49cf2362edbc9cbf74f3be25c17bd9e2d97d3d4ea9d6c7604369c6a030f",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Industrial, mining projects worth $9b defined for copper industry development",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Tehran Times",
-      "publishedAt": "2026-11-24T12:21:32.000Z"
-    },
-    {
-      "id": "f3a48e073bf436d2c7ca29dc26fa74b8a3607282fbfdaf9569584c881a21aa5c",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Copper price drops about 3.5% after renewed volatility tied to artificial intelligence stocks",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Traders Union",
-      "publishedAt": "2026-11-24T12:07:23.000Z"
-    },
-    {
-      "id": "90d7e8f76d4d554afe74bce0904f0e69e0a4a3cf3392b738dade43d316c2b5a9",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Tech sector rout weighs on Copper price as seller pressure persists",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Traders Union",
-      "publishedAt": "2026-11-24T09:24:30.000Z"
-    },
-    {
       "id": "0f53e11d429c2f621bfd6f2c7b578ea5559fd8cdfc440e84eac10c5bd056f7a6",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -2725,16 +2735,6 @@
       "codexStatus": "PENDING",
       "source": "TradingView",
       "publishedAt": "2026-11-24T17:15:55.000Z"
-    },
-    {
-      "id": "39aeec8bc7ef5f977dffa7112e528a07d730f7703d5138510e99aee2dd7bad25",
-      "commodity": "TIN",
-      "importance": "MEDIUM",
-      "title": "AI 관련 상승세가 주춤하면서 구리와 주석 가격이 급락했다",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "TradingView",
-      "publishedAt": "2026-11-24T16:10:28.000Z"
     },
     {
       "id": "81594f42c767dd356bd739719fb495d7444a57dbbae30a184ef324148ed60d37",
@@ -4927,6 +4927,56 @@
       "publishedAt": "2026-12-23T22:58:00.000Z"
     },
     {
+      "id": "c4939b9cfee4210e54862674e12af12ace860123566c547a7b751d92a2df5896",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "알루미늄 재고난에 LME 네 번째 개입…단기 가격차 상한 0.5%→0.25%｜Global Money Club",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "중앙일보",
+      "publishedAt": "2026-12-24T15:49:47.000Z"
+    },
+    {
+      "id": "271c68999759c1070007d9283d4b7584c926d77772f1da95572ce107e7b769d4",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Three Points Copper Inc (RLC0.MU) stock price, news, quote and history",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Yahoo Finance UK",
+      "publishedAt": "2026-12-24T10:59:03.000Z"
+    },
+    {
+      "id": "757a7aa47690fdc8bd5efedf2606b11e666078d74a791a7367b7392ac0daa657",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Tight Copper Supply Gives Chinese Sellers Pricing Power Despite Weak Demand",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Crux Investor",
+      "publishedAt": "2026-12-24T08:55:51.000Z"
+    },
+    {
+      "id": "e0e58247308b303de66765c72762b55651c1919f24b2489c1d0eeebc2486bfd5",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Chilean police clash with protestors over copper mine spill",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-24T06:55:29.000Z"
+    },
+    {
+      "id": "a103312bce33de6f0083c559dbaaf0960241918373f9be02435819133df43b96",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "China’s unwrought aluminium trade in Jan-Oct 2026: Russia holds 1.94Mt import lead as Japan tops exports",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "AL Circle",
+      "publishedAt": "2026-12-24T10:01:50.000Z"
+    },
+    {
       "id": "0f48d57f53c02dca36a9ab8a1f511ea6394676a2ff07940a76925f4cdfff48b5",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -4947,16 +4997,6 @@
       "publishedAt": "2026-12-24T06:00:00.000Z"
     },
     {
-      "id": "3f1f25d77dd2401892511070d6c9748bb00d5d564a53de5b8a0b11181e5eae70",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "China's Copper Smelters Skip Fee Guidance For Eighth Straight Quarter",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "Finimize",
-      "publishedAt": "2026-12-24T08:47:58.000Z"
-    },
-    {
       "id": "7070e5fc9abbb901f91f7d43b12136db5a9800a5726fc7c43f400ad9ab595c5c",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -4965,46 +5005,6 @@
       "codexStatus": "PENDING",
       "source": "TradingView",
       "publishedAt": "2026-12-23T17:36:50.000Z"
-    },
-    {
-      "id": "a51e338c4b4a3b8fea48d812540321419c7b64ffaedea442d1b7779e6dfc1048",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "[알루미늄 시황] 공급 확대 우려에 15개월 만의 최저…LME 재고 5,600톤 증가",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "산업일보",
-      "publishedAt": "2026-12-23T21:56:59.000Z"
-    },
-    {
-      "id": "7e86b024406d4b6557e66b80e683ad7ea071071ae652ed4773e1392f474da6d9",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "First Nation in B.C. going to court over province's stance on copper and gold mine",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "CBC",
-      "publishedAt": "2026-12-23T20:37:01.000Z"
-    },
-    {
-      "id": "4a31d3420af9e95448051b8a55e2ceec1320512c47c244316d0d8947a468e0ab",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "LME 알루미늄 웃돈, 하루 새 56% 축소…재고 375톤 감소",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "토큰포스트",
-      "publishedAt": "2026-12-23T16:29:34.000Z"
-    },
-    {
-      "id": "54cac2348b41b207343e7c5179eb19875cf6e9ab258806fe525ada388054da70",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Gunnison Copper's Johnson Camp hits 112% of nameplate capacity",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "StreetInsider",
-      "publishedAt": "2026-12-23T11:51:10.000Z"
     }
   ]
 }
