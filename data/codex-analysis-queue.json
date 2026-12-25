@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:36:58.305Z",
+  "generatedAt": "2026-12-25T21:38:12.600Z",
   "items": [
     {
       "id": "cabc8b685af9a55757dec20f0623e0b9e7fdab9910ad51a57f3cdca23764a936",
@@ -2477,7 +2477,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-25T16:36:58.305Z",
-      "updatedAt": "2026-12-25T16:36:58.305Z",
+      "updatedAt": "2026-12-25T21:38:12.600Z",
       "analyzedAt": null
     },
     {
@@ -9139,48 +9139,6 @@
       "analyzedAt": null
     },
     {
-      "id": "961c66af51d8b7b04d237a0f660654f643ada4af1a00cd1a0009ce3e866cc3a7",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "New US tariff on China threatens Chile and Peru copper earnings",
-      "summary": "New US tariff on China threatens Chile and Peru copper earnings BNamericas",
-      "source": "BNamericas",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZm1lRGlpcElfR2xkWUo1U2tINm5IV0x3cnpIeUtUc2l2dHhwdmJOWkhzc2tvMjJmMFdsX0VtbWVDb1VvUTFBam16TXZXSFdNLW82TDlTUFp1bGlIR3dnLUxXbDNSSy1BZ0o2NHFZNWgxb1ZoRm5pYVVaeFpSM0RoT0R1emlKRTBEam9FdWhjZHBoMktaYXAtRDl3TUZ1dW1yVmlTQQ?oc=5",
-      "publishedAt": "2026-11-25T20:50:56.000Z",
-      "priority": 35,
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Tariff",
-        "categories": [
-          "TARIFF",
-          "CHINA",
-          "EARNINGS"
-        ],
-        "region": "Chile",
-        "regions": [
-          "Chile",
-          "Peru",
-          "China"
-        ],
-        "summary": "New US tariff on China threatens Chile and Peru copper earnings BNamericas",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-25T22:34:16.709Z",
-      "updatedAt": "2026-11-25T22:34:16.709Z",
-      "analyzedAt": null
-    },
-    {
       "id": "4d319f7be9aab517192342ddc0efab1f54b9ec468b4b007b7cf8dcbad9d363c1",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -10341,151 +10299,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-07T13:31:19.711Z",
       "updatedAt": "2026-12-08T03:12:36.139Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "b55bae9576bc3a6fa6732e2a6d5dedf45b44d962215d575c7d418b83af870ca6",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Mining Co. Reports 70.91% Copper Equivalent in Minnesota's Tamarack Vault Zone",
-      "summary": "Mining Co. Reports 70.91% Copper Equivalent in Minnesota's Tamarack Vault Zone Streetwise Reports",
-      "source": "Streetwise Reports",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOemk2eUxka1htZkRPY3VUc2R2ekd3TXozWHVXWGJGQmFRZGFHemlhZGNKdThsNEU4TjNSLVgwc3pVSGJkcXZwWVFrVGpDcU9HeDBEX3pFUnpPc3E5WEJSN3pQdWs5NmxKajlDb0lrUV9tYm1FR0tPaVdCTV8weE51V0lDWnRsRXRndDFXa2R5M3FwSjdocWp2MEo0Nlp4MWpFSHVlMG9kVGFsSmJaS1UzSXd6UVA4SGc5RzJUM2F3LWRfcmprMmtqNGIxLUpKUQ?oc=5",
-      "publishedAt": "2026-11-25T21:08:00.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE",
-          "LOGISTICS"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Mining Co. Reports 70.91% Copper Equivalent in Minnesota's Tamarack Vault Zone Streetwise Reports",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-25T22:34:16.709Z",
-      "updatedAt": "2026-11-25T22:34:16.709Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "043b8386135eab9151a4c8f6924e7fd70b086991b22dca88ada6d8ecdc25dcba",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Carmacks copper zone reaches 700 meters",
-      "summary": "Carmacks copper zone reaches 700 meters North of 60 Mining News",
-      "source": "North of 60 Mining News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS0ZVYWwtRnNJVkVta0lRajZZSkZsemdQT1NIRXAzclpnVnVieFlDYk95MldqOGN1bW5tSldfZGo5QjRRcVRhZ3hONDRxTWYyQlhTVE9RaXZSMjU2NjNBbERJZ1ZvRDVVRi1wdUktREJmOTNmU2FKcUU5QWxmeGNzV0l6YmYwTEs1Rkt5NXRDZURvZ3gyb3hXanZKOGZwUEExZTRGUm4yTXF3eFU5c1pKaW05VkVQSG1v?oc=5",
-      "publishedAt": "2026-11-25T20:50:58.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Carmacks copper zone reaches 700 meters North of 60 Mining News",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-25T22:34:16.709Z",
-      "updatedAt": "2026-11-25T22:34:16.709Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "f4a69d7744ab8929c555504e8d82c8bb88df89c1a78a89f5bf7bf90b4a6da08e",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "구리 가격이 11개월 만에 최저 수준으로 폭락했다.",
-      "summary": "구리 가격이 11개월 만에 최저 수준으로 폭락했다. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTlQY0laX2NFc2k3SmFJdkpLUHFfaDc1V242dE92S2I0VGMwUEVQVklnbFN5bjEyeHE1WUVjUVljTHM1a0hpeWZEbV9xZDVTRlpaMEpJNHpNdENkVnZnR1VVNml0SHEyRGhHb2Q2a2RtVHV2UllXWGYwODRYTlJIUGtMVjJrUWVj?oc=5",
-      "publishedAt": "2026-11-25T17:28:34.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "구리 가격이 11개월 만에 최저 수준으로 폭락했다. Vietnam.vn",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-25T22:34:16.709Z",
-      "updatedAt": "2026-11-25T22:34:16.709Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "9d2a3a4401b28626a8a7f87a3eaa64a56eed2fde30061109e8b4358215eb2fe8",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "스프로트 투자위, 마리마카 칠레 구리광산 금융안 승인",
-      "summary": "스프로트 투자위, 마리마카 칠레 구리광산 금융안 승인 비건뉴스",
-      "source": "비건뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XLWRzVnBReW0zaWd2d2VDM3puaTljUGVUel9SNmR3V1NiTndKVUZaalhJT0hqUGtaWGFSSXRITXlrTzc4MGFoejBoNmtWdzhCQV9hamxaVXU1Y3UxRERVbEVQZkhCUQ?oc=5",
-      "publishedAt": "2026-11-25T16:37:40.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "스프로트 투자위, 마리마카 칠레 구리광산 금융안 승인 비건뉴스",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-25T22:34:16.709Z",
-      "updatedAt": "2026-11-25T22:34:16.709Z",
       "analyzedAt": null
     },
     {
@@ -18650,7 +18463,121 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-25T16:36:58.305Z",
-      "updatedAt": "2026-12-25T16:36:58.305Z",
+      "updatedAt": "2026-12-25T21:38:12.600Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "963f51af2eb66b4e297e25f37ff59dc07c188db23d01d82ea9579918f48d4cdf",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Critical Copper Mining Corp. Market Cap – CSE:CCCU",
+      "summary": "Critical Copper Mining Corp. Market Cap – CSE:CCCU TradingView",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CZHJ2ZUdMWV96ZFg0WnpQR1l1bkpTdExSYUZHTk95MzdEZ3VmblJtNkM1aDRlSUUzdnpZOE0yTDJ5RVpnbVVkdm9Vd3d0LU16SWhDLW5WVFdCNXVnZHNoSmx2aUI1elNwM0w5MGNxc0NqaGNlR3c?oc=5",
+      "publishedAt": "2026-12-25T18:59:12.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Critical Copper Mining Corp. Market Cap – CSE:CCCU TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-25T21:38:12.600Z",
+      "updatedAt": "2026-12-25T21:38:12.600Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "2037acec5862eeb9c665a01ddf13534d273d63d693c3031c0d728c261082c9ab",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "칠레 구리광산 산성용액 유출 비상…농경지 3만2천㏊ 영향",
+      "summary": "칠레 구리광산 산성용액 유출 비상…농경지 3만2천㏊ 영향 연합뉴스",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44SVRUNHpuR2hUQ1ZhRHVUakIxeE5VTkFlLWNwelItNE5ybzI3dUVFXzFoX1I0Z0U0dlJtUEQtWkFDUFRBN3c2bkx6YkJteV9LZHFjTFVPVmNyNVHSAWBBVV95cUxQcVlueDN4Q0pyR3cwUTBHeXozWEtGYTJYQTZZMlpfM3owdnBtWjVhUTJCY0RKeG8zbmd0SVlnREVzdUdsZVBURDR2blVxdXpPYlI2YUtJWlZLVVgtak83alg?oc=5",
+      "publishedAt": "2026-12-25T16:29:26.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "칠레 구리광산 산성용액 유출 비상…농경지 3만2천㏊ 영향 연합뉴스",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-25T21:38:12.600Z",
+      "updatedAt": "2026-12-25T21:38:12.600Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "2fc3ce73644e816797deb31637e63894c5bef164575d3af63057799646758cf4",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "김민교 '교톰사고' vs 스맵 '낙구리방범대' SOOP 'SLL WINTER' 결승 24일 티켓 예매 시작",
+      "summary": "김민교 '교톰사고' vs 스맵 '낙구리방범대' SOOP 'SLL WINTER' 결승 24일 티켓 예매 시작 게임포커스",
+      "source": "게임포커스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94bzI4eThLQlp0SEgzRGg1c2FqbWt3bXNiR1B2c0treXFjbGF0Snc0RXpZTFRGZFhiT3hvaGlPZ2xBbDl3UEtNQi02TjB1cWthcUhMXzMyVnI3MHdvTDcwbw?oc=5",
+      "publishedAt": "2026-12-24T07:20:33.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Operational Accident",
+        "categories": [
+          "ACCIDENT"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "김민교 '교톰사고' vs 스맵 '낙구리방범대' SOOP 'SLL WINTER' 결승 24일 티켓 예매 시작 게임포커스",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "사고"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk"
+        ],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-25T21:38:12.600Z",
+      "updatedAt": "2026-12-25T21:38:12.600Z",
       "analyzedAt": null
     },
     {
@@ -18732,7 +18659,81 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-25T16:36:58.305Z",
-      "updatedAt": "2026-12-25T16:36:58.305Z",
+      "updatedAt": "2026-12-25T21:38:12.600Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "220335fdbf4949f22cd76779b4fbe96a62457e435bccfff869b84a579ce02ceb",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "Glencore keeps Rio Tinto M&A open in aluminium, critical minerals market",
+      "summary": "Glencore keeps Rio Tinto M&A open in aluminium, critical minerals market AL Circle",
+      "source": "AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNay0tdmJTakEzSjJudDV5dzYzY0ZFbWVhMjNaZTJWYzRjVE96bk9ZOVRqVGFmUTAyQUYxMGJqNE0tUENnQnltXzRyVGFzOHA4Tm5aRW80cmpqWnhWTmhZUHI3Z1U5b3h3T21SZ05ObWdkV245bmJLM1NQTllxWGpuaG9CUUVYV2lsaG5EWEViUjVKT2I0OTNKSWJiNzZOcG1qMUxkSnl5ZVh3VVdJ?oc=5",
+      "publishedAt": "2026-12-25T09:45:00.000Z",
+      "priority": 30,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Glencore keeps Rio Tinto M&A open in aluminium, critical minerals market AL Circle",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-25T21:38:12.600Z",
+      "updatedAt": "2026-12-25T21:38:12.600Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "6d3c819ad88f1d2595eb526b2577da8c7ed12ea3fe46eecefa69090a7ab34b50",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "Japan's Aluminum Import Premium Falls 51%",
+      "summary": "Japan's Aluminum Import Premium Falls 51% Finimize",
+      "source": "Finimize",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HVG84SVZ0b0RPNHRQamN4R1Q2NzlOUjVEbTRueVBwLV9PZmtLSFp0UF9IbC1BbGNLQ0FYX1o0Y0NKakdhb2RhVUFYNFljTERqd1pkbl9ZMEZrTlJ2dzZBOXhFTEN5TXp2aEU0cXRWX3FBb3Bza1c4?oc=5",
+      "publishedAt": "2026-12-25T09:32:17.000Z",
+      "priority": 30,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "PRICE",
+          "LOGISTICS",
+          "IMPORT"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Japan's Aluminum Import Premium Falls 51% Finimize",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-25T21:38:12.600Z",
+      "updatedAt": "2026-12-25T21:38:12.600Z",
       "analyzedAt": null
     }
   ]
