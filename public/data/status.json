@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T21:38:12.600Z",
-  "nextScheduledRun": "2026-12-25T22:08:12.600Z",
+  "lastUpdated": "2026-12-26T01:48:39.758Z",
+  "nextScheduledRun": "2026-12-26T02:18:39.758Z",
   "agentStatus": "OK",
   "telegramStatus": "OK",
   "kakaoStatus": "DISABLED",
@@ -19,7 +19,7 @@
     {
       "name": "Google News Metals KO",
       "status": "OK",
-      "count": 100
+      "count": 98
     },
     {
       "name": "International Tin Association",
@@ -28,11 +28,11 @@
     }
   ],
   "runStats": {
-    "fetched": 210,
-    "relevant": 64,
-    "duplicates": 38,
-    "analyzed": 26,
-    "ruleAnalyzed": 26,
+    "fetched": 208,
+    "relevant": 62,
+    "duplicates": 37,
+    "analyzed": 25,
+    "ruleAnalyzed": 25,
     "codexPending": 500,
     "sent": 5,
     "failed": 0
