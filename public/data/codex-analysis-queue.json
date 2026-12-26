@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T15:18:24.866Z",
+  "generatedAt": "2026-12-26T19:43:49.316Z",
   "counts": {
-    "PENDING": 495,
+    "PENDING": 500,
     "ANALYZED": 0,
     "SKIPPED": 0
   },
@@ -627,6 +627,16 @@
       "publishedAt": "2026-12-25T10:03:59.000Z"
     },
     {
+      "id": "25c06be961b2da1e21915178aac7c386522482e43047b7191bd6518ef31240c6",
+      "commodity": "ALUMINUM",
+      "importance": "HIGH",
+      "title": "[글로벌 리스크 예측] 카니 ‘해 넘길 수도’…알루미늄 관세 20~40% 확률 37%",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "코인리더스",
+      "publishedAt": "2026-12-26T10:04:18.000Z"
+    },
+    {
       "id": "0f327bcf021d97661e4df65698b939df30c8e4b81e0cbc98e5142ca4a43bbe26",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -1247,6 +1257,16 @@
       "publishedAt": "2026-12-26T01:47:36.000Z"
     },
     {
+      "id": "2acacec63c199092f91053924e3553f72ab773e954f1fcd7fa23c3a5d6968195",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "LME aluminium eases w-o-w as stocks rise and China demand remains subdued",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "BigMint",
+      "publishedAt": "2026-12-26T14:07:20.000Z"
+    },
+    {
       "id": "77fbc7ab14bb9445f14ae20e31a299f3daa97cfbd1b6f4b18be5c68e1c6aea7a",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -1255,16 +1275,6 @@
       "codexStatus": "PENDING",
       "source": "Construction Review",
       "publishedAt": "2026-11-26T22:35:34.000Z"
-    },
-    {
-      "id": "3ffaecd3f9c4a66ca06bfb8939f4c3733933f7ee3ad9f478035f65fe7a2cd35a",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "파나마, 코브레 파나마 재가동 협상 착수...글로벌 구리 공급망 변화 올까",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "국제통상신문",
-      "publishedAt": "2026-11-26T17:32:00.000Z"
     },
     {
       "id": "45ba2700e2d32753f1009ccbbe3502c1ad2a67f1b0bee82854d215c101b02a26",
@@ -2705,16 +2715,6 @@
       "codexStatus": "PENDING",
       "source": "TradingView",
       "publishedAt": "2026-11-26T21:09:42.000Z"
-    },
-    {
-      "id": "123a21b6648a59143d5fa41f49bb4ff36b3e1d9533bf99d342b8f54e9e31cdb4",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Price to sales forward of Copper Fox Metals Inc. – MUN:HPU",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "TradingView",
-      "publishedAt": "2026-11-26T18:20:09.000Z"
     },
     {
       "id": "65f5080fc55c6b3729feae555c3b0db6e72050ee9e07edcfbffb8a376e5dfd05",
@@ -4877,6 +4877,16 @@
       "publishedAt": "2026-12-26T05:16:31.000Z"
     },
     {
+      "id": "ed58dd29b7bdb6c81758dd5a8bd0fbdf51cc0d524a90c038ac3f005019356bde",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "중국 구리 현물 프리미엄 평균 4150위안, 재고 5만톤 밑돌아",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "토큰포스트",
+      "publishedAt": "2026-12-26T17:29:36.000Z"
+    },
+    {
       "id": "a103312bce33de6f0083c559dbaaf0960241918373f9be02435819133df43b96",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -4885,16 +4895,6 @@
       "codexStatus": "PENDING",
       "source": "AL Circle",
       "publishedAt": "2026-12-24T10:01:50.000Z"
-    },
-    {
-      "id": "cbba3a00ad25a38581462f72a3e57e866e17a603cfeced4a04e6767194a8876a",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "DRC Regulator Asks Kamoa Copper to Cancel Open-Pit Mining Tender",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "energynews.pro",
-      "publishedAt": "2026-12-25T09:19:47.000Z"
     },
     {
       "id": "1583d85a2b9307bb57aa9122fbd571ae690df596d36e6d16e06caecb0bb4ed3f",
@@ -4917,16 +4917,6 @@
       "publishedAt": "2026-12-25T09:45:00.000Z"
     },
     {
-      "id": "6d3c819ad88f1d2595eb526b2577da8c7ed12ea3fe46eecefa69090a7ab34b50",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "Japan's Aluminum Import Premium Falls 51%",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Finimize",
-      "publishedAt": "2026-12-25T09:32:17.000Z"
-    },
-    {
       "id": "f48e05f6c37032ad1a82d95a23cffb090eabada6ec2658736ab8102ea909c6ea",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -4937,24 +4927,84 @@
       "publishedAt": "2026-12-26T01:04:38.000Z"
     },
     {
-      "id": "c4939b9cfee4210e54862674e12af12ace860123566c547a7b751d92a2df5896",
+      "id": "4fd216a76f44cce486d3a480019fdc9180403fe6eba8a41dfa894116cc135d87",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
-      "title": "알루미늄 재고난에 LME 네 번째 개입…단기 가격차 상한 0.5%→0.25%｜Global Money Club",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "중앙일보",
-      "publishedAt": "2026-12-24T15:49:47.000Z"
-    },
-    {
-      "id": "b9577850241f7675271a78deb6b3f0c15520ab4fe51d43ef0df51938a9ce0025",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "구리 선물 가격 보합세, $5.49 부근에서 매수세에 힘입어 지지 유지",
+      "title": "PV frame operating rates hold steady with production schedules rebounding slightly; aluminium prices under pressure as the centre shifts lower",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "Traders Union",
-      "publishedAt": "2026-12-24T09:25:49.000Z"
+      "source": "AL Circle",
+      "publishedAt": "2026-12-26T06:27:33.000Z"
+    },
+    {
+      "id": "ca220d43ddcae1a9875a30b09043d66603a2fdc7331697e68a0a52031b155910",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "Learn Why The Bull Case For Century Aluminum Stock Could Change Following Tariff Policy Debate",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "Simply Wall St",
+      "publishedAt": "2026-12-26T02:10:54.000Z"
+    },
+    {
+      "id": "c6db82449c88f3f77e52a306a9b48ca85c52e7d5464fc29b045615f0ea0b8413",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "Some Japanese Buyers Negotiate Sharp Aluminum Premium Cuts, Report Says",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "TradingView",
+      "publishedAt": "2026-12-25T13:49:06.000Z"
+    },
+    {
+      "id": "66a313aa42355a223b344d523be2ed132366c7931785298abdcbce500b012db6",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "China November aluminium profile exports rise 6.6% Y-o-Y; imports up 3.7%",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "AL Circle",
+      "publishedAt": "2026-12-26T08:24:44.000Z"
+    },
+    {
+      "id": "d781a8dab729ca2c8078a65eb6eb686f1dc6d5c85c711cb1f32ee776e8f82be6",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "China's aluminium scrap imports surge in November 2026, Thailand and UK lead sources",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "AL Circle",
+      "publishedAt": "2026-12-26T08:08:20.000Z"
+    },
+    {
+      "id": "cbba3a00ad25a38581462f72a3e57e866e17a603cfeced4a04e6767194a8876a",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "DRC Regulator Asks Kamoa Copper to Cancel Open-Pit Mining Tender",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "energynews.pro",
+      "publishedAt": "2026-12-25T09:19:47.000Z"
+    },
+    {
+      "id": "a267c11491224c5e34b7b9e3c4224b1f0f59577b145bbab76930d070ba58de04",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "China copper smelters group does not set TC/RCs guidance for eighth quarter, sources say",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "Mining.com",
+      "publishedAt": "2026-12-25T03:04:38.000Z"
+    },
+    {
+      "id": "6d3c819ad88f1d2595eb526b2577da8c7ed12ea3fe46eecefa69090a7ab34b50",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "Japan's Aluminum Import Premium Falls 51%",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Finimize",
+      "publishedAt": "2026-12-25T09:32:17.000Z"
     }
   ]
 }

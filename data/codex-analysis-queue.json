@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:18:24.866Z",
+  "generatedAt": "2026-12-26T19:43:49.316Z",
   "items": [
     {
       "id": "cabc8b685af9a55757dec20f0623e0b9e7fdab9910ad51a57f3cdca23764a936",
@@ -2481,6 +2481,42 @@
       "analyzedAt": null
     },
     {
+      "id": "25c06be961b2da1e21915178aac7c386522482e43047b7191bd6518ef31240c6",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "[글로벌 리스크 예측] 카니 ‘해 넘길 수도’…알루미늄 관세 20~40% 확률 37%",
+      "summary": "[글로벌 리스크 예측] 카니 ‘해 넘길 수도’…알루미늄 관세 20~40% 확률 37% 코인리더스",
+      "source": "코인리더스",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0wbE9ZX2RFMkk1WGRnSWNhQk12RWNDQzlGWkMyTUlMMklOVVotYURTN1pzT3QtekNld2VxcUY5ZlUtU3lpdGRfOFJn?oc=5",
+      "publishedAt": "2026-12-26T10:04:18.000Z",
+      "priority": 45,
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "[글로벌 리스크 예측] 카니 ‘해 넘길 수도’…알루미늄 관세 20~40% 확률 37% 코인리더스",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-26T19:43:49.316Z",
+      "updatedAt": "2026-12-26T19:43:49.316Z",
+      "analyzedAt": null
+    },
+    {
       "id": "0f327bcf021d97661e4df65698b939df30c8e4b81e0cbc98e5142ca4a43bbe26",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -4891,6 +4927,45 @@
       "analyzedAt": null
     },
     {
+      "id": "2acacec63c199092f91053924e3553f72ab773e954f1fcd7fa23c3a5d6968195",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "LME aluminium eases w-o-w as stocks rise and China demand remains subdued",
+      "summary": "LME aluminium eases w-o-w as stocks rise and China demand remains subdued BigMint",
+      "source": "BigMint",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc282a1dTNURmVlNMZE9YU1pZVXZTTkYtUU5vNmJ1TlFSMzlWVldnNjFXUWZYSlhlS1c0b2xNLWx4QzZocHhwWjlBWG1VR0lRbl9pNXNDRGpRcVFLM2xEX2o2QnV6VFc5SVdHczJXUERvM00wa19wTUJoYjlHNVI4Z1I0Zl8taWc4ZmxsQndHUFdYYlhncl8xVWJjM252ZkxPb3ZPeURZVXk3NXRFTXBNa0JabkUzYVBPRVJz?oc=5",
+      "publishedAt": "2026-12-26T14:07:20.000Z",
+      "priority": 39,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Demand",
+        "categories": [
+          "DEMAND",
+          "CHINA"
+        ],
+        "region": "China",
+        "regions": [
+          "China"
+        ],
+        "summary": "LME aluminium eases w-o-w as stocks rise and China demand remains subdued BigMint",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-26T19:43:49.316Z",
+      "updatedAt": "2026-12-26T19:43:49.316Z",
+      "analyzedAt": null
+    },
+    {
       "id": "77fbc7ab14bb9445f14ae20e31a299f3daa97cfbd1b6f4b18be5c68e1c6aea7a",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -4912,42 +4987,6 @@
         "region": "Unclear",
         "regions": [],
         "summary": "Latin America Copper Supply Meets AI Build-Out Test Construction Review",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-26T23:20:13.152Z",
-      "updatedAt": "2026-11-26T23:20:13.152Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "3ffaecd3f9c4a66ca06bfb8939f4c3733933f7ee3ad9f478035f65fe7a2cd35a",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "파나마, 코브레 파나마 재가동 협상 착수...글로벌 구리 공급망 변화 올까",
-      "summary": "파나마, 코브레 파나마 재가동 협상 착수...글로벌 구리 공급망 변화 올까 국제통상신문",
-      "source": "국제통상신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZekhIS2VER2VqMmdNY2NRbzZXUFk3aHpIcGpHS1oyVl9VNUw3SFJtb2xWYjFrdWZzTGxpaVhxRFFfVm1DMDY4V1JVSEt5aUpSbjhPZE5BTERBZDhnZW9JVm81cXYwVW5J?oc=5",
-      "publishedAt": "2026-11-26T17:32:00.000Z",
-      "priority": 38,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply",
-        "categories": [
-          "SUPPLY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "파나마, 코브레 파나마 재가동 협상 착수...글로벌 구리 공급망 변화 올까 국제통상신문",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
@@ -10322,42 +10361,6 @@
         "region": "Unclear",
         "regions": [],
         "summary": "Price to earnings forward of Algo Grande Copper Corp. – SWB:KM00 TradingView",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-26T23:20:13.152Z",
-      "updatedAt": "2026-11-26T23:20:13.152Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "123a21b6648a59143d5fa41f49bb4ff36b3e1d9533bf99d342b8f54e9e31cdb4",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Price to sales forward of Copper Fox Metals Inc. – MUN:HPU",
-      "summary": "Price to sales forward of Copper Fox Metals Inc. – MUN:HPU TradingView",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVB0NGpvcVdadk9kN3RxZXJ3b0pGV0Y2VHdGNkJVeUs0N29HMGpqSGxKeWluVEIxQm4wNUZJQnJhTUc1bXl2MVpOU29ic1YtQ0UtYTFFUWZnOHQyVDh2MHlzWGFXQTNGaDhZei1zS1BuMV90aExqNmF2MndVa3dScG5oNlNvd0tyNV9oZC1leDJya29BY2Q1bA?oc=5",
-      "publishedAt": "2026-11-26T18:20:09.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Price to sales forward of Copper Fox Metals Inc. – MUN:HPU TradingView",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
@@ -18251,6 +18254,44 @@
       "analyzedAt": null
     },
     {
+      "id": "ed58dd29b7bdb6c81758dd5a8bd0fbdf51cc0d524a90c038ac3f005019356bde",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "중국 구리 현물 프리미엄 평균 4150위안, 재고 5만톤 밑돌아",
+      "summary": "중국 구리 현물 프리미엄 평균 4150위안, 재고 5만톤 밑돌아 토큰포스트",
+      "source": "토큰포스트",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ySGFSQjJZVVZZMW81dW5JTXVwUDlaa0lTTXFiRFpCMDQ5VFBlVmROU2pCNWhMT3hPN1kwZFV5X2tuRVFOLWNoaW9LOWNDZHVZQ2ZZLW5kc9IBXEFVX3lxTE04RFJSaG1IRTR0TkFFRG1lNU1oUXBSZUFWU0l5dDBGWFF2T1h0Z3UtSTZ2MzlsM2Y4YUZCUlFqcVRUNk5wem1jQ2poYnExZk5KUzJuSm4wNXMzXzFo?oc=5",
+      "publishedAt": "2026-12-26T17:29:36.000Z",
+      "priority": 34,
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Inventory",
+        "categories": [
+          "PRICE",
+          "INVENTORY",
+          "CHINA"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "중국 구리 현물 프리미엄 평균 4150위안, 재고 5만톤 밑돌아 토큰포스트",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-26T19:43:49.316Z",
+      "updatedAt": "2026-12-26T19:43:49.316Z",
+      "analyzedAt": null
+    },
+    {
       "id": "a103312bce33de6f0083c559dbaaf0960241918373f9be02435819133df43b96",
       "commodity": "ALUMINUM",
       "subCommodity": null,
@@ -18291,45 +18332,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-24T16:31:17.323Z",
       "updatedAt": "2026-12-24T16:31:17.323Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "cbba3a00ad25a38581462f72a3e57e866e17a603cfeced4a04e6767194a8876a",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "DRC Regulator Asks Kamoa Copper to Cancel Open-Pit Mining Tender",
-      "summary": "DRC Regulator Asks Kamoa Copper to Cancel Open-Pit Mining Tender energynews.pro",
-      "source": "energynews.pro",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU2NUNlVUUVRlZzAya0llNWFxVHVnenBCMjFzTUlPNVlXOHdBdTB3NUZOaWtJNzQ5MGhKYkJ6TmwxeWhJYkYwOVRqeG9laE04QkozamRHbVZNb1pxMXVRMTdXX1RmRV90LWNvT2RlTk1STFVHUnN4aFMxSm9yb2VMUTFUQjJiMUk0clVVRlF2cm0?oc=5",
-      "publishedAt": "2026-12-25T09:19:47.000Z",
-      "priority": 31,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE",
-          "ENERGY"
-        ],
-        "region": "DRC",
-        "regions": [
-          "DRC"
-        ],
-        "summary": "DRC Regulator Asks Kamoa Copper to Cancel Open-Pit Mining Tender energynews.pro",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-25T16:36:58.305Z",
-      "updatedAt": "2026-12-26T01:48:39.758Z",
       "analyzedAt": null
     },
     {
@@ -18407,44 +18409,6 @@
       "analyzedAt": null
     },
     {
-      "id": "6d3c819ad88f1d2595eb526b2577da8c7ed12ea3fe46eecefa69090a7ab34b50",
-      "commodity": "ALUMINUM",
-      "subCommodity": null,
-      "title": "Japan's Aluminum Import Premium Falls 51%",
-      "summary": "Japan's Aluminum Import Premium Falls 51% Finimize",
-      "source": "Finimize",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HVG84SVZ0b0RPNHRQamN4R1Q2NzlOUjVEbTRueVBwLV9PZmtLSFp0UF9IbC1BbGNLQ0FYX1o0Y0NKakdhb2RhVUFYNFljTERqd1pkbl9ZMEZrTlJ2dzZBOXhFTEN5TXp2aEU0cXRWX3FBb3Bza1c4?oc=5",
-      "publishedAt": "2026-12-25T09:32:17.000Z",
-      "priority": 30,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE",
-          "LOGISTICS",
-          "IMPORT"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Japan's Aluminum Import Premium Falls 51% Finimize",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-25T21:38:12.600Z",
-      "updatedAt": "2026-12-26T01:48:39.758Z",
-      "analyzedAt": null
-    },
-    {
       "id": "f48e05f6c37032ad1a82d95a23cffb090eabada6ec2658736ab8102ea909c6ea",
       "commodity": "ALUMINUM",
       "subCommodity": null,
@@ -18481,28 +18445,28 @@
       "analyzedAt": null
     },
     {
-      "id": "c4939b9cfee4210e54862674e12af12ace860123566c547a7b751d92a2df5896",
+      "id": "4fd216a76f44cce486d3a480019fdc9180403fe6eba8a41dfa894116cc135d87",
       "commodity": "ALUMINUM",
       "subCommodity": null,
-      "title": "알루미늄 재고난에 LME 네 번째 개입…단기 가격차 상한 0.5%→0.25%｜Global Money Club",
-      "summary": "알루미늄 재고난에 LME 네 번째 개입…단기 가격차 상한 0.5%→0.25%｜Global Money Club 중앙일보",
-      "source": "중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40aVdMWHNfcHVEejdwZnFQeDRvVk1PQTVmMVNvM1pCYVNYVkhXODZYUWpGcnVFWGlwWkl1MFlOM0U3MHVVWTJxVjFXb3lNQkdXdjlNWDNTYlN5RkU?oc=5",
-      "publishedAt": "2026-12-24T15:49:47.000Z",
-      "priority": 26,
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "title": "PV frame operating rates hold steady with production schedules rebounding slightly; aluminium prices under pressure as the centre shifts lower",
+      "summary": "PV frame operating rates hold steady with production schedules rebounding slightly; aluminium prices under pressure as the centre shifts lower AL Circle",
+      "source": "AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNnVOUVBMel9wTFdBSTlXUHVBdTRZSVpzNDcwWTQxZDFnTjRfUEhNRzZFS3lPUTlLR3R3LVAyVGplTm1CTkhIcWhoQXlfUloxQ09nQk5kN0hjRkJ2TXJhY05HX3V1ZWtwOERRTGNpelM5SG41SUxheXZDWmxxWEVqVzhZTHBOXzZSU2VWeXRReVNwdGp0QzlqQ3huVnctejltdjgwTnpZbjJ0OS1iV29ZZl91eWxYbmZXXzlkU0FlTEFCRERmTERxWDJDdDJFbkEzUXJ1ZFVGX3ZMYmhqMUx0LXJEeGUtWmdzNXN6TXlFNVJ3TTV2UzBqUXRXTVA4S2hRY3doX19NS2o2bUo0emVUNGp1LXpJV0pvbWlQQg?oc=5",
+      "publishedAt": "2026-12-26T06:27:33.000Z",
+      "priority": 30,
+      "reasonForCodexReview": "Rule direction is unclear",
       "ruleAnalysis": {
         "importance": "MEDIUM",
         "marketImpact": "Unclear",
         "procurementImpact": "UNCLEAR",
-        "category": "Inventory",
+        "category": "Production",
         "categories": [
           "PRICE",
-          "INVENTORY"
+          "PRODUCTION"
         ],
         "region": "Unclear",
         "regions": [],
-        "summary": "알루미늄 재고난에 LME 네 번째 개입…단기 가격차 상한 0.5%→0.25%｜Global Money Club 중앙일보",
+        "summary": "PV frame operating rates hold steady with production schedules rebounding slightly; aluminium prices under pressure as the centre shifts lower AL Circle",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
@@ -18513,19 +18477,254 @@
       },
       "codexAnalysis": null,
       "codexStatus": "PENDING",
-      "queuedAt": "2026-12-26T08:41:07.648Z",
-      "updatedAt": "2026-12-26T08:41:07.648Z",
+      "queuedAt": "2026-12-26T19:43:49.316Z",
+      "updatedAt": "2026-12-26T19:43:49.316Z",
       "analyzedAt": null
     },
     {
-      "id": "b9577850241f7675271a78deb6b3f0c15520ab4fe51d43ef0df51938a9ce0025",
+      "id": "ca220d43ddcae1a9875a30b09043d66603a2fdc7331697e68a0a52031b155910",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "Learn Why The Bull Case For Century Aluminum Stock Could Change Following Tariff Policy Debate",
+      "summary": "Learn Why The Bull Case For Century Aluminum Stock Could Change Following Tariff Policy Debate Simply Wall St",
+      "source": "Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSV9LNDJBd28wUkIydXNmMmJoWUNOdE9OU3hwQ0VCcUxDSkxSNjI4T2Z2dnhjZEN1NWY0bnJnVHh5bzhVWlpJcTZLNTBRSHdiSVloX3J4bjNJcFJReTJfMVo0NU1ER3N0OU82Y3Ffd2ZFaDZzdG9VYnp0YzRYTHl1QmFnenV1RGVHLVc1Y0JsY1ZWcTNYeUY3M2l3cndxUk5YTU5NeGQ0WnZjUkVHQnozLWk2N2dlT0hOTVVFYVpoWjhkY1ZzZjI5X09CbnVzTGdLMWfSAdcBQVVfeXFMT2JwRTBXRkIwaXdoWmNRMnhRUWJnd240SWtPQTdUZEV2U09Qa1BCY3oybHhQNk1kN0ZEdlUwYlJ1eUttRGR6UmhsUnlEZVJnNXNXZ3RuUGJ3TUxrdWQwRkVnT3ZfYzAxTnN4MHRyMkFib3VNU3ZfbDZrQWtLMF9lVXI1cFV5VjYxaEEyR195eXgtRkxJMERFNFplTmJLRzdzUDNublhaWnJfcDRxdWp5OWVsbnVxaFN2aGtFaWJpWlplX2YtaklLMVR1MGFLYjRyR1ZXVXRQVWs?oc=5",
+      "publishedAt": "2026-12-26T02:10:54.000Z",
+      "priority": 30,
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF",
+          "POLICY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Learn Why The Bull Case For Century Aluminum Stock Could Change Following Tariff Policy Debate Simply Wall St",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-26T19:43:49.316Z",
+      "updatedAt": "2026-12-26T19:43:49.316Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "c6db82449c88f3f77e52a306a9b48ca85c52e7d5464fc29b045615f0ea0b8413",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "Some Japanese Buyers Negotiate Sharp Aluminum Premium Cuts, Report Says",
+      "summary": "Some Japanese Buyers Negotiate Sharp Aluminum Premium Cuts, Report Says TradingView",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdXNvVEVnMDdFRGJ0MnJKaldVa3d4dWJJU2JjbU11bG5vU0RVb0M2ZzJISDZMT2xWUFplai1CdlYzdEhMYWR3MXlmVGlRZ2ZuaEw3dnNBbHZIbjh1emJKTmxRMHNhUGNzMVJXM0Ffdnc4ZnlSc1dJc2VOdlFtVUxHb3p0V00xUDhqSndxYzFkUHgzSlV5TVNhT2gzc002SGU2T00tejBtZnVEbUhGNTlLZjdhVkgxaUtGeHZtSGZnRTduQlFrUlRZSGVfQXJVUQ?oc=5",
+      "publishedAt": "2026-12-25T13:49:06.000Z",
+      "priority": 30,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "PRICE",
+          "LOGISTICS"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Some Japanese Buyers Negotiate Sharp Aluminum Premium Cuts, Report Says TradingView",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-26T19:43:49.316Z",
+      "updatedAt": "2026-12-26T19:43:49.316Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "66a313aa42355a223b344d523be2ed132366c7931785298abdcbce500b012db6",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "China November aluminium profile exports rise 6.6% Y-o-Y; imports up 3.7%",
+      "summary": "China November aluminium profile exports rise 6.6% Y-o-Y; imports up 3.7% AL Circle",
+      "source": "AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMjl5MUxHS0RMWVhlYUNMOEFwaTV5NDlWOFRLZm8wTVlROUxIRm5RY0dlXzZJR0p0aC1UcWxsS3VnNnN0M1NSOTB1RkVwUzRCYzhsOXJTMG9SXzlpU0FIa21YekZ5Y3h3Uko2emtLSXpSSXdDTWFwMkctQXpJS3U2LVREYXpnZXZsTzhUOEZyWDVZTTAxMFNrZHlRM0ZtWmowOEp4RENIRVJKdHhpLThNOWpyeGxYOUxDQVEwUEh3?oc=5",
+      "publishedAt": "2026-12-26T08:24:44.000Z",
+      "priority": 29,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "LOGISTICS",
+          "EXPORT",
+          "IMPORT",
+          "CHINA"
+        ],
+        "region": "China",
+        "regions": [
+          "China"
+        ],
+        "summary": "China November aluminium profile exports rise 6.6% Y-o-Y; imports up 3.7% AL Circle",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-26T19:43:49.316Z",
+      "updatedAt": "2026-12-26T19:43:49.316Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "d781a8dab729ca2c8078a65eb6eb686f1dc6d5c85c711cb1f32ee776e8f82be6",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "China's aluminium scrap imports surge in November 2026, Thailand and UK lead sources",
+      "summary": "China's aluminium scrap imports surge in November 2026, Thailand and UK lead sources AL Circle",
+      "source": "AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeEhCRUFSdzJPOVliUGhXemJVcjVWcDJ3OUpOZHhneHMtbDI0VHZqSHZJR0xCb2NocG1uZ09ES0ZXOHMtS3VoLS1FNkx1MVU3czcwVXF2SDN6THVKUTZNYktzaU5XNzZoX19VYmxpU2RpYks0TzBUMEhCbUs2cmRDc0dwRWd6dFBWSTZZRms5SHBJdkV2eE1QeS1Kc2xjWUF2RkdWaTU5NG9aUDk4aFEwMXFwYXphMTlIeXJpaGdVT0hJNk9iYUpTalN5NnZuX28?oc=5",
+      "publishedAt": "2026-12-26T08:08:20.000Z",
+      "priority": 29,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "LOGISTICS",
+          "IMPORT",
+          "CHINA"
+        ],
+        "region": "China",
+        "regions": [
+          "China"
+        ],
+        "summary": "China's aluminium scrap imports surge in November 2026, Thailand and UK lead sources AL Circle",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-26T19:43:49.316Z",
+      "updatedAt": "2026-12-26T19:43:49.316Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "cbba3a00ad25a38581462f72a3e57e866e17a603cfeced4a04e6767194a8876a",
       "commodity": "COPPER",
       "subCommodity": null,
-      "title": "구리 선물 가격 보합세, $5.49 부근에서 매수세에 힘입어 지지 유지",
-      "summary": "구리 선물 가격 보합세, $5.49 부근에서 매수세에 힘입어 지지 유지 Traders Union",
-      "source": "Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcE95bWFWVGJkYlBIMkR6N1BORThBeFhESW9PVnpoY3pkQzlKbmJyc3pWU0NpRm5PeTVWbFJ1UWNOTWVxaHhIeUhWRzF1Ni1wWXNtOS1PWklGQTE0cVhweTJZZWlPR3NYTEs3TG8ybmROWWg4bVhreHdOUl9JQWI2Mm5hNDJDSk01SWp2NUhSQ1N4VXgzSF93?oc=5",
-      "publishedAt": "2026-12-24T09:25:49.000Z",
+      "title": "DRC Regulator Asks Kamoa Copper to Cancel Open-Pit Mining Tender",
+      "summary": "DRC Regulator Asks Kamoa Copper to Cancel Open-Pit Mining Tender energynews.pro",
+      "source": "energynews.pro",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU2NUNlVUUVRlZzAya0llNWFxVHVnenBCMjFzTUlPNVlXOHdBdTB3NUZOaWtJNzQ5MGhKYkJ6TmwxeWhJYkYwOVRqeG9laE04QkozamRHbVZNb1pxMXVRMTdXX1RmRV90LWNvT2RlTk1STFVHUnN4aFMxSm9yb2VMUTFUQjJiMUk0clVVRlF2cm0?oc=5",
+      "publishedAt": "2026-12-25T09:19:47.000Z",
+      "priority": 27,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE",
+          "ENERGY"
+        ],
+        "region": "DRC",
+        "regions": [
+          "DRC"
+        ],
+        "summary": "DRC Regulator Asks Kamoa Copper to Cancel Open-Pit Mining Tender energynews.pro",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-25T16:36:58.305Z",
+      "updatedAt": "2026-12-26T19:43:49.316Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "a267c11491224c5e34b7b9e3c4224b1f0f59577b145bbab76930d070ba58de04",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "China copper smelters group does not set TC/RCs guidance for eighth quarter, sources say",
+      "summary": "China copper smelters group does not set TC/RCs guidance for eighth quarter, sources say Mining.com",
+      "source": "Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOXpsdDV0LW9JWW9QLTlwYzNWaFV5c25NUG9vTlcweHJHczQ3Z2JoSXBtUy1wakRiN25PSkJfZVQyaXBIai1UQUR0VnZGb0Q2cjBWZDVzeEU0VGVRVjBDTVZoOEVWT2gtLTdFNDB3T2dfSkVSeDcxSGl3ekJjdDE1a2lHNV9PVEh5SlZSVlFCY21lNG5abWFrM0c2cmhuZEpNdHVNSW4tdUs1SU9sVEFoSlV4NURhdw?oc=5",
+      "publishedAt": "2026-12-25T03:04:38.000Z",
+      "priority": 27,
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Production Guidance",
+        "categories": [
+          "MINE",
+          "SMELTER",
+          "CHINA",
+          "GUIDANCE"
+        ],
+        "region": "China",
+        "regions": [
+          "China"
+        ],
+        "summary": "China copper smelters group does not set TC/RCs guidance for eighth quarter, sources say Mining.com",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-26T19:43:49.316Z",
+      "updatedAt": "2026-12-26T19:43:49.316Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "6d3c819ad88f1d2595eb526b2577da8c7ed12ea3fe46eecefa69090a7ab34b50",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "Japan's Aluminum Import Premium Falls 51%",
+      "summary": "Japan's Aluminum Import Premium Falls 51% Finimize",
+      "source": "Finimize",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HVG84SVZ0b0RPNHRQamN4R1Q2NzlOUjVEbTRueVBwLV9PZmtLSFp0UF9IbC1BbGNLQ0FYX1o0Y0NKakdhb2RhVUFYNFljTERqd1pkbl9ZMEZrTlJ2dzZBOXhFTEN5TXp2aEU0cXRWX3FBb3Bza1c4?oc=5",
+      "publishedAt": "2026-12-25T09:32:17.000Z",
       "priority": 26,
       "reasonForCodexReview": "Rule direction is unclear",
       "ruleAnalysis": {
@@ -18535,11 +18734,12 @@
         "category": "General",
         "categories": [
           "PRICE",
-          "TRADE"
+          "LOGISTICS",
+          "IMPORT"
         ],
         "region": "Unclear",
         "regions": [],
-        "summary": "구리 선물 가격 보합세, $5.49 부근에서 매수세에 힘입어 지지 유지 Traders Union",
+        "summary": "Japan's Aluminum Import Premium Falls 51% Finimize",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
@@ -18550,8 +18750,8 @@
       },
       "codexAnalysis": null,
       "codexStatus": "PENDING",
-      "queuedAt": "2026-12-26T08:41:07.648Z",
-      "updatedAt": "2026-12-26T08:41:07.648Z",
+      "queuedAt": "2026-12-25T21:38:12.600Z",
+      "updatedAt": "2026-12-26T19:43:49.316Z",
       "analyzedAt": null
     }
   ]
