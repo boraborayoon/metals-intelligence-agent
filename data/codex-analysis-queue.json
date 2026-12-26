@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:43:49.316Z",
+  "generatedAt": "2026-12-26T23:04:40.181Z",
   "items": [
     {
       "id": "cabc8b685af9a55757dec20f0623e0b9e7fdab9910ad51a57f3cdca23764a936",
@@ -3194,6 +3194,48 @@
       "analyzedAt": null
     },
     {
+      "id": "60ef20565d53042f8749ae182f82a17b7b0692fcf805e679d2ed082224d14a5f",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "SLL 결승 교톰사고 vs 낙구리방범대 맞대결",
+      "summary": "SLL 결승 교톰사고 vs 낙구리방범대 맞대결 재경일보",
+      "source": "재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtcGdvVXRRVEJiczhFUTlpc0RXU3RoWExXdWJWQ0ZGTFFJSERYZDQtU0RPYm11SzY4dE9aZ3g5UFktZDd6SjViejNzUQ?oc=5",
+      "publishedAt": "2026-12-26T20:33:00.000Z",
+      "priority": 42,
+      "reasonForCodexReview": "Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Operational Accident",
+        "categories": [
+          "ACCIDENT"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "SLL 결승 교톰사고 vs 낙구리방범대 맞대결 재경일보",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "사고"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk"
+        ],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-26T23:04:40.181Z",
+      "updatedAt": "2026-12-26T23:04:40.181Z",
+      "analyzedAt": null
+    },
+    {
       "id": "012649e798b50e3c04b99fdca89952d46f79b68e515baf4669cb1c01ebaced8b",
       "commodity": "ALUMINUM",
       "subCommodity": null,
@@ -4963,42 +5005,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-26T19:43:49.316Z",
       "updatedAt": "2026-12-26T19:43:49.316Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "77fbc7ab14bb9445f14ae20e31a299f3daa97cfbd1b6f4b18be5c68e1c6aea7a",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Latin America Copper Supply Meets AI Build-Out Test",
-      "summary": "Latin America Copper Supply Meets AI Build-Out Test Construction Review",
-      "source": "Construction Review",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQejFhcS0wY3RXRzIzZ1hrSXhlYVJWY1dSRUJZRkNVN2VlRzlkU3FuQWFERU9RMHdaZjdtcllkTDJTaEN4ZHdWa200YzRxWXpQSEt5dzBoX1YzTHNTUE9tQ21IdjBLaDA1RkRnaUpwLUo0Mjc3S0pwU3RHNm44V3lFZE1EU1pYaFJDSXVSbmlsM01mRU0?oc=5",
-      "publishedAt": "2026-11-26T22:35:34.000Z",
-      "priority": 38,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply",
-        "categories": [
-          "SUPPLY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Latin America Copper Supply Meets AI Build-Out Test Construction Review",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-26T23:20:13.152Z",
-      "updatedAt": "2026-11-26T23:20:13.152Z",
       "analyzedAt": null
     },
     {
@@ -7481,6 +7487,78 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-26T01:48:39.758Z",
       "updatedAt": "2026-12-26T01:48:39.758Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "532c1dc1713591e3a9cba1280f9408f49043a80e7c9d8806c2c1ea8ff0147ca6",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "스텔란티스, 아르헨티나 구리 광산 지분 매각…현금 확보 총력",
+      "summary": "스텔란티스, 아르헨티나 구리 광산 지분 매각…현금 확보 총력 www.dt.co.kr",
+      "source": "www.dt.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PNlNkZEQ5MkNXczd4eWdfY3JzRG9uQnFSSEtkNC1pS3VBVUhGYW5sdTBfS254bHpldXZQbnlpVjhpLXVMaHBDdHZzODhpdw?oc=5",
+      "publishedAt": "2026-12-26T21:00:10.000Z",
+      "priority": 38,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "스텔란티스, 아르헨티나 구리 광산 지분 매각…현금 확보 총력 www.dt.co.kr",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-26T23:04:40.181Z",
+      "updatedAt": "2026-12-26T23:04:40.181Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "dab3e44954c8e4d0506c8cf90fcc1a833bf4fa87c1a0df0e0f0f5d67dee394ae",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Over 100 years ago, a single Montana copper mine sent toxic arsenic and lead all the way to Greenland, exposing 50 million Americans",
+      "summary": "Over 100 years ago, a single Montana copper mine sent toxic arsenic and lead all the way to Greenland, exposing 50 million Americans Earth.com",
+      "source": "Earth.com",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ2Z5d1NaVURUd1NqZXhfSUxzTXp0RTJuMktPWV9zc05hZmNfeU5PbnBILVk4N2tNbGhWRkw1MllZYUlBR2llRTZmZlltTVowbE5RUTQ4U040OFRtdHlGTTdaeXdhOHVGMm94bEFCQnBKaDBvY0w3b3c4bjRscHVjaXdaX0tndnhFTDBQOTlmRmdYNUptbVBlUUw2cC1Qc1NxbkdRZGw4RnZ3blpzRGxfUDN2OHg2Nl9HbTdiVXNKdXduQkNjaU5sU0JCVnFKZEx1TVBMUEVzUnBqT2NRZFpYc1d0QjQxdzNCQmpKSV9HYTBSWWE3Vy1Haw?oc=5",
+      "publishedAt": "2026-12-26T19:59:17.000Z",
+      "priority": 38,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Over 100 years ago, a single Montana copper mine sent toxic arsenic and lead all the way to Greenland, exposing 50 million Americans Earth.com",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-26T23:04:40.181Z",
+      "updatedAt": "2026-12-26T23:04:40.181Z",
       "analyzedAt": null
     },
     {
@@ -10229,6 +10307,44 @@
       "analyzedAt": null
     },
     {
+      "id": "7cddd7783d47b9f92ac1864c33d5e81aaf13d336579dcf24350916d20608ad7c",
+      "commodity": "TIN",
+      "subCommodity": null,
+      "title": "Monsoon winds fan refuse station fire at Tak Tin Estate in Lam Tin",
+      "summary": "Monsoon winds fan refuse station fire at Tak Tin Estate in Lam Tin China Labour Bulletin",
+      "source": "China Labour Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPREg2Sk5LR25oSjIxdzN4bEtIOGJEVkowZko3N1R5RVl6RE8xcTc4TUxQSTlQWGtmVG90S0IzdzM0LXloSDVoWWZMVlQzN2w5aE1oQjg2SV80d1dXVFJnWk1vM0xOT1AxVkhWUWw3TlhfV0cyU3REcVgxZV9uWVBIR0ZZQTFXOE11Vi1BN0JWc1VRUnpJb05PUUFkWVJJOUU1?oc=5",
+      "publishedAt": "2026-12-26T19:46:19.000Z",
+      "priority": 35,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "CHINA"
+        ],
+        "region": "China",
+        "regions": [
+          "China"
+        ],
+        "summary": "Monsoon winds fan refuse station fire at Tak Tin Estate in Lam Tin China Labour Bulletin",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-26T23:04:40.181Z",
+      "updatedAt": "2026-12-26T23:04:40.181Z",
+      "analyzedAt": null
+    },
+    {
       "id": "49489a825853004bf4c861cc038a958a29df4c655ba75dbc225ff595cbec33c4",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -10300,79 +10416,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-07T13:31:19.711Z",
       "updatedAt": "2026-12-08T03:12:36.139Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "e9ece147f44b1b66b8953054ec3d454fe2f6a585f66ffcaf1ab42a2f4c6800e2",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "DellAngelo the most honored: 16 Miners, Patriots players earn West PAC Copper football honors",
-      "summary": "DellAngelo the most honored: 16 Miners, Patriots players earn West PAC Copper football honors The Mining Journal",
-      "source": "The Mining Journal",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbUI4dUpaSHFocE15QVJPMVdDQW1oSWhBYzYya2hwXzZGMkZRZmF4X1p2NXZ1RzVOTko0VGFVX0VQSFM5YjZNaVVwNl8yUTVEeDZ3TVNTdTZTdzdtVmI2MnhHVWpCOWNIbm5oOXNNcVFDQk5semdyenh5ZnNRYzFhTEI1WUR0NWx6eHpUNHBKYVVZTWE5VGJKbmVicWl5RmljejFubWVoLWZubFY1OEFMc2NWcmF4dXIxTEl2eVk1cWVQNXhEeDhkY293NHM2NERjZmxFTkFRTVdmb0tfSlZlWGZXdjc?oc=5",
-      "publishedAt": "2026-11-26T22:18:44.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "DellAngelo the most honored: 16 Miners, Patriots players earn West PAC Copper football honors The Mining Journal",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-26T23:20:13.152Z",
-      "updatedAt": "2026-11-26T23:20:13.152Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "841341d4d28be5d1eae3b8068d1a73a1ecd644512e27bfe97a9b2668588fb3e0",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Price to earnings forward of Algo Grande Copper Corp. – SWB:KM00",
-      "summary": "Price to earnings forward of Algo Grande Copper Corp. – SWB:KM00 TradingView",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOTVyUGlOMUtXS0pfOUtyakFQbTRaUnctQVhfdGt1S29xenpIXzRKNldvdHpfZzFSa0pEUVdDVVdpYzZublZFdmhGZ29ycWo0dzNtWkFqUWFZQngyRHg2azMteU5uZlAxcmp5QzZuLVdOSGZvc3l2b2g2SnlvWVlrMmI3c0dtZzFueUh3VzFJN1JOUWVWeUJ5SldaYXJ3UQ?oc=5",
-      "publishedAt": "2026-11-26T21:09:42.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE",
-          "EARNINGS"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Price to earnings forward of Algo Grande Copper Corp. – SWB:KM00 TradingView",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-26T23:20:13.152Z",
-      "updatedAt": "2026-11-26T23:20:13.152Z",
       "analyzedAt": null
     },
     {
@@ -18292,6 +18335,45 @@
       "analyzedAt": null
     },
     {
+      "id": "c9559b8342d665bdd3595f3de709152d6d9887fd13827c334fcc23ab40504300",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Liebherr Tower Cranes Stay On for Decades at Chile’s Copper Mines",
+      "summary": "Liebherr Tower Cranes Stay On for Decades at Chile’s Copper Mines megaproject.com",
+      "source": "megaproject.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT0dmMWhiS1FNRXpYUmxVU3pzbFdBQmxGYjJKd1pvaWFXSHJUUFFsdmVENGdFSzFmVG9yTW9GNnhFcTZBVWNhM2lUcmU4NjJ5QWFiREpGeEttTkdBcUxHdkU4aUxCVzlDUDkzU3lLWkJ1SmVWMkY1Nm4zMVZTSlNOUWhuTGRWWV81cV9XVTB3MklZZlBGY2xGUVZqeHlVejkwaVo2bWZ3?oc=5",
+      "publishedAt": "2026-12-26T20:19:43.000Z",
+      "priority": 33,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE",
+          "PROJECT"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Liebherr Tower Cranes Stay On for Decades at Chile’s Copper Mines megaproject.com",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "MEDIUM_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-26T23:04:40.181Z",
+      "updatedAt": "2026-12-26T23:04:40.181Z",
+      "analyzedAt": null
+    },
+    {
       "id": "a103312bce33de6f0083c559dbaaf0960241918373f9be02435819133df43b96",
       "commodity": "ALUMINUM",
       "subCommodity": null,
@@ -18552,7 +18634,45 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-26T19:43:49.316Z",
-      "updatedAt": "2026-12-26T19:43:49.316Z",
+      "updatedAt": "2026-12-26T23:04:40.181Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "f625ff9ab2d1476e64b4b289b3504efe0dc2516c52898200c81e81a36954701e",
+      "commodity": "ALUMINUM",
+      "subCommodity": null,
+      "title": "Aluminum price slumps to nearly 15-month low as surplus looms",
+      "summary": "Aluminum price slumps to nearly 15-month low as surplus looms Mining.com",
+      "source": "Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQzJqUnhsdVY1NWNsRjZQbnFPcEZMSGdOTi1CQUI5U1ZnVm9QQkdMTVlDLVQ1UUFQQWhkbi11TnJaN0p1anRYNGNmM29KeU43U3l5ZDJzXzB4TFFlLXprcHl3RTAtRW9BOF83YjBYVG1LMGJFV0kxNjN6Z01Sdko4TWFGV1d0UFlXVFl6cm5qejlGcTg?oc=5",
+      "publishedAt": "2026-12-24T23:52:45.000Z",
+      "priority": 30,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply",
+        "categories": [
+          "PRICE",
+          "SUPPLY",
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Aluminum price slumps to nearly 15-month low as surplus looms Mining.com",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-26T23:04:40.181Z",
+      "updatedAt": "2026-12-26T23:04:40.181Z",
       "analyzedAt": null
     },
     {
@@ -18593,7 +18713,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-26T19:43:49.316Z",
-      "updatedAt": "2026-12-26T19:43:49.316Z",
+      "updatedAt": "2026-12-26T23:04:40.181Z",
       "analyzedAt": null
     },
     {
@@ -18633,125 +18753,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-26T19:43:49.316Z",
-      "updatedAt": "2026-12-26T19:43:49.316Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "cbba3a00ad25a38581462f72a3e57e866e17a603cfeced4a04e6767194a8876a",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "DRC Regulator Asks Kamoa Copper to Cancel Open-Pit Mining Tender",
-      "summary": "DRC Regulator Asks Kamoa Copper to Cancel Open-Pit Mining Tender energynews.pro",
-      "source": "energynews.pro",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU2NUNlVUUVRlZzAya0llNWFxVHVnenBCMjFzTUlPNVlXOHdBdTB3NUZOaWtJNzQ5MGhKYkJ6TmwxeWhJYkYwOVRqeG9laE04QkozamRHbVZNb1pxMXVRMTdXX1RmRV90LWNvT2RlTk1STFVHUnN4aFMxSm9yb2VMUTFUQjJiMUk0clVVRlF2cm0?oc=5",
-      "publishedAt": "2026-12-25T09:19:47.000Z",
-      "priority": 27,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE",
-          "ENERGY"
-        ],
-        "region": "DRC",
-        "regions": [
-          "DRC"
-        ],
-        "summary": "DRC Regulator Asks Kamoa Copper to Cancel Open-Pit Mining Tender energynews.pro",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-25T16:36:58.305Z",
-      "updatedAt": "2026-12-26T19:43:49.316Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "a267c11491224c5e34b7b9e3c4224b1f0f59577b145bbab76930d070ba58de04",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "China copper smelters group does not set TC/RCs guidance for eighth quarter, sources say",
-      "summary": "China copper smelters group does not set TC/RCs guidance for eighth quarter, sources say Mining.com",
-      "source": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOXpsdDV0LW9JWW9QLTlwYzNWaFV5c25NUG9vTlcweHJHczQ3Z2JoSXBtUy1wakRiN25PSkJfZVQyaXBIai1UQUR0VnZGb0Q2cjBWZDVzeEU0VGVRVjBDTVZoOEVWT2gtLTdFNDB3T2dfSkVSeDcxSGl3ekJjdDE1a2lHNV9PVEh5SlZSVlFCY21lNG5abWFrM0c2cmhuZEpNdHVNSW4tdUs1SU9sVEFoSlV4NURhdw?oc=5",
-      "publishedAt": "2026-12-25T03:04:38.000Z",
-      "priority": 27,
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Production Guidance",
-        "categories": [
-          "MINE",
-          "SMELTER",
-          "CHINA",
-          "GUIDANCE"
-        ],
-        "region": "China",
-        "regions": [
-          "China"
-        ],
-        "summary": "China copper smelters group does not set TC/RCs guidance for eighth quarter, sources say Mining.com",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-26T19:43:49.316Z",
-      "updatedAt": "2026-12-26T19:43:49.316Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "6d3c819ad88f1d2595eb526b2577da8c7ed12ea3fe46eecefa69090a7ab34b50",
-      "commodity": "ALUMINUM",
-      "subCommodity": null,
-      "title": "Japan's Aluminum Import Premium Falls 51%",
-      "summary": "Japan's Aluminum Import Premium Falls 51% Finimize",
-      "source": "Finimize",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HVG84SVZ0b0RPNHRQamN4R1Q2NzlOUjVEbTRueVBwLV9PZmtLSFp0UF9IbC1BbGNLQ0FYX1o0Y0NKakdhb2RhVUFYNFljTERqd1pkbl9ZMEZrTlJ2dzZBOXhFTEN5TXp2aEU0cXRWX3FBb3Bza1c4?oc=5",
-      "publishedAt": "2026-12-25T09:32:17.000Z",
-      "priority": 26,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE",
-          "LOGISTICS",
-          "IMPORT"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Japan's Aluminum Import Premium Falls 51% Finimize",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-25T21:38:12.600Z",
-      "updatedAt": "2026-12-26T19:43:49.316Z",
+      "updatedAt": "2026-12-26T23:04:40.181Z",
       "analyzedAt": null
     }
   ]
