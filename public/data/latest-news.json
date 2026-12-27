@@ -1,6 +1,227 @@
 {
-  "generatedAt": "2026-12-26T23:04:40.181Z",
+  "generatedAt": "2026-12-27T02:35:43.116Z",
   "items": [
+    {
+      "id": "711ecc28832289b41182325d4d65e5c8f0ed143a761e52f80ab61bce16de860b",
+      "titleSourceHash": "4c5db127ad119e919f85a3c685bc018e384a89b85f8c5e6a62d8e290d3a28df7",
+      "eventId": "1e7ccf739e02ddd1f905c23c0d5d4ad5dace6e82d42e235decea3544c5d4c24e",
+      "title": "Chilean court orders extension of shutdown at Anglo American’s copper mine",
+      "normalizedTitle": "chile court orders extension of stop at anglo american s copper mine",
+      "description": "Chilean court orders extension of shutdown at Anglo American’s copper mine 104.1 WIKY",
+      "source": "104.1 WIKY",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-27T01:52:30.000Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQUp6bFJzcTFvdjdVMHdZbVkxRHNmRmlVbkNHZEJ1R3N2R2ZyMkZWY1RqVlZiWGNlX2s3UVhjNWw4NTIyTFhWVGNWX3duYkhzMmFKbU44WDJuYTJZQURsYWZieW9VSktUYWljRFFMVTRQUmFyc0RSN0hHTzFoNXdSdmdmelMxY2FOLXFXQV9NTktBR0piSjU1azRmZHRhVnBvc1M5MQ?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 15,
+      "matchedKeywords": [
+        "copper",
+        "copper mine"
+      ],
+      "matchedCompanies": [
+        "Anglo American"
+      ],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "mine"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 15,
+          "matchedKeywords": [
+            "copper",
+            "copper mine"
+          ],
+          "matchedCompanies": [
+            "Anglo American"
+          ],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "mine"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "HIGH",
+      "categories": [
+        "MINE",
+        "DISRUPTION"
+      ],
+      "primaryCategory": "Supply Disruption",
+      "titleKo": "Chilean court orders extension of shutdown at Anglo American’s copper mine",
+      "summaryKo": "Chilean court orders extension of shutdown at Anglo American’s copper mine 104.1 WIKY",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [
+        "Anglo American"
+      ],
+      "timeHorizon": "IMMEDIATE",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": true,
+      "urgent": true,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply Disruption",
+        "categories": [
+          "MINE",
+          "DISRUPTION"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Chilean court orders extension of shutdown at Anglo American’s copper mine 104.1 WIKY",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [],
+        "urgent": true
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply Disruption",
+        "categories": [
+          "MINE",
+          "DISRUPTION"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Chilean court orders extension of shutdown at Anglo American’s copper mine 104.1 WIKY",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [],
+        "urgent": true
+      },
+      "priority": 65,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "sent": true,
+      "sentAt": "2026-12-27T02:35:43.116Z"
+    },
+    {
+      "id": "0e1569ce92b39246cdcfd9fdc302cfd80419e66e1306181276feb4d598d34149",
+      "titleSourceHash": "ad2d37acd4bf2496ba5552ec04fb001bc4b4b606aaf55c4ed44ac0218b8677de",
+      "eventId": "b80d446c3f58629ef86f3212fa144ffa7290d4623650539f1769249ff91ce875",
+      "title": "Copper Polishing Slurries Market Growth to 2035 as Advanced Nodes Add Copper CMP Steps Per Wafer",
+      "normalizedTitle": "copper polishing slurries market growth to 2035 as advanced nodes add copper cmp steps per wafer",
+      "description": "Copper Polishing Slurries Market Growth to 2035 as Advanced Nodes Add Copper CMP Steps Per Wafer IndexBox",
+      "source": "IndexBox",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-26T21:36:24.000Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVEJzU2dGc2tRb2hZUE10Z1dmRmlPdW1kck5fbzh2Q0plX0RqY0NqZWhPUkttUUh6c3k2Rmk0c1NtckRrOEF3OU03VG1tQTItT3ZranlhSVh1QXhsWlNodHZEeE9aMDZmRTU2YzdBMzdpLVRFS1FpN1Q0SHZRckl0TElpZ2ktUlBVQ3FfZ0wzX2wwbEhzR2dFWFNCV2RvT1A0VW5pWFdXcHNiX2pzdUU4VjYzbllmZEtOekZQejFJbVZyM3ct?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 6,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 6,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "LOW",
+      "categories": [
+        "COMPANY"
+      ],
+      "primaryCategory": "General",
+      "titleKo": "Copper Polishing Slurries Market Growth to 2035 as Advanced Nodes Add Copper CMP Steps Per Wafer",
+      "summaryKo": "Copper Polishing Slurries Market Growth to 2035 as Advanced Nodes Add Copper CMP Steps Per Wafer IndexBox",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "LOW",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper Polishing Slurries Market Growth to 2035 as Advanced Nodes Add Copper CMP Steps Per Wafer IndexBox",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "LOW",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper Polishing Slurries Market Growth to 2035 as Advanced Nodes Add Copper CMP Steps Per Wafer IndexBox",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 16,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
     {
       "id": "532c1dc1713591e3a9cba1280f9408f49043a80e7c9d8806c2c1ea8ff0147ca6",
       "titleSourceHash": "253de7f0a7d706cb5e1d725a9314c471e6da34938ac3437f6cc71a256f009b98",
@@ -574,6 +795,113 @@
       "sentAt": "2026-12-26T23:04:40.181Z"
     },
     {
+      "id": "62a25e600770ce51c79d79151e585b180bd74bc251de90f1f8acb9e82f05235b",
+      "titleSourceHash": "b43dd95203cb9bca40b0a0b7b11a2c7cc733ddde4c9a28112c3cac14f26d1e04",
+      "eventId": "6a85200b78ee80ad33fd0654e4a32db86fc056958246e866d8698cecac9ae594",
+      "title": "Copper Precursor for ALD Market Demand Advances Toward 2035 as Advanced Packaging Expands",
+      "normalizedTitle": "copper precursor for ald market demand advances toward 2035 as advanced packaging expands",
+      "description": "Copper Precursor for ALD Market Demand Advances Toward 2035 as Advanced Packaging Expands IndexBox",
+      "source": "IndexBox",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-26T19:26:46.000Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeG1qMkQ3dFZhWmM2NmxTaUlQYUM3MkZyZzVycnBOc3oteVZZbW81TWVWUUhFcEZZZm0xaEp1WS1Fekp1eVhVdE9lenhSVkdpX3pmTFhFM0t3U0xuaGlzcWVzd0RBMUhoWkhOaVhfb0taa21neEVpNzFpLURtLVp5ZFNFVXlka2cwNW9tcmkxSVlnUVllM1Y2R1VucXFrb1dGYUk2czNhVVJ0aVBfeVFnM2ZhcWpDOUZocmFF?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "demand"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "demand"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "DEMAND"
+      ],
+      "primaryCategory": "Demand",
+      "titleKo": "Copper Precursor for ALD Market Demand Advances Toward 2035 as Advanced Packaging Expands",
+      "summaryKo": "Copper Precursor for ALD Market Demand Advances Toward 2035 as Advanced Packaging Expands IndexBox",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Demand",
+        "categories": [
+          "DEMAND"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper Precursor for ALD Market Demand Advances Toward 2035 as Advanced Packaging Expands IndexBox",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Demand",
+        "categories": [
+          "DEMAND"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper Precursor for ALD Market Demand Advances Toward 2035 as Advanced Packaging Expands IndexBox",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 30,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": true,
+      "sentAt": "2026-12-27T02:35:43.116Z"
+    },
+    {
       "id": "de6ff7efdd488a503915db59cff351d98901c43ad48d425b2c8149ed66292314",
       "titleSourceHash": "ba1eb84b9568ec27f7f456eedc4bc144d6a34ebcdad482a4b2b43aa4e6b79ef1",
       "eventId": "e8488960aefe699cbf73f3a7066e11286a334f9e590c23faae00c8ac51cebbfd",
@@ -686,7 +1014,7 @@
       "source": "ECOticias.com",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-26T17:52:00.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZENRVzdWLVR5TU82bFhwbWR1cW1mclBndjBPck9CcF83ZWRwcENOMEtxdG5adWpVSS1nNFZMeTg1WG5jeFIyZ2l5OEpicEU4SzQ3elJHNk5tNGE1TUo2ejlwY2h3QURabFExbkEwYjVkazI3aFJ0aC1tWHg1cDRJYlVEY095Q1JuZFBFaGZLVWZqSElkcl8xeC1KWQ?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -773,7 +1101,7 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 16,
+      "priority": 12,
       "codexStatus": null,
       "codexReviewReason": null,
       "sent": false,
@@ -1024,7 +1352,7 @@
       "source": "South China Morning Post",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-26T10:47:11.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wRWtFTU5QdmhDVDdhVzFxX3RkQ3hLR2ZLTTU1N2ZqY3NBUVlYN3JVZXJDTjhlbE1EQjMteGxUcWNVdm9DVjFuSDNiZmpDcFZiNnZYdWtFbURsaWlVYVVVbWdObzJRNy1x?oc=5",
       "language": "en",
       "commodity": "TIN",
@@ -1244,7 +1572,7 @@
       "source": "Davis Cup",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-26T09:28:53.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZmc1enoyeU01TGtwcHhLWmFYRlJkSVFYUFExQmFhVk92M21oQTFqSmdIcTBTU1E2NEFKMjRMc0JVeUo3Sm5oWXliNmt3LXpfNmtFZmFXbFBHWGtQT0RRZ0R0Z2dnYXZxR1hySGVJM1RJdW9INkhNZ2dIZ3lCelBHcUxDMS1LLUwwVG9WMnpKVkxzcUhhNklLZzB2bksxQ2duWmYzNDFqS3VzZWZlZnNUdGlOS3Y?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -1479,7 +1807,7 @@
       "source": "AL Circle",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-26T08:08:20.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeEhCRUFSdzJPOVliUGhXemJVcjVWcDJ3OUpOZHhneHMtbDI0VHZqSHZJR0xCb2NocG1uZ09ES0ZXOHMtS3VoLS1FNkx1MVU3czcwVXF2SDN6THVKUTZNYktzaU5XNzZoX19VYmxpU2RpYks0TzBUMEhCbUs2cmRDc0dwRWd6dFBWSTZZRms5SHBJdkV2eE1QeS1Kc2xjWUF2RkdWaTU5NG9aUDk4aFEwMXFwYXphMTlIeXJpaGdVT0hJNk9iYUpTalN5NnZuX28?oc=5",
       "language": "en",
       "commodity": "ALUMINUM",
@@ -1585,8 +1913,8 @@
       "priority": 29,
       "codexStatus": "PENDING",
       "codexReviewReason": "Rule direction is unclear",
-      "sent": false,
-      "sentAt": null
+      "sent": true,
+      "sentAt": "2026-12-27T02:35:43.116Z"
     },
     {
       "id": "4fd216a76f44cce486d3a480019fdc9180403fe6eba8a41dfa894116cc135d87",
@@ -1708,7 +2036,7 @@
       "source": "The Hill Times",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-26T06:08:11.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeHJXTlpHNG02NDdtZzh6NlgwcTRnNGJ0ekpXUjBuMk8tOUpPUHlHeEwyb1VLWmJna2swcUVNSUdnWVVKUXhHMlVkdUxyMkt1RGR6VFEtWjl0SERiQTBuZEt0X2FBejBRaW5DU3JXU3l0b1FjVF9UU2I0bU1BVVY2Rk51bE9EeXFjU1dvbzFYUUhqakZhSl9JN1FSZGpONl82NTZMcFI2NUNLLTZqTkY1d0JLRHhIckZodXpDVzZvc1B5MlN4NjVXZWRhWmp6VVpwMURIVU95Q1N4VmpqbUYwRXF0ZUc5NWotRjlDZkJUbEZjak1RQ0paaFpFNU5RZw?oc=5",
       "language": "en",
       "commodity": "ALUMINUM",
@@ -2933,7 +3261,7 @@
       "source": "TradingView",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-25T19:16:38.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00S0hpU2dNaUtKcFZORnd6S0hGQmtrTm8tQ2N2UFAwSndyNmVYRHE1em5hLUtKMDBZcWxHX05NLUtXcUE3c1hzbHFOWTllNWFMSW8xS1ZVaVZmUE9mLXJUWC1nTVdNdjJIbGhBamR5aU1NeXVKOGtId0ZB?oc=5",
       "language": "en",
       "commodity": "TIN",
@@ -3040,7 +3368,7 @@
       "source": "China Labour Bulletin",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-25T19:02:04.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVXE0S2FtdzI4a1Utc0ZROHkyaG8tZEdld2JGM01lY0pDMmd0U3hRU05FY2M5QXkyZVAzNDlyY1FXMkhTendzcjRMSEx3UTRfbEQ3LUpadDJfWWF1d015QXZsLWJXRWlLZzZpVEVuaVc3Ri03cTFOdzJpZnJCRWVYalRzLTBnZzJYTHJSUll4Um5Vckh2YWNLVDV3MXNrZGxn?oc=5",
       "language": "en",
       "commodity": "TIN",
@@ -3260,7 +3588,7 @@
       "source": "Startup Fortune",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-25T17:40:17.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaDkxT3oySmZQeFpvcFBwQTZGNERTRTVGaDN4MUozN0lrZ2ZVWkNPZXVfMGhsMS1xS1hRZWJuT2FPUWJDSnVycS1kNmVfemNwV0RlbURuZExyZ0xQRzFYcWRoYkFPQjBDY2c5MTRlT1E3U1JmenZodFA5NjhqV2pyOE5PTFN1MUV4Y0tXcUN4a3lwZmJUN1ZhSQ?oc=5",
       "language": "en",
       "commodity": "TIN",
@@ -3483,7 +3811,7 @@
       "source": "Yahoo Finance UK",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-25T16:02:41.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nT09HeHV6Y0sxZENtQjJaRGc1czRidjZiUG53MEZaajRjMFcxMzloZDBxUjJVd3N6c1VhdXpwWDBNbDlnNDVhWlR1RGdMOVU5RlJSZGo1X1BrZ3lieFRFdHZlNA?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -3590,7 +3918,7 @@
       "source": "TradingView",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-25T13:49:06.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdXNvVEVnMDdFRGJ0MnJKaldVa3d4dWJJU2JjbU11bG5vU0RVb0M2ZzJISDZMT2xWUFplai1CdlYzdEhMYWR3MXlmVGlRZ2ZuaEw3dnNBbHZIbjh1emJKTmxRMHNhUGNzMVJXM0Ffdnc4ZnlSc1dJc2VOdlFtVUxHb3p0V00xUDhqSndxYzFkUHgzSlV5TVNhT2gzc002SGU2T00tejBtZnVEbUhGNTlLZjdhVkgxaUtGeHZtSGZnRTduQlFrUlRZSGVfQXJVUQ?oc=5",
       "language": "en",
       "commodity": "ALUMINUM",
@@ -3689,8 +4017,8 @@
       "priority": 30,
       "codexStatus": "PENDING",
       "codexReviewReason": "Rule direction is unclear",
-      "sent": false,
-      "sentAt": null
+      "sent": true,
+      "sentAt": "2026-12-27T02:35:43.116Z"
     },
     {
       "id": "37de8bd3b8650259433432dc684d8a38e9bc728ec42e1b047f45b5b171eb9882",
@@ -3815,7 +4143,7 @@
       "source": "TRT Afrika",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-25T12:40:47.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90VWtNUFVlWXFSY1dDSl82NjF0eExoelNaUGExb3NRN2ZJbndrNWt0bE9WS3NWOUNrVThsMDZCQjNaeXItak95WjlfcVNDWm94a2h2M3JhRXFWWTZScGtBdmdPOGs?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -3924,8 +4252,8 @@
       "description": "SCMP Best Bets: Knockin' Heels a knockout tip at Sha Tin South China Morning Post",
       "source": "South China Morning Post",
       "feedSource": "Google News Metals EN",
-      "publishedAt": "2026-12-25T12:25:23.000Z",
-      "fetchedAt": "2026-12-25T16:36:58.305Z",
+      "publishedAt": "2026-12-25T12:23:05.000Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYUFMMlR0Q3dCT1lRMUpudFFsTEN3bVNyRVpIdndlZGVMY0hGajl3WjNzSGlGb0pseE54ODlaVlhLeFdZZ2V2MW5fZ05uZS1xbHliVUtRSUpsVFB3X3pSOEw5alBCNTB1eGVZNHNnZnQ5SjVSVm9rNk41SFlHSlFkNGpjNUJvS3l0a0dEemg4MUlPaUJSTlJaT2x2QmRMRGhW0gGgAUFVX3lxTE5tTEU3c01yZHp5ZFNfcEpqdkxDZk43al84ck1hV1pwdVl3dGpYczZyVkdzdzVNU3pzN2ZocndZMlpHRWZPanUzemRNMUM5dGpsVEY4a2lnTDJMNElmR0FwUDVXTGE3bnpHbG52VnJwYjU2VUlMSGJrZEd5UkdoTlJyNEhVd1BMOXRqQ2FJdnNrSmlnNFpYMlJaVzNlZ2pEbHo?oc=5",
       "language": "en",
       "commodity": "TIN",
@@ -4022,7 +4350,7 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 18,
+      "priority": 10,
       "codexStatus": null,
       "codexReviewReason": null,
       "sent": false,
@@ -4141,13 +4469,13 @@
       "id": "8ed19f94f4749c73ae09ae38dbb8c703c615439bd1c6502dece8d3ddc5707a1b",
       "titleSourceHash": "37e8b502d898a940cf9bb9aee1610c045b675fc73ab37fb2af9ab829e60fdd32",
       "eventId": "377cf4647fad20e71c977d26e1a385b1726a818b3cf8b745ba32b6d83592c6b5",
-      "title": "Price to earnings ratio of LIBRA COPPER CORPORATION – TSXV:LCC",
+      "title": "Price to earnings ratio of Libra Copper Corporation – TSXV:LCC",
       "normalizedTitle": "price to earnings ratio of libra copper corporation tsxv lcc",
-      "description": "Price to earnings ratio of LIBRA COPPER CORPORATION – TSXV:LCC TradingView",
+      "description": "Price to earnings ratio of Libra Copper Corporation – TSXV:LCC TradingView",
       "source": "TradingView",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-25T10:15:33.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQlhMU3FtdUkzVHB6TUwtVVBZUEdVUDM1RUJUVXUtMmlXZ3lOSzNEczBkQUpjOHQyRktqbEQ3bHFIUmVSMUlGQ1FCUk1Hblhvbm9PSmZMQVFod2VQUDBmMkFqQVVvMzFuek5ZY0xLdTlWNFVsblZUM0FROGNqVG5aUFppbWdPMXIwaThDX1FzTGJRWHFCdDI4Yw?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -4184,8 +4512,8 @@
         "EARNINGS"
       ],
       "primaryCategory": "General",
-      "titleKo": "Price to earnings ratio of LIBRA COPPER CORPORATION – TSXV:LCC",
-      "summaryKo": "Price to earnings ratio of LIBRA COPPER CORPORATION – TSXV:LCC TradingView",
+      "titleKo": "Price to earnings ratio of Libra Copper Corporation – TSXV:LCC",
+      "summaryKo": "Price to earnings ratio of Libra Copper Corporation – TSXV:LCC TradingView",
       "marketImpact": "Unclear",
       "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
       "procurementImpact": "UNCLEAR",
@@ -4213,7 +4541,7 @@
         ],
         "region": "Unclear",
         "regions": [],
-        "summary": "Price to earnings ratio of LIBRA COPPER CORPORATION – TSXV:LCC TradingView",
+        "summary": "Price to earnings ratio of Libra Copper Corporation – TSXV:LCC TradingView",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
@@ -4235,7 +4563,7 @@
         ],
         "region": "Unclear",
         "regions": [],
-        "summary": "Price to earnings ratio of LIBRA COPPER CORPORATION – TSXV:LCC TradingView",
+        "summary": "Price to earnings ratio of Libra Copper Corporation – TSXV:LCC TradingView",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
@@ -4807,7 +5135,7 @@
       "source": "Finimize",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-25T09:32:17.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HVG84SVZ0b0RPNHRQamN4R1Q2NzlOUjVEbTRueVBwLV9PZmtLSFp0UF9IbC1BbGNLQ0FYX1o0Y0NKakdhb2RhVUFYNFljTERqd1pkbl9ZMEZrTlJ2dzZBOXhFTEN5TXp2aEU0cXRWX3FBb3Bza1c4?oc=5",
       "language": "en",
       "commodity": "ALUMINUM",
@@ -5029,7 +5357,7 @@
       "source": "TradingView",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-25T09:24:55.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMFcxVzhKUm04NTdBcWw5YnVJSF9GV2NlTlFWYzhfX0lkRkhTRk41SWJSaFF3QXZTOFpfbEh5VDRSQlB6cTloSTBDbXV1VlU5dzJxeGM4M0NfVkxDYjZueDl6eUxaQUpVVE9tRzRHY2w0TnZiZzJaX1lzUWZOU213V0ZCMjExRmdWYUJ6ZkpEWFZQbFh2U3J5MWVLdEJOOFZKQ3VBN1JoQVFfUmxfMkpnT2trYVQ2UWRlWml3eFBONFNaVkhPMTBXaVpJcFJvVkV6dUV5X2M4TENFWU1t?oc=5",
       "language": "en",
       "commodity": "ALUMINUM",
@@ -5136,7 +5464,7 @@
       "source": "energynews.pro",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-25T09:19:47.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU2NUNlVUUVRlZzAya0llNWFxVHVnenBCMjFzTUlPNVlXOHdBdTB3NUZOaWtJNzQ5MGhKYkJ6TmwxeWhJYkYwOVRqeG9laE04QkozamRHbVZNb1pxMXVRMTdXX1RmRV90LWNvT2RlTk1STFVHUnN4aFMxSm9yb2VMUTFUQjJiMUk0clVVRlF2cm0?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -5243,8 +5571,8 @@
       "priority": 27,
       "codexStatus": null,
       "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
+      "sent": true,
+      "sentAt": "2026-12-27T02:35:43.116Z"
     },
     {
       "id": "52042577980041f2ec7d24fc50185bef9e483d9ad6f4724c175e40b358480b72",
@@ -6028,7 +6356,7 @@
       "source": "Yahoo! Finance Canada",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-25T05:21:01.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40djRqRmZRSTR5SW9zWUVZYVlmSm9PVkpsV2lIR09Cc0ZMamxINndsaGhtSzJxNFpyTTVZOTVJbVFhNkRzYXI4NnB0enZXQXByVlIyTGhfSzNndw?oc=5",
       "language": "en",
       "commodity": "ALUMINUM",
@@ -6670,7 +6998,7 @@
       "source": "Mining.com",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-25T03:04:38.000Z",
-      "fetchedAt": "2026-12-26T23:04:40.181Z",
+      "fetchedAt": "2026-12-27T02:35:43.116Z",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOXpsdDV0LW9JWW9QLTlwYzNWaFV5c25NUG9vTlcweHJHczQ3Z2JoSXBtUy1wakRiN25PSkJfZVQyaXBIai1UQUR0VnZGb0Q2cjBWZDVzeEU0VGVRVjBDTVZoOEVWT2gtLTdFNDB3T2dfSkVSeDcxSGl3ekJjdDE1a2lHNV9PVEh5SlZSVlFCY21lNG5abWFrM0c2cmhuZEpNdHVNSW4tdUs1SU9sVEFoSlV4NURhdw?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -33639,328 +33967,6 @@
         "keyEvidence": [],
         "confidence": "LOW",
         "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 30,
-      "codexStatus": null,
-      "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
-    },
-    {
-      "id": "a1af86208305322fccf8e43f0c2b132d665c953d5d97e95ab298da81b382a34c",
-      "titleSourceHash": "ddf3f64c022e73a5f261bebeae1bcf47959d94ca7b12fd09255d5698f5fd9c1f",
-      "eventId": "13ec2d08522c7f776a7ed3c0cadc9dc095adb0a40311eb0c54fe557296284fe7",
-      "title": "LME copper may rise into $12,369-$12,563 range",
-      "normalizedTitle": "lme copper may rise into $12 369-$12 563 range",
-      "description": "LME copper may rise into $12,369-$12,563 range TradingView",
-      "source": "TradingView",
-      "feedSource": "Google News Metals EN",
-      "publishedAt": "2026-12-21T04:36:00.000Z",
-      "fetchedAt": "2026-12-21T18:59:59.659Z",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYW1fd0Z4QzQyeWNmNWxYel96TUdNMkVheXE5OVRmZDRCNU51Z0t3T1VzMzVLeVI4M0tlU0hQdEVUTlYwajI5eDg5Mm1OV3htNS1hYzdKXzY1bHc3aDFSTmZjYUhtM2R1bkxaT2ROcDdfcC1jeTZOMVZBR0FMOXN3aWZGQkZFNEdENFpfWkp1bWNQTjB5WHRjWVEwVFNVeDEyTnhySUNCeGxwbFVCR0xZY2xCUW8?oc=5",
-      "language": "en",
-      "commodity": "COPPER",
-      "relevanceScore": 11,
-      "matchedKeywords": [
-        "copper",
-        "LME copper"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 11,
-          "matchedKeywords": [
-            "copper",
-            "LME copper"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "COMPANY"
-      ],
-      "primaryCategory": "General",
-      "titleKo": "LME copper may rise into $12,369-$12,563 range",
-      "summaryKo": "LME copper may rise into $12,369-$12,563 range TradingView",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "COMPANY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "LME copper may rise into $12,369-$12,563 range TradingView",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "COMPANY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "LME copper may rise into $12,369-$12,563 range TradingView",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 32,
-      "codexStatus": null,
-      "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
-    },
-    {
-      "id": "f9d6c005bff2b2681371ee79f8f5149e73e46e29744ea55cb71570577db1cd68",
-      "titleSourceHash": "33b5e21c812058f8225cdc6dc14faa564845d07ceb1eafa628cc1f6485ce7066",
-      "eventId": "4ee57f384d7013352650981313963b241797523ca5a20126b9f9cb58dc260d48",
-      "title": "Zangge Mining Receives 1.54 Billion-Yuan Dividend from Tibet Julong Copper",
-      "normalizedTitle": "zangge mining receives 1 54 billion-yuan dividend from tibet julong copper",
-      "description": "Zangge Mining Receives 1.54 Billion-Yuan Dividend from Tibet Julong Copper www.marketscreener.com",
-      "source": "www.marketscreener.com",
-      "feedSource": "Google News Metals EN",
-      "publishedAt": "2026-12-21T04:03:10.000Z",
-      "fetchedAt": "2026-12-21T08:57:50.405Z",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXBiU29mR040RUwwTjdtQ2VZaHljVzdhVFFyRHoxOVp6S2NCZXJQN2VrcjExZTNjNjduNGFVbWpuRzJEZ25oQkxoZXpvRTk3a1d5Njc5VzFxeUVqaTBNQWVMNVlrSWZBbzh4bTd3VjViMmNHNzZmT0I2bURac3VqNkNlUzd1aUFhejAyNVlmQmtQT1piZjVvZTJ2NzA4YXdIekowMkVqOGtnbmVQUUdzODJfeVpTbU80VWZrNGh1dnFZbXItOUE?oc=5",
-      "language": "en",
-      "commodity": "COPPER",
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "copper"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "mining"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 9,
-          "matchedKeywords": [
-            "copper"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "mining"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "MINE"
-      ],
-      "primaryCategory": "Mine",
-      "titleKo": "Zangge Mining Receives 1.54 Billion-Yuan Dividend from Tibet Julong Copper",
-      "summaryKo": "Zangge Mining Receives 1.54 Billion-Yuan Dividend from Tibet Julong Copper www.marketscreener.com",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Zangge Mining Receives 1.54 Billion-Yuan Dividend from Tibet Julong Copper www.marketscreener.com",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Zangge Mining Receives 1.54 Billion-Yuan Dividend from Tibet Julong Copper www.marketscreener.com",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 34,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear",
-      "sent": false,
-      "sentAt": null
-    },
-    {
-      "id": "d74dd33a1ab389d747e3a4e640fba5065393ff391a48d77cb088881c34ee996b",
-      "titleSourceHash": "6a80859ef12b8d8c132e1ced16b4e0e96e73b866fe452550ef1d2c98d514ff6f",
-      "eventId": "d1c6521f2b77651347f3c94f647f4b4f06a1645015e108efec2d6a48e5e0ba6f",
-      "title": "러시아는 가격 경쟁력 덕분에 중국 시장에서 구리 정광의 시장 점유율을 높이고 있다.",
-      "normalizedTitle": "러시아는 가격 경쟁력 덕분에 중국 시장에서 구리 정광의 시장 점유율을 높이고 있다",
-      "description": "러시아는 가격 경쟁력 덕분에 중국 시장에서 구리 정광의 시장 점유율을 높이고 있다. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "feedSource": "Google News Metals KO",
-      "publishedAt": "2026-12-21T03:31:07.000Z",
-      "fetchedAt": "2026-12-21T18:59:59.659Z",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclAzcTVnOEh4SElOX0VYU3BjWWxqYXRiaXRtUEJfMzkwd1IxdFVRU3MyNjkwQ0lBLUcxOGRkLWhvcTlVOVV3b1RIOUFUcWhPYWxnb0JhRjRkeC1UcURLUldycVJVeDItWEhWbTl0d2t1d1FZZ0cyM1ZrVlBuMWd3dFk5Ui1Wa3JSS3pEYWV2OGc5Wl9tc3Q2TDFB?oc=5",
-      "language": "ko",
-      "commodity": "COPPER",
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "구리"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "가격"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 9,
-          "matchedKeywords": [
-            "구리"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "가격"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "PRICE",
-        "CHINA"
-      ],
-      "primaryCategory": "General",
-      "titleKo": "러시아는 가격 경쟁력 덕분에 중국 시장에서 구리 정광의 시장 점유율을 높이고 있다.",
-      "summaryKo": "러시아는 가격 경쟁력 덕분에 중국 시장에서 구리 정광의 시장 점유율을 높이고 있다. Vietnam.vn",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "SHORT_TERM",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE",
-          "CHINA"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "러시아는 가격 경쟁력 덕분에 중국 시장에서 구리 정광의 시장 점유율을 높이고 있다. Vietnam.vn",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE",
-          "CHINA"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "러시아는 가격 경쟁력 덕분에 중국 시장에서 구리 정광의 시장 점유율을 높이고 있다. Vietnam.vn",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
         "signals": [],
         "urgent": false
       },

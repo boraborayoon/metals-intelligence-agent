@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:04:40.181Z",
+  "generatedAt": "2026-12-27T02:35:43.116Z",
   "items": [
     {
       "id": "cabc8b685af9a55757dec20f0623e0b9e7fdab9910ad51a57f3cdca23764a936",
@@ -400,6 +400,43 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-19T20:33:42.277Z",
       "updatedAt": "2026-12-19T20:33:42.277Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "711ecc28832289b41182325d4d65e5c8f0ed143a761e52f80ab61bce16de860b",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Chilean court orders extension of shutdown at Anglo American’s copper mine",
+      "summary": "Chilean court orders extension of shutdown at Anglo American’s copper mine 104.1 WIKY",
+      "source": "104.1 WIKY",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQUp6bFJzcTFvdjdVMHdZbVkxRHNmRmlVbkNHZEJ1R3N2R2ZyMkZWY1RqVlZiWGNlX2s3UVhjNWw4NTIyTFhWVGNWX3duYkhzMmFKbU44WDJuYTJZQURsYWZieW9VSktUYWljRFFMVTRQUmFyc0RSN0hHTzFoNXdSdmdmelMxY2FOLXFXQV9NTktBR0piSjU1azRmZHRhVnBvc1M5MQ?oc=5",
+      "publishedAt": "2026-12-27T01:52:30.000Z",
+      "priority": 65,
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Supply Disruption",
+        "categories": [
+          "MINE",
+          "DISRUPTION"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Chilean court orders extension of shutdown at Anglo American’s copper mine 104.1 WIKY",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [],
+        "urgent": true
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-27T02:35:43.116Z",
+      "updatedAt": "2026-12-27T02:35:43.116Z",
       "analyzedAt": null
     },
     {
@@ -4278,44 +4315,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-24T08:54:08.976Z",
       "updatedAt": "2026-12-24T21:36:12.269Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "8e33ee9af8de92b1a895d5dbda355de9f59f7fab211f03277dc85c5d899c58e9",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Marimaca early copper mine works in Chile: capex and schedule lens for engineers",
-      "summary": "Marimaca early copper mine works in Chile: capex and schedule lens for engineers Geomechanics.io",
-      "source": "Geomechanics.io",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU3lYT3lFank0TFFfRTA1S1A5ang3eW5XRUtlZGRWd3VsR3FtbFlQckFYeS1WS245M3VVVkVnV0tPbU9qYzMxYnNCcHdndFRFQ3A4dHowUVJsN29OUGV4MkVGNUJWOURDV3hZQmlsS1l5ZlpiQzlmQUxzOWJNRlZfbHRRd2wyWnVGMkRUN0dvcUk1X0hDZXRxTVdfcUdzVUFWZzVteGlRZGNKZWhEN0pKOGhUYUkxLVNlRkVRVA?oc=5",
-      "publishedAt": "2026-11-27T00:01:52.000Z",
-      "priority": 39,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "MINE"
-        ],
-        "region": "Chile",
-        "regions": [
-          "Chile"
-        ],
-        "summary": "Marimaca early copper mine works in Chile: capex and schedule lens for engineers Geomechanics.io",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-27T05:23:04.784Z",
-      "updatedAt": "2026-11-27T05:23:04.784Z",
       "analyzedAt": null
     },
     {
@@ -9213,46 +9212,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-25T16:36:58.305Z",
       "updatedAt": "2026-12-25T16:36:58.305Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "7517c6a579093f57debdd673cc1fc8528313351b435579c45fe79450c4f510de",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Congo closes in on Chile’s copper crown: supply and project signals for mine planners",
-      "summary": "Congo closes in on Chile’s copper crown: supply and project signals for mine planners Geomechanics.io",
-      "source": "Geomechanics.io",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNWFYaVM4d3hQa245bG94aGgwdXFkSmpXdlBzV29lcjVDQVlsU2pLam1TNWJpVWUxR05tMTVNT1M0Nkd0VkFMVkZpVTZISVJ3VGFrMlVCYXZkdDJkRDQ3eVNhQWFndDE2ZDZOZzl6bkE1VE43ek1RWEtBMzZ3Q21yR0hhd1ZwM0pGY1FvNUlNSHQ5T21VQjJYNnhTSDQ3Rms4ck1aN0NvT0hoU0k4dnZvNlJxcktYZElMRmhHandmRng0QQ?oc=5",
-      "publishedAt": "2026-11-27T00:01:48.000Z",
-      "priority": 35,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply",
-        "categories": [
-          "SUPPLY",
-          "MINE",
-          "PROJECT"
-        ],
-        "region": "Chile",
-        "regions": [
-          "Chile"
-        ],
-        "summary": "Congo closes in on Chile’s copper crown: supply and project signals for mine planners Geomechanics.io",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "MEDIUM_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-27T05:23:04.784Z",
-      "updatedAt": "2026-11-27T05:23:04.784Z",
       "analyzedAt": null
     },
     {
@@ -18634,7 +18593,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-26T19:43:49.316Z",
-      "updatedAt": "2026-12-26T23:04:40.181Z",
+      "updatedAt": "2026-12-27T02:35:43.116Z",
       "analyzedAt": null
     },
     {
@@ -18673,6 +18632,42 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-26T23:04:40.181Z",
       "updatedAt": "2026-12-26T23:04:40.181Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "62a25e600770ce51c79d79151e585b180bd74bc251de90f1f8acb9e82f05235b",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Copper Precursor for ALD Market Demand Advances Toward 2035 as Advanced Packaging Expands",
+      "summary": "Copper Precursor for ALD Market Demand Advances Toward 2035 as Advanced Packaging Expands IndexBox",
+      "source": "IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeG1qMkQ3dFZhWmM2NmxTaUlQYUM3MkZyZzVycnBOc3oteVZZbW81TWVWUUhFcEZZZm0xaEp1WS1Fekp1eVhVdE9lenhSVkdpX3pmTFhFM0t3U0xuaGlzcWVzd0RBMUhoWkhOaVhfb0taa21neEVpNzFpLURtLVp5ZFNFVXlka2cwNW9tcmkxSVlnUVllM1Y2R1VucXFrb1dGYUk2czNhVVJ0aVBfeVFnM2ZhcWpDOUZocmFF?oc=5",
+      "publishedAt": "2026-12-26T19:26:46.000Z",
+      "priority": 30,
+      "reasonForCodexReview": "Rule direction is unclear",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Demand",
+        "categories": [
+          "DEMAND"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper Precursor for ALD Market Demand Advances Toward 2035 as Advanced Packaging Expands IndexBox",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-27T02:35:43.116Z",
+      "updatedAt": "2026-12-27T02:35:43.116Z",
       "analyzedAt": null
     },
     {
@@ -18753,7 +18748,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-26T19:43:49.316Z",
-      "updatedAt": "2026-12-26T23:04:40.181Z",
+      "updatedAt": "2026-12-27T02:35:43.116Z",
       "analyzedAt": null
     }
   ]
