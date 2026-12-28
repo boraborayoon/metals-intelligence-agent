@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:02:56.417Z",
+  "generatedAt": "2026-12-28T01:08:58.502Z",
   "items": [
     {
       "id": "cabc8b685af9a55757dec20f0623e0b9e7fdab9910ad51a57f3cdca23764a936",
@@ -2053,50 +2053,6 @@
       "analyzedAt": null
     },
     {
-      "id": "db56509ebf0237055ff580984bd3b4778187a4aad9b00c306f04fba264045476",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Strike at British Columbia copper mine wins support",
-      "summary": "Strike at British Columbia copper mine wins support The Militant",
-      "source": "The Militant",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaEtFVEpBTFhtVEZUNHJsY0s1VnY5cXNRbktjSmlvanpsd2NMLTZ5OGhnbC10dzY1WktrTTJxdWVmZ2dtd3ZfRnpLcTYyeXVqa2p0M3NNRzhEaE5OaGp0UlNqQmRGY25jS0FpUFdlWlFfck41LWhBaU5nNmc2RmVjV2pOZ280QnpQbDUxZkk2dGI?oc=5",
-      "publishedAt": "2026-11-27T21:35:06.000Z",
-      "priority": 46,
-      "reasonForCodexReview": "Material event taxonomy; High-impact event requires evidence review",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Bullish",
-        "procurementImpact": "NEGATIVE",
-        "category": "Labor Disruption",
-        "categories": [
-          "MINE",
-          "STRIKE",
-          "LOGISTICS"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Strike at British Columbia copper mine wins support The Militant",
-        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
-        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
-        "keyEvidence": [
-          "strike"
-        ],
-        "confidence": "MEDIUM",
-        "timeHorizon": "IMMEDIATE",
-        "signals": [
-          "Supply Tightening",
-          "Supply Disruption",
-          "Price Increase Risk"
-        ],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-27T23:44:49.914Z",
-      "updatedAt": "2026-11-27T23:44:49.914Z",
-      "analyzedAt": null
-    },
-    {
       "id": "ab51f37991c59ccee0a2bbd2a3dfa24f6ed2182d7c777b5691455f23510e1b3c",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -3324,6 +3280,48 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-27T16:39:10.782Z",
       "updatedAt": "2026-12-27T16:39:10.782Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "44d8428e7f7278b96ee43d110317e69155dc7172ccc334500edd342b5c296ac8",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "'낙구리방범대', '교톰사고' 3대 1로 꺾고 'Whiff 2026 SLL WINTER' 우승",
+      "summary": "'낙구리방범대', '교톰사고' 3대 1로 꺾고 'Whiff 2026 SLL WINTER' 우승 게임포커스",
+      "source": "게임포커스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BMGJtTnRhT29qRElkMUc4YXBxOGthd1JOeFRMUUJFcU5IY29hQmFYNTFFVXQzLXVNaDk2QkFrMmNKaDd5UWstNlRNUHJBRWZoWm44QjB2LWlmVXEza0RoaA?oc=5",
+      "publishedAt": "2026-12-28T00:58:16.000Z",
+      "priority": 42,
+      "reasonForCodexReview": "Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Operational Accident",
+        "categories": [
+          "ACCIDENT"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "'낙구리방범대', '교톰사고' 3대 1로 꺾고 'Whiff 2026 SLL WINTER' 우승 게임포커스",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "사고"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk"
+        ],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-28T01:08:58.502Z",
+      "updatedAt": "2026-12-28T01:08:58.502Z",
       "analyzedAt": null
     },
     {
@@ -5063,81 +5061,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-27T16:39:10.782Z",
       "updatedAt": "2026-12-27T21:02:56.417Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "45ba2700e2d32753f1009ccbbe3502c1ad2a67f1b0bee82854d215c101b02a26",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Copper price jumps most since January as short sellers retreat",
-      "summary": "Copper price jumps most since January as short sellers retreat Mining.com",
-      "source": "Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTDZjaFhudjR3WW5WQmNWV2dUZzQyWXEyNjFnQ1VYZFJzRkhfUmlhb2pHX2NCU0h0Z1dPdkpiYWJfLWR6TWNBa1dBNXY4aUNJYnRfOWUycmdvS2szeFdqTkxsRXlWNWVxRVE2a1J6NEdMRWlzaFVlVVZLaG5HX0RwWkFqVmkwYjZuMzlCLXQ5WQ?oc=5",
-      "publishedAt": "2026-11-27T21:56:15.000Z",
-      "priority": 38,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "PRICE",
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Copper price jumps most since January as short sellers retreat Mining.com",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-27T23:44:49.914Z",
-      "updatedAt": "2026-11-27T23:44:49.914Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "a4d8789ae4f913336f1a650c74c581925e1643938cdedae8685c3a189495971e",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Copper price jumps as shorts retreat: planning implications for mine projects",
-      "summary": "Copper price jumps as shorts retreat: planning implications for mine projects Geomechanics.io",
-      "source": "Geomechanics.io",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZERYTkxIamxCT25LZDA3aFhwMmlieVhXQlRSYTRmajZTS0pPOVFoNFF0UGpoZm1WN0V0RXY2X1M4S2xQNmIwaUhCX0MtY1NEQVl1RTZoNW9qNm1Mb3g1T0ZvY3lkNHdMVGlzc0VMaGZzbmtVLXZQYlpLZXNhLVJGRnFaQW4yS3NVS1FYRW5uRWlPZTV5TTJudjlXYUxVY3o5Ty03OG1WV0t3ejVVeFlPYmw5c0R6cVNO?oc=5",
-      "publishedAt": "2026-11-28T00:01:31.000Z",
-      "priority": 38,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "PRICE",
-          "MINE",
-          "PROJECT"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Copper price jumps as shorts retreat: planning implications for mine projects Geomechanics.io",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "MEDIUM_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-28T04:59:46.354Z",
-      "updatedAt": "2026-11-28T04:59:46.354Z",
       "analyzedAt": null
     },
     {
@@ -7738,7 +7661,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-27T21:02:56.417Z",
-      "updatedAt": "2026-12-27T21:02:56.417Z",
+      "updatedAt": "2026-12-28T01:08:58.502Z",
       "analyzedAt": null
     },
     {
@@ -10374,47 +10297,6 @@
       "analyzedAt": null
     },
     {
-      "id": "b696278dd690d3a999c54f9f3cdee559fb77dc80d5621fbae78dd83e02fc1807",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China",
-      "summary": "Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China Benzinga",
-      "source": "Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVHVmZGhtR0l1LTdvZ0RWcGRvS3pQNWVlLTFhWVVtdGt5eHdhZ1VHamR1UHYxOWM5bXoxVnR3NGE5V3hLUXh0Vl9DMjVaSVByMmhoM2JTQVpDNDFKSll3M2xkaHBhcVZ4UnB6dFZGTWNmQnlWRUhLTWJERmFqWm1JZE4xTEktdXRlR1QwU2RHa2hDZ2VENXBoRmZRS0ttRmU0V3VENUFjbFNfendjd3BQWi0yZ2UwVlFTRGx5TUZ0NDdGSmxBdVdxQXJiSnNRakd5YmFyRWt3?oc=5",
-      "publishedAt": "2026-12-27T16:00:06.000Z",
-      "priority": 35,
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Tariff",
-        "categories": [
-          "PRICE",
-          "INVENTORY",
-          "TARIFF",
-          "CHINA"
-        ],
-        "region": "China",
-        "regions": [
-          "China"
-        ],
-        "summary": "Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China Benzinga",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-27T16:39:10.782Z",
-      "updatedAt": "2026-12-27T21:02:56.417Z",
-      "analyzedAt": null
-    },
-    {
       "id": "49489a825853004bf4c861cc038a958a29df4c655ba75dbc225ff595cbec33c4",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -10486,81 +10368,6 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-07T13:31:19.711Z",
       "updatedAt": "2026-12-08T03:12:36.139Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "a0958f4920b7b4b6bc83bd9e69fdcc7de3114807929e4460ac8b8a10b147a4c1",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "[美증시] 금·은·구리 가격 급등에 광산주 '훨훨'…뉴몬트·골드필즈 주도",
-      "summary": "[美증시] 금·은·구리 가격 급등에 광산주 '훨훨'…뉴몬트·골드필즈 주도 미디어펜",
-      "source": "미디어펜",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xZzlxLVh5S1htTXpVNER3RDM3T0x0Y00zZU92a2U2WTJLLW5Ic0ZuN21SeE14ejkxSUcwQXEtSjNzMFRjZ1NjM2xBbHFadi1CWHNod9IBWEFVX3lxTE1id1o3ZVo5cnRqZEYyd1l6ZkNkZFVXWDZMZF95blY1TDlYZWRZM1BxSWdGTUJ3aGN3SEZvSlBxLVpMZ1A2TGwxVHp4bzJXQ0l1Sm92T3RZNy0?oc=5",
-      "publishedAt": "2026-11-27T22:30:00.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Mine",
-        "categories": [
-          "PRICE",
-          "MINE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "[美증시] 금·은·구리 가격 급등에 광산주 '훨훨'…뉴몬트·골드필즈 주도 미디어펜",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-27T23:44:49.914Z",
-      "updatedAt": "2026-11-27T23:44:49.914Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "04e7b3243dc89379b769ed02bd296060f5e54a59ecb55ed9a337dfc79e239e05",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Ero Copper Brazil mine halt: hydrological and risk lessons for project teams",
-      "summary": "Ero Copper Brazil mine halt: hydrological and risk lessons for project teams Geomechanics.io",
-      "source": "Geomechanics.io",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcENLMkNMM2NVQWJEMXZNYTRpVHNDN1pIOWpTZGpYLXBFb2xnNWp4VFBUVG5JdThZS1dNTkdMZVdaWTZjLWZnUmJwTTY1SHhHWUs0TldMdWNMN1ZXQi01Vkh1Y0lseEQzSFpqQ2JzSFFqNllHb3BVTHo4el9GMXNDbGdQOFFkRGFMR21ndWlCZWdSMTU5dGl1LW01cTNYQ3dCY1dzVzlWdHdBRFQ4S3h2R0tubXA0Vm8?oc=5",
-      "publishedAt": "2026-11-28T00:01:30.000Z",
-      "priority": 34,
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply Disruption",
-        "categories": [
-          "MINE",
-          "DISRUPTION",
-          "PROJECT"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Ero Copper Brazil mine halt: hydrological and risk lessons for project teams Geomechanics.io",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "IMMEDIATE",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-11-28T04:59:46.354Z",
-      "updatedAt": "2026-11-28T04:59:46.354Z",
       "analyzedAt": null
     },
     {
@@ -17959,7 +17766,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-27T21:02:56.417Z",
-      "updatedAt": "2026-12-27T21:02:56.417Z",
+      "updatedAt": "2026-12-28T01:08:58.502Z",
       "analyzedAt": null
     },
     {
@@ -17995,7 +17802,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-27T21:02:56.417Z",
-      "updatedAt": "2026-12-27T21:02:56.417Z",
+      "updatedAt": "2026-12-28T01:08:58.502Z",
       "analyzedAt": null
     },
     {
@@ -18031,7 +17838,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-27T21:02:56.417Z",
-      "updatedAt": "2026-12-27T21:02:56.417Z",
+      "updatedAt": "2026-12-28T01:08:58.502Z",
       "analyzedAt": null
     },
     {
@@ -18071,6 +17878,47 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-26T23:04:40.181Z",
       "updatedAt": "2026-12-26T23:04:40.181Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "b696278dd690d3a999c54f9f3cdee559fb77dc80d5621fbae78dd83e02fc1807",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China",
+      "summary": "Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China Benzinga",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVHVmZGhtR0l1LTdvZ0RWcGRvS3pQNWVlLTFhWVVtdGt5eHdhZ1VHamR1UHYxOWM5bXoxVnR3NGE5V3hLUXh0Vl9DMjVaSVByMmhoM2JTQVpDNDFKSll3M2xkaHBhcVZ4UnB6dFZGTWNmQnlWRUhLTWJERmFqWm1JZE4xTEktdXRlR1QwU2RHa2hDZ2VENXBoRmZRS0ttRmU0V3VENUFjbFNfendjd3BQWi0yZ2UwVlFTRGx5TUZ0NDdGSmxBdVdxQXJiSnNRakd5YmFyRWt3?oc=5",
+      "publishedAt": "2026-12-27T16:00:06.000Z",
+      "priority": 31,
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "PRICE",
+          "INVENTORY",
+          "TARIFF",
+          "CHINA"
+        ],
+        "region": "China",
+        "regions": [
+          "China"
+        ],
+        "summary": "Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China Benzinga",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2026-12-27T16:39:10.782Z",
+      "updatedAt": "2026-12-28T01:08:58.502Z",
       "analyzedAt": null
     },
     {
@@ -18150,7 +17998,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-27T16:39:10.782Z",
-      "updatedAt": "2026-12-27T21:02:56.417Z",
+      "updatedAt": "2026-12-28T01:08:58.502Z",
       "analyzedAt": null
     },
     {
@@ -18186,7 +18034,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-27T16:39:10.782Z",
-      "updatedAt": "2026-12-27T21:02:56.417Z",
+      "updatedAt": "2026-12-28T01:08:58.502Z",
       "analyzedAt": null
     },
     {
@@ -18519,7 +18367,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-27T16:39:10.782Z",
-      "updatedAt": "2026-12-27T21:02:56.417Z",
+      "updatedAt": "2026-12-28T01:08:58.502Z",
       "analyzedAt": null
     },
     {
