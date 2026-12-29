@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-28T19:04:25.792Z",
-  "nextScheduledRun": "2026-12-28T19:34:25.792Z",
-  "agentStatus": "DEGRADED",
-  "telegramStatus": "ERROR",
+  "lastUpdated": "2026-12-29T02:25:51.392Z",
+  "nextScheduledRun": "2026-12-29T02:55:51.392Z",
+  "agentStatus": "OK",
+  "telegramStatus": "OK",
   "kakaoStatus": "DISABLED",
   "intelligenceMode": "RULE_ONLY",
   "codexQueue": {
@@ -19,22 +19,23 @@
     {
       "name": "Google News Metals KO",
       "status": "OK",
-      "count": 99
+      "count": 100
     },
     {
       "name": "International Tin Association",
-      "status": "OK",
-      "count": 10
+      "status": "ERROR",
+      "count": 0,
+      "error": "Unexpected close tag\nLine: 92\nColumn: 7\nChar: >"
     }
   ],
   "runStats": {
-    "fetched": 209,
-    "relevant": 59,
-    "duplicates": 23,
-    "analyzed": 36,
-    "ruleAnalyzed": 36,
+    "fetched": 200,
+    "relevant": 48,
+    "duplicates": 14,
+    "analyzed": 34,
+    "ruleAnalyzed": 34,
     "codexPending": 500,
-    "sent": 4,
+    "sent": 5,
     "failed": 1
   }
 }

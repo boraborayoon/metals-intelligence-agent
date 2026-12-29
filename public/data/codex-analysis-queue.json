@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:04:25.792Z",
+  "generatedAt": "2026-12-29T02:25:51.392Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -507,16 +507,6 @@
       "publishedAt": "2026-12-28T15:12:49.000Z"
     },
     {
-      "id": "1e369abb977650bc3ffc97ef3afb5839fa9adebc26e5cd28b14a6bbc2c27a1b8",
-      "commodity": "COPPER",
-      "importance": "HIGH",
-      "title": "Freeport Stock Is 36% Off Its High With a 15% Copper Tariff Hanging Over New Year’s",
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "24/7 Wall St.",
-      "publishedAt": "2026-12-28T15:12:00.000Z"
-    },
-    {
       "id": "d6c0ab155a5b3ea55724c02887246dcc1f97c849dabc735436808e8cace6a576",
       "commodity": "COPPER",
       "importance": "HIGH",
@@ -545,6 +535,16 @@
       "codexStatus": "PENDING",
       "source": "TradingView",
       "publishedAt": "2026-12-22T04:10:00.000Z"
+    },
+    {
+      "id": "1e369abb977650bc3ffc97ef3afb5839fa9adebc26e5cd28b14a6bbc2c27a1b8",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "Freeport Stock Is 36% Off Its High With a 15% Copper Tariff Hanging Over New Year’s",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "24/7 Wall St.",
+      "publishedAt": "2026-12-28T15:12:00.000Z"
     },
     {
       "id": "d65e02e248238fb996e829e2069b728aad1b2967622e3091403f5684aca23cce",
@@ -1295,6 +1295,16 @@
       "codexStatus": "PENDING",
       "source": "BigMint",
       "publishedAt": "2026-12-26T14:07:20.000Z"
+    },
+    {
+      "id": "64de54c14a0cb11fbf1b0d4a071ebd1479d046ba83f19f58b03b39bbd2ba7610",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Thousands protest river pollution from Chile copper mine",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "RTL Today",
+      "publishedAt": "2026-12-29T02:22:58.000Z"
     },
     {
       "id": "ec43e92ee1be85b7b8ab08fa03fa3337057abf57ef5ca08c86071b52d6dd2d6c",
@@ -2154,7 +2164,7 @@
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
       "source": "Investing.com",
-      "publishedAt": "2026-12-28T11:41:42.000Z"
+      "publishedAt": "2026-12-28T18:25:57.000Z"
     },
     {
       "id": "9ff24e7b07cb6b37b8799d23120a6a91939dc630e473c01041627242dd70681d",
@@ -2487,16 +2497,6 @@
       "publishedAt": "2026-12-25T12:46:09.000Z"
     },
     {
-      "id": "6c5878b6f7581a1a6926ffe78b5d587f21f59d7bd81b6845830e75534fbffb91",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "DRC copper and cobalt mining could need up to 3,246 MW of power by 2042, study finds",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Green Building Africa",
-      "publishedAt": "2026-11-29T01:18:31.000Z"
-    },
-    {
       "id": "fc0a0b393af9cb019f462ee1b7e0ce200ba938527bdff669a9463f0c12e9acd1",
       "commodity": "TIN",
       "importance": "MEDIUM",
@@ -2733,8 +2733,18 @@
       "title": "Toxic Water in Chile Lays Bare Copper Mining’s Ecological Threat",
       "reasonForCodexReview": "Rule direction is unclear",
       "codexStatus": "PENDING",
-      "source": "Bloomberg.com",
-      "publishedAt": "2026-12-28T16:28:17.000Z"
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-28T21:01:02.000Z"
+    },
+    {
+      "id": "c0fefce21b9608a593661bbf0dad850b4cfb98ba0914f17e9c0f5718f6d24cbb",
+      "commodity": "MOLYBDENUM",
+      "importance": "MEDIUM",
+      "title": "中 페로몰리브덴 3년래 최고가…몰리브덴 정광값 상승에 제조원가 압박",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "스틸데일리",
+      "publishedAt": "2026-12-28T20:00:00.000Z"
     },
     {
       "id": "49489a825853004bf4c861cc038a958a29df4c655ba75dbc225ff595cbec33c4",
@@ -2755,16 +2765,6 @@
       "codexStatus": "PENDING",
       "source": "The Media Line",
       "publishedAt": "2026-12-07T08:56:50.000Z"
-    },
-    {
-      "id": "ebb4ce4306735f6a513cd455d4d39fc1a6d479f81032505be778993e33d78fdc",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Panama’s Cobre Panamá Process: Can a New Operating Framework Unlock Copper Investment and Supply?",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Spherical Insights",
-      "publishedAt": "2026-11-28T19:11:18.000Z"
     },
     {
       "id": "95fc0f715b941022db295a9e726618bffa6bb50a0d9829fc11fd1bb0a5c5a657",
@@ -4837,26 +4837,6 @@
       "publishedAt": "2026-12-28T02:56:00.000Z"
     },
     {
-      "id": "b16df001be22cd8a6ce9faf6aec4177493a29f49e688412e1bef213205a4a1b6",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Highland Valley Copper union puts six-figure price tag on proposed pension cuts",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Castanet Kamloops",
-      "publishedAt": "2026-12-28T18:54:28.000Z"
-    },
-    {
-      "id": "41f2b12e87ab7e700adab414ea8f7a3d9f4fc51f83ff0057fbd2d5d13b16a32f",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "More than 70% of the rare earth elements in aluminum refinery waste may be recoverable",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T15:20:02.000Z"
-    },
-    {
       "id": "9d8c3f80a57f2606237a65a1379b60b80834d1e5e9b91623248bd31abc3718b0",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -4865,16 +4845,6 @@
       "codexStatus": "PENDING",
       "source": "Livemint",
       "publishedAt": "2026-12-28T14:51:42.000Z"
-    },
-    {
-      "id": "0006be559e7a9aabcc27d894553d793b6b6c426a261753333a1fd251ca0dacb8",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Anglo American’s Copper Crisis Is Spilling Into 2027",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-28T14:25:08.000Z"
     },
     {
       "id": "e0b65244b443d9c5dc8cdfcca6c50c2d81b78a89c0e14ece1cf8f5164d1d60a6",
@@ -4917,6 +4887,36 @@
       "publishedAt": "2026-12-28T07:56:44.000Z"
     },
     {
+      "id": "44cd75b8872b55c2b61b76d7275191a167026449ef14f02db162f94ad76f2973",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "칠레 구리광산 오염수 유출 '일파만파'…수도 산티아고 식수·농업 타격",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "더구루",
+      "publishedAt": "2026-12-29T00:19:36.000Z"
+    },
+    {
+      "id": "c6a9c8de57db0c832241244e79471fbd151ff2864df29cb61d3a225fd9464064",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "미국 알루미늄 생산 확대…국내 소재주에 미칠 영향은?",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "핀포인트뉴스",
+      "publishedAt": "2026-12-28T22:03:16.000Z"
+    },
+    {
+      "id": "db61350c1583b46996a9711f10e20db2b4b3eb36cd1a9a2811cdfcab321d5819",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper Price December 29 2026",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Robinhood",
+      "publishedAt": "2026-12-28T19:03:25.000Z"
+    },
+    {
       "id": "c9559b8342d665bdd3595f3de709152d6d9887fd13827c334fcc23ab40504300",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -4957,6 +4957,36 @@
       "publishedAt": "2026-12-24T10:01:50.000Z"
     },
     {
+      "id": "b16df001be22cd8a6ce9faf6aec4177493a29f49e688412e1bef213205a4a1b6",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Highland Valley Copper union puts six-figure price tag on proposed pension cuts",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Castanet Kamloops",
+      "publishedAt": "2026-12-28T18:54:28.000Z"
+    },
+    {
+      "id": "41f2b12e87ab7e700adab414ea8f7a3d9f4fc51f83ff0057fbd2d5d13b16a32f",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "More than 70% of the rare earth elements in aluminum refinery waste may be recoverable",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T15:20:02.000Z"
+    },
+    {
+      "id": "0006be559e7a9aabcc27d894553d793b6b6c426a261753333a1fd251ca0dacb8",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Anglo American’s Copper Crisis Is Spilling Into 2027",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-28T14:25:08.000Z"
+    },
+    {
       "id": "0db01f4c799f974cf5eccaea0ff7e8908df877f38a8cd3617bbb1b31ddad8b13",
       "commodity": "ALUMINUM",
       "importance": "MEDIUM",
@@ -4975,36 +5005,6 @@
       "codexStatus": "PENDING",
       "source": "한국공공정책신문",
       "publishedAt": "2026-12-25T21:50:12.000Z"
-    },
-    {
-      "id": "f48e05f6c37032ad1a82d95a23cffb090eabada6ec2658736ab8102ea909c6ea",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "[영상] 시흥 고무·알루미늄 부품 생산 공장 화재…한때 대응 1단계",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "뉴스1",
-      "publishedAt": "2026-12-26T01:04:38.000Z"
-    },
-    {
-      "id": "4fd216a76f44cce486d3a480019fdc9180403fe6eba8a41dfa894116cc135d87",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "PV frame operating rates hold steady with production schedules rebounding slightly; aluminium prices under pressure as the centre shifts lower",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "AL Circle",
-      "publishedAt": "2026-12-26T06:27:33.000Z"
-    },
-    {
-      "id": "ca220d43ddcae1a9875a30b09043d66603a2fdc7331697e68a0a52031b155910",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "Learn Why The Bull Case For Century Aluminum Stock Could Change Following Tariff Policy Debate",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "Simply Wall St",
-      "publishedAt": "2026-12-26T02:10:54.000Z"
     }
   ]
 }
