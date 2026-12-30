@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:41:10.177Z",
+  "generatedAt": "2026-12-30T03:45:22.618Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -245,16 +245,6 @@
       "codexStatus": "PENDING",
       "source": "marketscreener.com",
       "publishedAt": "2026-12-24T07:23:04.000Z"
-    },
-    {
-      "id": "948a88f7cb8ece9d7d6718229e49aa7031906ec44ffdcfa511a331c1f848caf2",
-      "commodity": "TIN",
-      "importance": "HIGH",
-      "title": "Abandoned Rolava tin mine in the Czech Ore Mountains: its story",
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "Around Prague",
-      "publishedAt": "2026-11-30T00:30:25.000Z"
     },
     {
       "id": "a86b761650d7339a48f0c3779d43a84b5d95ae8054d18e99a377aa21e516cb4a",
@@ -515,6 +505,16 @@
       "codexStatus": "PENDING",
       "source": "France 24",
       "publishedAt": "2026-12-19T17:47:34.000Z"
+    },
+    {
+      "id": "7d52427485425edfddea6b9fbebf74ededa04807ecbfa69d348c5e6d7b6ce256",
+      "commodity": "TIN",
+      "importance": "HIGH",
+      "title": "Loud bang and flash reported in Tin Shui Wai, no cause found",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "China Labour Bulletin",
+      "publishedAt": "2026-12-29T22:46:18.000Z"
     },
     {
       "id": "ab51f37991c59ccee0a2bbd2a3dfa24f6ed2182d7c777b5691455f23510e1b3c",
@@ -1325,16 +1325,6 @@
       "codexStatus": "PENDING",
       "source": "www.xportsnews.com",
       "publishedAt": "2026-12-27T11:12:32.000Z"
-    },
-    {
-      "id": "9d38b224e00ca777ce8c5a8aabd02ed0ae7db227fcd944d38244175a886fcc40",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "中 CNGR, 인니에 연산 40만t 알루미늄 제련소 건설 검토…글렌코어와 자금 조달 협의",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "더구루",
-      "publishedAt": "2026-11-30T01:18:39.000Z"
     },
     {
       "id": "908b93e4513f098956121723f04cfc0d2a174e08fb62fcc9ae3260ba08484d30",
@@ -2845,26 +2835,6 @@
       "codexStatus": "PENDING",
       "source": "The Media Line",
       "publishedAt": "2026-12-07T08:56:50.000Z"
-    },
-    {
-      "id": "f2c622fac7b297df1acae61cf79b2ad448cbaa7939ca48ceba23f292bd3b4d72",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "구리 가격 하락에 페루 세수 감소 우려...엘니뇨 대응 재정지출 불확실해져 By The Guru",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Investing.com 한국어",
-      "publishedAt": "2026-11-30T01:12:00.000Z"
-    },
-    {
-      "id": "3086e300a55e866d6798beee0ec6da119184d237f94c0b276c822face78d9028",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BHP’s $26 billion bet on the future of copper",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "News24",
-      "publishedAt": "2026-11-29T23:45:23.000Z"
     },
     {
       "id": "5b385e3c50ab16f2255e15c1202cd7155c9795864936610c2990734d4a926c7e",
@@ -5005,6 +4975,36 @@
       "codexStatus": "PENDING",
       "source": "IndexBox",
       "publishedAt": "2026-12-29T21:46:18.000Z"
+    },
+    {
+      "id": "fbb541c144a01e3e80bea9a1e8bc7f424a4cca4a930c03fa500f0b25a10b9e4b",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "잠비아 구리광산, 농민 땅 위에 놓인 에너지 전환",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy",
+      "codexStatus": "PENDING",
+      "source": "한국공공정책신문",
+      "publishedAt": "2026-12-30T03:15:54.000Z"
+    },
+    {
+      "id": "8ad544ec64e7be76bc16a447e8edb111c8491c79beffe567ddc4fd2353581f0f",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "신한證 “풍산, 구리 가격 하락·환율 부담에 실적 기대치 하회...목표주가↓”",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "한국증권신문",
+      "publishedAt": "2026-12-30T02:26:28.000Z"
+    },
+    {
+      "id": "12c57c8ef8c43ac6594b467bb05e78a8d8556ace4b274cc7b9ad07d40b7ee933",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "풍산, 4분기 구리 가격·환율 부담에 수익성 둔화",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "알파경제",
+      "publishedAt": "2026-12-30T02:15:56.000Z"
     }
   ]
 }
