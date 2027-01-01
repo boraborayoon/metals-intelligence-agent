@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:24:53.928Z",
+  "generatedAt": "2027-01-01T02:11:08.870Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -285,6 +285,16 @@
       "codexStatus": "PENDING",
       "source": "TradingKey",
       "publishedAt": "2026-12-31T03:51:52.000Z"
+    },
+    {
+      "id": "df54db50957a52978ffc1d654193b2deb52d6d61ef915e2aef8c2c3ed3c7e1cb",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "Copper futures surged as 15% refined copper tariff neared.",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "CME Group",
+      "publishedAt": "2026-12-31T22:00:41.000Z"
     },
     {
       "id": "6f1ea6c049d265a4de2e8a6475ccc3a14cdacd9669c48d8832ef57306314d31d",
@@ -607,16 +617,6 @@
       "publishedAt": "2026-12-31T13:21:11.000Z"
     },
     {
-      "id": "d90c06809f34bd7e606f2207ac2ef25ecae63de970b7bd0686f309c5c3592c6f",
-      "commodity": "COPPER",
-      "importance": "HIGH",
-      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "CNBC",
-      "publishedAt": "2026-12-31T12:52:18.000Z"
-    },
-    {
       "id": "46119a6d9915b02c3be9ce976e77bc0e5219dd461af6033c330b208b84ded488",
       "commodity": "COPPER",
       "importance": "HIGH",
@@ -677,6 +677,16 @@
       "publishedAt": "2026-12-31T15:07:00.000Z"
     },
     {
+      "id": "e51421051ce8136c9c73297cba98cb6295fb60efab45bd6e0fe47063fe0edfa3",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "[뉴욕증시] 유가 급등·구리 관세에 나흘째 하락···연간 애플 24%↑·엔비디아 28%↓",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "서울파이낸스",
+      "publishedAt": "2026-12-31T23:23:21.000Z"
+    },
+    {
       "id": "d6c0ab155a5b3ea55724c02887246dcc1f97c849dabc735436808e8cace6a576",
       "commodity": "COPPER",
       "importance": "HIGH",
@@ -695,6 +705,16 @@
       "codexStatus": "PENDING",
       "source": "China Labour Bulletin",
       "publishedAt": "2026-12-29T22:46:18.000Z"
+    },
+    {
+      "id": "95f3f37534dbb4a958f972d8f29c4ab81d77f3392fcf3ba364287c5afa9a26c2",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "Chile faces higher costs as the U.S. targets refined copper with tariffs of up to 30%",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "Latin Times",
+      "publishedAt": "2026-12-31T22:09:13.000Z"
     },
     {
       "id": "ab51f37991c59ccee0a2bbd2a3dfa24f6ed2182d7c777b5691455f23510e1b3c",
@@ -2937,24 +2957,14 @@
       "publishedAt": "2026-12-31T09:16:36.000Z"
     },
     {
-      "id": "33ca3271d957994a363b4188fa00fbc26317bb684a751c714aae09d0785489d7",
+      "id": "4d79c96ef2f08956122f27e622c9a57de21e0bfbbc8bddab2ddb7ed64f78900a",
       "commodity": "COPPER",
       "importance": "MEDIUM",
-      "title": "트럼프, 정제구리 15% 관세…구리 선물 18% 폭등",
+      "title": "Copper Tariff Shock: Can Copper Pull Silver Prices Higher Into 2027? | Metals Minute Phil Streible",
       "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
       "codexStatus": "PENDING",
-      "source": "블록미디어",
-      "publishedAt": "2026-12-31T19:22:06.000Z"
-    },
-    {
-      "id": "697bf824d19df2a00d6783cd16dce49ceba732a1c4918b58f4e558c932d7c6b1",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "트럼프, 수입 정련 구리에 15% 관세…구리값 급등",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "MTN 머니투데이방송",
-      "publishedAt": "2026-12-31T17:26:01.000Z"
+      "source": "The Globe and Mail",
+      "publishedAt": "2027-01-01T00:45:00.000Z"
     },
     {
       "id": "efa8577897ec1324838fcafee81b2cb0dfa27624c1f1941fb0622c01535ff71c",
@@ -3245,16 +3255,6 @@
       "codexStatus": "PENDING",
       "source": "Global Times",
       "publishedAt": "2026-12-31T04:21:00.000Z"
-    },
-    {
-      "id": "9cfe1170e4512251a03d6d848f72a09a50e6912df537267b9c0e71cd4b0c2b51",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Chile to Protest U.S. 15% Tariff on Refined Copper",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "Briefs Finance",
-      "publishedAt": "2026-12-31T17:52:00.000Z"
     },
     {
       "id": "67b6a54eb13695920887ffa8bab47d9fd57d403beb60d236f1e377574275c94c",

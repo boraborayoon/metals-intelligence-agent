@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:24:53.928Z",
+  "generatedAt": "2027-01-01T02:11:08.870Z",
   "items": [
     {
       "id": "cabc8b685af9a55757dec20f0623e0b9e7fdab9910ad51a57f3cdca23764a936",
@@ -1185,6 +1185,42 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-31T06:26:24.949Z",
       "updatedAt": "2026-12-31T06:26:24.949Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "df54db50957a52978ffc1d654193b2deb52d6d61ef915e2aef8c2c3ed3c7e1cb",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Copper futures surged as 15% refined copper tariff neared.",
+      "summary": "Copper futures surged as 15% refined copper tariff neared. CME Group",
+      "source": "CME Group",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHUtYkJKejVFX3dZWmZ5U0xITzgxS3U0OU0tblJhbEktWTFhUk1FTWk3MThzcWZSV1g5NjBWSjRPOTdJbmdoT2diSXZQY3kxRVk2cjZqYkZ6TU93R2h1YVg2X2pNb29VcWN1OVpBSUFFZzFnTEVWVzJWanFNT0E5MDg4VjBGNDYwcWtSaEtuVWpWOXdwZDh5ckxERG9IQWJPZ2NhNDNPNW5FbWloYTNv?oc=5",
+      "publishedAt": "2026-12-31T22:00:41.000Z",
+      "priority": 51,
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Copper futures surged as 15% refined copper tariff neared. CME Group",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2027-01-01T02:11:08.870Z",
+      "updatedAt": "2027-01-01T02:11:08.870Z",
       "analyzedAt": null
     },
     {
@@ -2393,43 +2429,6 @@
       "analyzedAt": null
     },
     {
-      "id": "d90c06809f34bd7e606f2207ac2ef25ecae63de970b7bd0686f309c5c3592c6f",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "summary": "Copper prices surge as Trump puts 15% tariff on refined product CNBC",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5",
-      "publishedAt": "2026-12-31T12:52:18.000Z",
-      "priority": 49,
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "ruleAnalysis": {
-        "importance": "HIGH",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Tariff",
-        "categories": [
-          "PRICE",
-          "TARIFF"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Copper prices surge as Trump puts 15% tariff on refined product CNBC",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-31T14:55:23.564Z",
-      "updatedAt": "2026-12-31T14:55:23.564Z",
-      "analyzedAt": null
-    },
-    {
       "id": "46119a6d9915b02c3be9ce976e77bc0e5219dd461af6033c330b208b84ded488",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -2650,6 +2649,42 @@
       "analyzedAt": null
     },
     {
+      "id": "e51421051ce8136c9c73297cba98cb6295fb60efab45bd6e0fe47063fe0edfa3",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "[뉴욕증시] 유가 급등·구리 관세에 나흘째 하락···연간 애플 24%↑·엔비디아 28%↓",
+      "summary": "[뉴욕증시] 유가 급등·구리 관세에 나흘째 하락···연간 애플 24%↑·엔비디아 28%↓ 서울파이낸스",
+      "source": "서울파이낸스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xV2NDM01uY1gxSE1fejZ1UDNDR2NHQndVVFRBZWFUT0pXX2htVTVsMEh6VmhsbkFZdkJNejhRdmhMVWpBMXJfU2pFaTJPYl9rSFNzak9EVXhFQWJyLUxWOUpNTVVIbzI2NGc?oc=5",
+      "publishedAt": "2026-12-31T23:23:21.000Z",
+      "priority": 49,
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "[뉴욕증시] 유가 급등·구리 관세에 나흘째 하락···연간 애플 24%↑·엔비디아 28%↓ 서울파이낸스",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2027-01-01T02:11:08.870Z",
+      "updatedAt": "2027-01-01T02:11:08.870Z",
+      "analyzedAt": null
+    },
+    {
       "id": "d6c0ab155a5b3ea55724c02887246dcc1f97c849dabc735436808e8cace6a576",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -2727,6 +2762,44 @@
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-30T03:45:22.618Z",
       "updatedAt": "2026-12-30T03:45:22.618Z",
+      "analyzedAt": null
+    },
+    {
+      "id": "95f3f37534dbb4a958f972d8f29c4ab81d77f3392fcf3ba364287c5afa9a26c2",
+      "commodity": "COPPER",
+      "subCommodity": null,
+      "title": "Chile faces higher costs as the U.S. targets refined copper with tariffs of up to 30%",
+      "summary": "Chile faces higher costs as the U.S. targets refined copper with tariffs of up to 30% Latin Times",
+      "source": "Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iZERBN3JCTzRmS3pFWmo1QTBSNW1mUFpQdWhiMmpSZDh0UC1mbHdDZ3drRjRKQXRqNmNQWllFc0JEcEFJOEtTUkxfNmxWZDR6Q1lhaWQ2ZzZZZEhBR1k4elBYdzZXWTgyQVFRcnNLeFJ5OWdhV0JoNg?oc=5",
+      "publishedAt": "2026-12-31T22:09:13.000Z",
+      "priority": 48,
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF"
+        ],
+        "region": "Chile",
+        "regions": [
+          "Chile"
+        ],
+        "summary": "Chile faces higher costs as the U.S. targets refined copper with tariffs of up to 30% Latin Times",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "codexStatus": "PENDING",
+      "queuedAt": "2027-01-01T02:11:08.870Z",
+      "updatedAt": "2027-01-01T02:11:08.870Z",
       "analyzedAt": null
     },
     {
@@ -2919,7 +2992,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-31T14:55:23.564Z",
-      "updatedAt": "2026-12-31T21:24:53.928Z",
+      "updatedAt": "2027-01-01T02:11:08.870Z",
       "analyzedAt": null
     },
     {
@@ -3070,7 +3143,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-31T06:26:24.949Z",
-      "updatedAt": "2026-12-31T21:24:53.928Z",
+      "updatedAt": "2027-01-01T02:11:08.870Z",
       "analyzedAt": null
     },
     {
@@ -3447,7 +3520,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-31T14:55:23.564Z",
-      "updatedAt": "2026-12-31T21:24:53.928Z",
+      "updatedAt": "2027-01-01T02:11:08.870Z",
       "analyzedAt": null
     },
     {
@@ -3484,7 +3557,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-31T14:55:23.564Z",
-      "updatedAt": "2026-12-31T21:24:53.928Z",
+      "updatedAt": "2027-01-01T02:11:08.870Z",
       "analyzedAt": null
     },
     {
@@ -3560,7 +3633,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-31T21:24:53.928Z",
-      "updatedAt": "2026-12-31T21:24:53.928Z",
+      "updatedAt": "2027-01-01T02:11:08.870Z",
       "analyzedAt": null
     },
     {
@@ -11192,14 +11265,14 @@
       "analyzedAt": null
     },
     {
-      "id": "33ca3271d957994a363b4188fa00fbc26317bb684a751c714aae09d0785489d7",
+      "id": "4d79c96ef2f08956122f27e622c9a57de21e0bfbbc8bddab2ddb7ed64f78900a",
       "commodity": "COPPER",
       "subCommodity": null,
-      "title": "트럼프, 정제구리 15% 관세…구리 선물 18% 폭등",
-      "summary": "트럼프, 정제구리 15% 관세…구리 선물 18% 폭등 블록미디어",
-      "source": "블록미디어",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlNW9vWmRzdmlWWkFjUTdFWGwtUTBTWU9mb1o0eXBocS1Rc2Q4Nkprb1pmZDFiZVhiQ1pjcTdYLUdxNll2ZDhGRllOb0tPc0EyRnYwYXhUV20?oc=5",
-      "publishedAt": "2026-12-31T19:22:06.000Z",
+      "title": "Copper Tariff Shock: Can Copper Pull Silver Prices Higher Into 2027? | Metals Minute Phil Streible",
+      "summary": "Copper Tariff Shock: Can Copper Pull Silver Prices Higher Into 2027? | Metals Minute Phil Streible The Globe and Mail",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQUkg2ODVKLWVUVUFrc09xa21jdDZ5bWpoZXVqY3p4LTlkWXg1ZDVGREMzd19nOEhNQjNORXpGNXo0NjZONUluZVdCcnRHWWhJQWVQa1ZPVW5pd2puN3lLM050aFdLemJkTWhOYXYxSWpDMFAwU211b3BZSDY3VkNnclJaREFveXdVcS16T3dfbXJobGFsX0VQS1B1a1lnc0tpSXpIVEhQOUJtdF9WMU1WWmhZaWRCa01sTEFQYVNxRzNPNGxWbmdUYnd0ZEtrU3ZCNmRla0pjdm9OR05oY3FZbW1TNkJiQzZoZWJUTzFJc055SmRkd2d6RkJWdk9wTGJMWjdMaWdzdFNKdktQXy0ya2wyUQ?oc=5",
+      "publishedAt": "2027-01-01T00:45:00.000Z",
       "priority": 36,
       "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
       "ruleAnalysis": {
@@ -11208,49 +11281,12 @@
         "procurementImpact": "UNCLEAR",
         "category": "Tariff",
         "categories": [
+          "PRICE",
           "TARIFF"
         ],
         "region": "Unclear",
         "regions": [],
-        "summary": "트럼프, 정제구리 15% 관세…구리 선물 18% 폭등 블록미디어",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-31T21:24:53.928Z",
-      "updatedAt": "2026-12-31T21:24:53.928Z",
-      "analyzedAt": null
-    },
-    {
-      "id": "697bf824d19df2a00d6783cd16dce49ceba732a1c4918b58f4e558c932d7c6b1",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "트럼프, 수입 정련 구리에 15% 관세…구리값 급등",
-      "summary": "트럼프, 수입 정련 구리에 15% 관세…구리값 급등 MTN 머니투데이방송",
-      "source": "MTN 머니투데이방송",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91elJLRlJFaUpZYk4taTEyVDF6VDhFbUZpMC1zZUhCdlhRR2didUQwNDg3NHYyUjNkZFBsekxSWTJ1V1JiRW1KdnU0b0lCeTdCRnhxMUVuNHRwUE5JQmdZ?oc=5",
-      "publishedAt": "2026-12-31T17:26:01.000Z",
-      "priority": 36,
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Tariff",
-        "categories": [
-          "REFINERY",
-          "IMPORT",
-          "TARIFF"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "트럼프, 수입 정련 구리에 15% 관세…구리값 급등 MTN 머니투데이방송",
+        "summary": "Copper Tariff Shock: Can Copper Pull Silver Prices Higher Into 2027? | Metals Minute Phil Streible The Globe and Mail",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
@@ -11261,8 +11297,8 @@
       },
       "codexAnalysis": null,
       "codexStatus": "PENDING",
-      "queuedAt": "2026-12-31T21:24:53.928Z",
-      "updatedAt": "2026-12-31T21:24:53.928Z",
+      "queuedAt": "2027-01-01T02:11:08.870Z",
+      "updatedAt": "2027-01-01T02:11:08.870Z",
       "analyzedAt": null
     },
     {
@@ -12387,44 +12423,6 @@
       "analyzedAt": null
     },
     {
-      "id": "9cfe1170e4512251a03d6d848f72a09a50e6912df537267b9c0e71cd4b0c2b51",
-      "commodity": "COPPER",
-      "subCommodity": null,
-      "title": "Chile to Protest U.S. 15% Tariff on Refined Copper",
-      "summary": "Chile to Protest U.S. 15% Tariff on Refined Copper Briefs Finance",
-      "source": "Briefs Finance",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ3NZbWM4T2lCZGl4bFJTeEtCckJydnFTRUFEOEVwUmRqWUhOMXJYT0VOR3otcGxWX3BlUjhiRkpTa0FmcThDUEp6VVl1VDFsYWZROHBPemhtRGlmMTVQcGc1T2dITlpSdDkyY1dzY3pTbWkwNWQwWXBSZ3BsSnVOc0hB?oc=5",
-      "publishedAt": "2026-12-31T17:52:00.000Z",
-      "priority": 35,
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Tariff",
-        "categories": [
-          "TARIFF"
-        ],
-        "region": "Chile",
-        "regions": [
-          "Chile"
-        ],
-        "summary": "Chile to Protest U.S. 15% Tariff on Refined Copper Briefs Finance",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "codexStatus": "PENDING",
-      "queuedAt": "2026-12-31T21:24:53.928Z",
-      "updatedAt": "2026-12-31T21:24:53.928Z",
-      "analyzedAt": null
-    },
-    {
       "id": "67b6a54eb13695920887ffa8bab47d9fd57d403beb60d236f1e377574275c94c",
       "commodity": "COPPER",
       "subCommodity": null,
@@ -12459,7 +12457,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-31T14:55:23.564Z",
-      "updatedAt": "2026-12-31T21:24:53.928Z",
+      "updatedAt": "2027-01-01T02:11:08.870Z",
       "analyzedAt": null
     },
     {
@@ -12495,7 +12493,7 @@
       "codexAnalysis": null,
       "codexStatus": "PENDING",
       "queuedAt": "2026-12-31T14:55:23.564Z",
-      "updatedAt": "2026-12-31T21:24:53.928Z",
+      "updatedAt": "2027-01-01T02:11:08.870Z",
       "analyzedAt": null
     },
     {
