@@ -1,6 +1,565 @@
 {
-  "generatedAt": "2027-01-01T23:48:04.134Z",
+  "generatedAt": "2027-01-02T06:23:58.545Z",
   "items": [
+    {
+      "id": "3c684d0765be8ab8114a8b339d53a81e68e3f324f9a7ec344d0fbe3fab0cce3e",
+      "titleSourceHash": "f354e33547d75d8b248dbe63d14f36c5ec8605d53f5064cd11e52075fb6a8d68",
+      "eventId": "1d7f03348ccdc70204977cce28ada4084bf996c5148a660cc6c69c39c86e8e06",
+      "title": "트럼프, 정제구리에 15% 관세…내년 30%로 인상",
+      "normalizedTitle": "트럼프 정제구리에 15% 관세 내년 30%로 인상",
+      "description": "트럼프, 정제구리에 15% 관세…내년 30%로 인상 재경일보",
+      "source": "재경일보",
+      "feedSource": "Google News Metals KO",
+      "publishedAt": "2027-01-02T05:08:53.000Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBza0ZZZWtMcEdzSDRaLUNjVEhnWmpsMlRKeG9oeEUtelZ0Y01KR0FmbkwwSGJrc3hUdTZvMHJrTmRmLThSd2dwbU9Tbw?oc=5",
+      "language": "ko",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "구리"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "관세"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "구리"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "관세"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "TARIFF"
+      ],
+      "primaryCategory": "Tariff",
+      "titleKo": "트럼프, 정제구리에 15% 관세…내년 30%로 인상",
+      "summaryKo": "트럼프, 정제구리에 15% 관세…내년 30%로 인상 재경일보",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": true,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "트럼프, 정제구리에 15% 관세…내년 30%로 인상 재경일보",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "트럼프, 정제구리에 15% 관세…내년 30%로 인상 재경일보",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 34,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "sent": true,
+      "sentAt": "2027-01-02T06:23:58.545Z"
+    },
+    {
+      "id": "c7edce706cf0532fb0fb57211249b8126d6202f59f8ec0084f1c685636e40bac",
+      "titleSourceHash": "0838f4b99ff90938e5974ffc12ce69ab5de8d29c0f8b21627f89cb6475e8d381",
+      "eventId": "b179d2b0f909f37fbe3e754f9a2a67468bc522cdbf3c6df8082549d78e7004e6",
+      "title": "Oil And Copper Rally On Iran Strike Fears And New US Tariffs",
+      "normalizedTitle": "oil and copper rally on iran strike fears and new us tariffs",
+      "description": "Oil And Copper Rally On Iran Strike Fears And New US Tariffs InsuranceNewsNet",
+      "source": "InsuranceNewsNet",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2027-01-02T02:26:18.000Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSmpSZDYtajdUOUM2UC1DYjVsM0tGOUxkejRYTHVodXIyd2I0bGpwMXhjZmZKeVRLVVZvSjVBVVZId2cxNEc5ZDhaSGFtNm1rcFdzUWt6Qk55dHRSOGh3NXJKd1d1LTdMQ05LZTJDd2ZkaHpwR1J1NF9RbGVLSzhXTDE4QTJvbGRFVV8yeG53Vld4eWhnNDFVWjNnamMzbk0?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "strike"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "strike"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "STRIKE",
+        "TARIFF"
+      ],
+      "primaryCategory": "Labor Disruption",
+      "titleKo": "Oil And Copper Rally On Iran Strike Fears And New US Tariffs",
+      "summaryKo": "Oil And Copper Rally On Iran Strike Fears And New US Tariffs InsuranceNewsNet",
+      "marketImpact": "Bullish",
+      "impactReasonKo": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+      "procurementImpact": "NEGATIVE",
+      "procurementReasonKo": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "IMMEDIATE",
+      "confidence": "MEDIUM",
+      "signals": [
+        "Supply Tightening",
+        "Supply Disruption",
+        "Price Increase Risk"
+      ],
+      "keyEvidence": [
+        "strike"
+      ],
+      "conflictingSignals": false,
+      "codexReviewEvent": true,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Labor Disruption",
+        "categories": [
+          "STRIKE",
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Oil And Copper Rally On Iran Strike Fears And New US Tariffs InsuranceNewsNet",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "strike"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk"
+        ],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Labor Disruption",
+        "categories": [
+          "STRIKE",
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Oil And Copper Rally On Iran Strike Fears And New US Tariffs InsuranceNewsNet",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "strike"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk"
+        ],
+        "urgent": false
+      },
+      "priority": 42,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Material event taxonomy; High-impact event requires evidence review",
+      "sent": true,
+      "sentAt": "2027-01-02T06:23:58.545Z"
+    },
+    {
+      "id": "6a51cd58a822c1f02d579ce642bb7948934e9041fac663cf20967a73297f377e",
+      "titleSourceHash": "cc44eda460b7b7ec15a020d160d1828a47767b2cd0c2aeaeea441bcbb7a0d845",
+      "eventId": "d92dd76b07d5378ea80be2068509d15989d94419abb4f32334c4703069f9b5bb",
+      "title": "금·구리 강세에도 니켈에 발목 스미토모금속광산, 2026년 주가 2.28% 하락",
+      "normalizedTitle": "금·구리 강세에도 니켈에 발목 스미토모금속광산 2026년 주가 2 28% 하락",
+      "description": "금·구리 강세에도 니켈에 발목 스미토모금속광산, 2026년 주가 2.28% 하락 www.thecommoditiesnews.com",
+      "source": "www.thecommoditiesnews.com",
+      "feedSource": "Google News Metals KO",
+      "publishedAt": "2027-01-02T01:06:35.000Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZWkJ5WGdieDNnQXFlSk54bGtBTS1PdWlOU3N0d0JvQW9JSUpmdGtTUzVxaVdMdU5fMkRVRllhd3dLVGt4cmxCNGQtQkw1NGFzNWFZQmtjY3BzaXdFaEliM29WeEM5bjVWMEdQR0ZqanNzVUZZUDlz?oc=5",
+      "language": "ko",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "구리"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "광산"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "구리"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "광산"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "MINE"
+      ],
+      "primaryCategory": "Mine",
+      "titleKo": "금·구리 강세에도 니켈에 발목 스미토모금속광산, 2026년 주가 2.28% 하락",
+      "summaryKo": "금·구리 강세에도 니켈에 발목 스미토모금속광산, 2026년 주가 2.28% 하락 www.thecommoditiesnews.com",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "금·구리 강세에도 니켈에 발목 스미토모금속광산, 2026년 주가 2.28% 하락 www.thecommoditiesnews.com",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Mine",
+        "categories": [
+          "MINE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "금·구리 강세에도 니켈에 발목 스미토모금속광산, 2026년 주가 2.28% 하락 www.thecommoditiesnews.com",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 34,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": true,
+      "sentAt": "2027-01-02T06:23:58.545Z"
+    },
+    {
+      "id": "c023dbacc6ec03ce22fa2b7db7bd53bbdb6dc5b8e70288f935d0fcd002a9b62f",
+      "titleSourceHash": "e3611225fcb66af7dd59b812e650f956a65716fd2a598257d5c01acb56519923",
+      "eventId": "8ae0e0b8ac532d8d96eea555756540257758142f22f7ca89a0c528a94fbf8cc9",
+      "title": "금과 구리 가격은 2027년 초에 상승할 것으로 예상됩니다.",
+      "normalizedTitle": "금과 구리 가격은 2027년 초에 상승할 것으로 예상됩니다",
+      "description": "금과 구리 가격은 2027년 초에 상승할 것으로 예상됩니다. Vietnam.vn",
+      "source": "Vietnam.vn",
+      "feedSource": "Google News Metals KO",
+      "publishedAt": "2027-01-02T00:41:20.000Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wYWx6dmMzd1BqcGluM01CaDgxNkJUaWFCT2VGRUswN0ZyWVZXaWJ6bm1qcnd0SWVUdGYybGcyQ2NPYXZxNVhSZEIyZEVXalBvSVFaVlpURkxnRFNnUmtwTWU0SWlfRlk2ckNBX19fS2Y1Xzh5OEN0Mw?oc=5",
+      "language": "ko",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "구리"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "가격"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "구리"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "가격"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "PRICE"
+      ],
+      "primaryCategory": "General",
+      "titleKo": "금과 구리 가격은 2027년 초에 상승할 것으로 예상됩니다.",
+      "summaryKo": "금과 구리 가격은 2027년 초에 상승할 것으로 예상됩니다. Vietnam.vn",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "SHORT_TERM",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": false,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "PRICE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "금과 구리 가격은 2027년 초에 상승할 것으로 예상됩니다. Vietnam.vn",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "General",
+        "categories": [
+          "PRICE"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "금과 구리 가격은 2027년 초에 상승할 것으로 예상됩니다. Vietnam.vn",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 34,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear",
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "5f5002d3f37568c7d99f31ef10ecd0c0571ef97dc145150fcd4efa2f8d21bfdb",
+      "titleSourceHash": "042bb92e1a7d83ad2dd5f1bb8f8e4cbb8eee52eec2b24c757582b27baa04d2d0",
+      "eventId": "b2fe0fd9b6ed06bcbe32b8bf21d1147547844afd7a04042fccb5edf128c36fec",
+      "title": "골드만삭스, 미국 구리 관세 수혜주로 프리포트맥모란 지목…목표주가 83달러",
+      "normalizedTitle": "골드만삭스 미국 구리 관세 수혜주로 프리포트맥모란 지목 목표주가 83달러",
+      "description": "골드만삭스, 미국 구리 관세 수혜주로 프리포트맥모란 지목…목표주가 83달러 제민일보",
+      "source": "제민일보",
+      "feedSource": "Google News Metals KO",
+      "publishedAt": "2027-01-02T00:03:34.000Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Edjh1eUZzLTY4dG4xNTl4ODljeTBKbkR5dDVBTVlCeXdxUUNjYmtjaEJ6U0hTd2ZuU1AtM3J3YTdXS2hTajJvTVBsVEtTbEN4RkhJVENtMlpBNWpXTlhHYkhQRk1JVzA?oc=5",
+      "language": "ko",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "구리"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "관세"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "구리"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "관세"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "TARIFF",
+        "FX"
+      ],
+      "primaryCategory": "Tariff",
+      "titleKo": "골드만삭스, 미국 구리 관세 수혜주로 프리포트맥모란 지목…목표주가 83달러",
+      "summaryKo": "골드만삭스, 미국 구리 관세 수혜주로 프리포트맥모란 지목…목표주가 83달러 제민일보",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": true,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF",
+          "FX"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "골드만삭스, 미국 구리 관세 수혜주로 프리포트맥모란 지목…목표주가 83달러 제민일보",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF",
+          "FX"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "골드만삭스, 미국 구리 관세 수혜주로 프리포트맥모란 지목…목표주가 83달러 제민일보",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 30,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
     {
       "id": "87e84aa9307ddfedfa7166fd45426f041b5192af46bd8e04e8806233f6379c9c",
       "titleSourceHash": "7d173f823b1dd3dc7fc9046499b249ceae25125d5161fd1be287cf64d1a7cb02",
@@ -128,7 +687,7 @@
       "source": "토큰포스트",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2027-01-01T21:56:21.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIS0JqMFRZSUVabHBUMnFpb3JVcmZZcTl1bFNkVzY0V2RSSEI0TDNEdzM3VlY4SFpKTy16ZmRjUkZ6clBjcmZ1RE9MUVRIOXZBXzJ3WGhB0gFbQVVfeXFMUHVkLWJKN1VFaV91SmZOcmZkbktlaHpVUDRNQW11aWsyNlRMRHRyTW1fZTkwY1VmcTNfWVlIdFpwb2tOamZYZmRDeTBrY3FTU0E3WWkycHFtTU5Bcw?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -219,7 +778,7 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 34,
+      "priority": 30,
       "codexStatus": "PENDING",
       "codexReviewReason": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
       "sent": false,
@@ -235,7 +794,7 @@
       "source": "CEO Magazyn",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2027-01-01T21:16:31.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85MzU2RkcxTG1oVk1lUi1obXRxSUd5MGZGcEJXSlVqSEJ4QnAyOEUtaVA3S01qeFpEdkJadlNCNFhCVGJ4RjcwZEw0RlJST1NQTmd6Z3o2X2NSZU55Qmc0YjNKX1F3SFl5WFdsZW5Od04?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -326,9 +885,9 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 34,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "priority": 30,
+      "codexStatus": null,
+      "codexReviewReason": null,
       "sent": false,
       "sentAt": null
     },
@@ -342,7 +901,7 @@
       "source": "Yahoo Finance",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2027-01-01T21:07:17.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbW5GUEhYUjNyOGVnUG5IQ0s0WW5jamppSlllQTdFck5zX2xhenZBdzZvdzg1a29HUExRS2pMaTBHXzRIcWZzaERObDJKZHh6NXdGQXVnZFFPWWRCWVVtUnNtT3VXS01PN3llWm8xNEljcDdaZmVyMFVVQW1GNDUyVU5aLUJZbGtwOEkzVWNNUnJEdDRKVUV5aVdlTQ?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -433,9 +992,9 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 34,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "priority": 30,
+      "codexStatus": null,
+      "codexReviewReason": null,
       "sent": false,
       "sentAt": null
     },
@@ -448,8 +1007,8 @@
       "description": "Copper tariff begins today; builders watch for rising material costs KEYE",
       "source": "KEYE",
       "feedSource": "Google News Metals EN",
-      "publishedAt": "2027-01-01T20:33:04.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "publishedAt": "2027-01-01T20:37:25.000Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNHg3UE1KTzA5NTFkelYzT2xzNmFaOTBNOV9RNk82WVBJVXFlbE5ibFFDMFF1YzVPaGR2Z3ZHRGtLczVzMnRuWkdjZ0Y0ejVsaDlxX2MxRUNUcHUtR3hxYWlvSDN3cnFldGdzSEJ3TDJiSmJucVNkczRxdWJza0RXeTE1NjNxOEN3b1hQMWR0dy1mNHg2bnktdGhhTENxd2xlRHc?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -540,9 +1099,9 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 34,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "priority": 30,
+      "codexStatus": null,
+      "codexReviewReason": null,
       "sent": false,
       "sentAt": null
     },
@@ -672,7 +1231,7 @@
       "source": "Investing.com",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2027-01-01T19:13:02.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzN2bVF1dERhUUlTYVFIU3pmSjB3am5XS1lhSWNNZ2lSY2tpcTQ4N25NM2RTa0dYUTA2SzdSRGFLaUNjQlhmWFd3dWN3amJQWUxKYi1BYmp3cmJ6WEU4MFZiekdMZHNzc3Ezal9xVExQS0NqQlJ1NlJWTkxPa3FPenp6ckg0Y0NGbjJlNGFCc3lOLWtlWnBLVVFhWjVuazB6ZWlyS3dXSHNxcHJNY0dvVS1tUmhCY1BmUnRHVzI0azJOdw?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -763,9 +1322,9 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 34,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "priority": 30,
+      "codexStatus": null,
+      "codexReviewReason": null,
       "sent": false,
       "sentAt": null
     },
@@ -1001,7 +1560,7 @@
       "source": "Yahoo Finance Australia",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2027-01-01T17:17:11.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqTjFUZWhGekRzc1Q2MkFJVmJtbzI1dGFkZVFmOHVoeG5xS2M4ZjlDd3d6cmQzRUw1QU1uTDhYYjJ5MGxsLUtINnNlSGpxa1Ywc0ctM3lBMU0?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -1099,6 +1658,113 @@
       "sentAt": null
     },
     {
+      "id": "cfe45c78951f667cff42a96392abb8d25fef3d74db1548c17be3699b3f66e4e1",
+      "titleSourceHash": "135735f68bbb5f9b8348a06b36919aad20f374a15f3e5be4d739bddb0ce8d3b0",
+      "eventId": "3099c8076140bcc8913b9586e9f98ffbe067ee97ef8d1e6f6d0d7961967f903c",
+      "title": "The New U.S. Copper Tariff Starts Today. Why Silver Investors Are Watching",
+      "normalizedTitle": "the new u s copper tariff starts today why silver investors are watching",
+      "description": "The New U.S. Copper Tariff Starts Today. Why Silver Investors Are Watching GoldSilver",
+      "source": "GoldSilver",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2027-01-01T16:34:52.000Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMW9iSm5lcW5xSkFCenNwTE1jYllXbnkxWmRCa1RMWEtVbkdUTHF3RFZET3hzU3JUbV9oeUlWNEJVWDktc0UybVJFakNfeWhXSE1vUHNpZU1VZjFia2ZJbzRKVmNPWGJZOHQ3SmVsVERxUWp0a2kxelFwajF6LXBJMS1Gc09YcE5U?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "tariff"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "tariff"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "TARIFF"
+      ],
+      "primaryCategory": "Tariff",
+      "titleKo": "The New U.S. Copper Tariff Starts Today. Why Silver Investors Are Watching",
+      "summaryKo": "The New U.S. Copper Tariff Starts Today. Why Silver Investors Are Watching GoldSilver",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": true,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "The New U.S. Copper Tariff Starts Today. Why Silver Investors Are Watching GoldSilver",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "The New U.S. Copper Tariff Starts Today. Why Silver Investors Are Watching GoldSilver",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 30,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
+    {
       "id": "1f234785ce13c0f91ffa3f1e34cd0cef5877c82d31f814a5ef2940ed296c6112",
       "titleSourceHash": "5d6b06d82f31134dd2e6e4b72cab55b9d98cf9ded66a6630871d5fec7eebd14d",
       "eventId": "93de4547cf3609077196a0b3a51df693945d4f1fa70d7e6df736a88c257e5da9",
@@ -1108,7 +1774,7 @@
       "source": "The Maltese Herald",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2027-01-01T16:08:07.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWGJqcWVTTnhaYkplQ0ltRHlLTTdyYkNhSGJzU0MxNU5WUkhxU3ZkZ1hPY0hrZ0ozYmJFQlpCdDZBTGZ2cGZGN0pNTS1SN2g5elhMVXppVXh1UjVPYU9fR25NWUZ6d3N3UGY4bEMzS3k0UWUzenJwTmx0YV84TUd3TUxDX0JnT2w3TW04bUphVjFCWkZEa0VHYnQxakhfTngtZF9TbjVtN1lrLXFxUW5V?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -1218,7 +1884,7 @@
       "source": "IDNFinancials",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2027-01-01T15:00:00.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOX3RmVjE1YWxUT050TkZ5U014MGI3QWNHcXBmcHZtam1yWjVUN0xEc0FvSW5QalhnbHhlZjZFLVkzc2s4LThkRzlwQ25SOEhjTWxYZmtaSjdvaGdHTE1WbFFEdlA5a0FTZXY5d1VNcVFsYUNSblF6czN4c0dMd01vYkhTWHBrb1hjRXRjaFJJZmtLdVhNYXB6dDJFbGRiZzlibmhNQ1VFUDVPMHpFLU9Bd3VxY3BRV0JTX0U5NmFOZFROZ3BDSEhzcXh4UFhUX05EV1dEUHJPaTQ1aEo3aC1HTEdsLThPbGdXVElXd3pPYWwtdWctd3ptbkR0eGE1dHZfM05OcE1yVHVQeWZVSzZrNEdTQ3Vnd0J5M0RQbnRHUXdrSmhLRzl3YjNqWHZhYzlDUDF3MWY5aw?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -1335,7 +2001,7 @@
       "source": "Yahoo Finance",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2027-01-01T13:52:45.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNjVzSVBfWVo1WVUya3dPMFJTZGdzUlNzb2hKOHVrcVkxYjJsSDA2ZkVoNVJIeFIzOUdmZDkwbWhZQWpydUFUZEFKMnl1R21XTVMwSDBpZ1JjWHF1dTI4bWt0ME9TSkRXcVh1TWN3MDQxalpkM3ZzOFVrd0s1elhGWEtrbEIyN1FmY29ERmpnNDVoRFZHZTdFVktUeHd1QQ?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -1445,7 +2111,7 @@
       "source": "네이버 프리미엄콘텐츠",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2027-01-01T13:41:00.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTmhLQnNLYWV2YnVpQXJSYXlDbV95TVNiYk1WQWNiVWdmeUlyR2hIaUFvMWx5T1pEYnE1TVp2VTZDQXJJb05TaWg1NE13djM5RnVRTFVNcWNGNkYxQmdSQ1dTalRMaTJIZEszbGJ2a3FQNFZ0RW96MGJhcWRweWtuSlZXR3pHejJwWTJtazd2NA?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -1656,6 +2322,134 @@
       "sentAt": "2027-01-01T23:48:04.134Z"
     },
     {
+      "id": "6bf0bf233e56a00277f5a0e79aa5bf4d528bcb08d038f032843b182b64ac5819",
+      "titleSourceHash": "8db07d9d0baaade12e5f8af2d09c0bef5312a623ea0c3be126f4b0049bfbd29d",
+      "eventId": "f6faff478ed712164443bf4e56487e8a388e7bd28d105095f99d3ebaef1677b4",
+      "title": "Crypto News | Treasury Yields Surge as Trump Signs 15% Copper Tariff and Weighs Iran Strikes; Bitcoin Falls Below $50,000",
+      "normalizedTitle": "crypto news treasury yields surge as trump signs 15% copper tariff and weighs iran strikes bitcoin falls below $50 000",
+      "description": "Crypto News | Treasury Yields Surge as Trump Signs 15% Copper Tariff and Weighs Iran Strikes; Bitcoin Falls Below $50,000 TradingView",
+      "source": "TradingView",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2027-01-01T13:22:12.000Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQVN1ZXhjTjIwdm04RDYzcndBNFJtSVg1MjVQTVMxbGEzYTJXVDBQWHkwcGZvLVlLOEo5OWoydkxhVm5ta2VjRkV4QmdqZWF2ejVUdFJNdUd1b3lpRFRxZVR2Y3l6N3daYUoweHN2d192TmdOOVF3RTZOQlVtYXVvWkVsekNfQjV5Y09WQW0xcjVMaG1tQW9pWG1mOHZpZjRCc1V2dzljR09yYnR6eTdtSnByUzNRdGZsamFnSnZnZ0pRaFN0eHlqQktkY05tdDk4ejl0OWhmNXRHemxvTUIwTWZ5Z3pKQWV6bGVJM0Q3cGV0SFNiWENPbWo1WUl2TVdYZlVabXdGWTRDRzA?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "tariff"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "tariff"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "HIGH",
+      "categories": [
+        "STRIKE",
+        "TARIFF"
+      ],
+      "primaryCategory": "Labor Disruption",
+      "titleKo": "Crypto News | Treasury Yields Surge as Trump Signs 15% Copper Tariff and Weighs Iran Strikes; Bitcoin Falls Below $50,000",
+      "summaryKo": "Crypto News | Treasury Yields Surge as Trump Signs 15% Copper Tariff and Weighs Iran Strikes; Bitcoin Falls Below $50,000 TradingView",
+      "marketImpact": "Bullish",
+      "impactReasonKo": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+      "procurementImpact": "NEGATIVE",
+      "procurementReasonKo": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "IMMEDIATE",
+      "confidence": "MEDIUM",
+      "signals": [
+        "Supply Tightening",
+        "Supply Disruption",
+        "Price Increase Risk"
+      ],
+      "keyEvidence": [
+        "strike"
+      ],
+      "conflictingSignals": false,
+      "codexReviewEvent": true,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Labor Disruption",
+        "categories": [
+          "STRIKE",
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Crypto News | Treasury Yields Surge as Trump Signs 15% Copper Tariff and Weighs Iran Strikes; Bitcoin Falls Below $50,000 TradingView",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "strike"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk"
+        ],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "HIGH",
+        "marketImpact": "Bullish",
+        "procurementImpact": "NEGATIVE",
+        "category": "Labor Disruption",
+        "categories": [
+          "STRIKE",
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Crypto News | Treasury Yields Surge as Trump Signs 15% Copper Tariff and Weighs Iran Strikes; Bitcoin Falls Below $50,000 TradingView",
+        "marketImpactReason": "공급 축소, 수요 증가 또는 재고 감소를 나타내는 명시적 사건 근거를 확인했습니다.",
+        "procurementImpactReason": "공급 축소 또는 가격 상승 압력은 구매비용, 리드타임, 공급 안정성에 불리할 수 있습니다.",
+        "keyEvidence": [
+          "strike"
+        ],
+        "confidence": "MEDIUM",
+        "timeHorizon": "IMMEDIATE",
+        "signals": [
+          "Supply Tightening",
+          "Supply Disruption",
+          "Price Increase Risk"
+        ],
+        "urgent": false
+      },
+      "priority": 53,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "HIGH importance; Material event taxonomy; High-impact event requires evidence review",
+      "sent": true,
+      "sentAt": "2027-01-02T06:23:58.545Z"
+    },
+    {
       "id": "beefcca36b7f7219db9801be9aa0d3e60aec55123cfb1dffc31017c8cf0d63eb",
       "titleSourceHash": "28d70399845f0174e7bf9d978d8f5a75c1d8c2f5518d84706f053fa5ac58c6d0",
       "eventId": "f55880636571498b10085639f2a902b07149065acfb639b96b3818424697beae",
@@ -1665,7 +2459,7 @@
       "source": "재외동포신문",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2027-01-01T13:10:07.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjcXAtQWJGNDNCNWJmWnFoZ3RiRkYxRzdtdTRuRnNZMmVJam1nclQ2ZERVdVNYMXNYSnBxc3FjdjhJSGVKNGxta19NT2ItQnloeWM1S0xweEF1ZW1kU1JJVll5bng0eUIzVWpFQw?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -1772,7 +2566,7 @@
       "source": "Yahoo Finance",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2027-01-01T13:00:03.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYjVVR0NhNXVjdFFpUzJHNnBhM3RwUkhLSUJVX1VjQlNLT05BMkVCaXNDUW1uMzRtN04tb3phZHBLeGdtVWNZcnBsUkxCcURuQmF5SWh5QVBOeXNUMV82bUFpZkJ3Nlo1MENBRC0ycFJiY3FRUzVLTk9DRElOVTlsaTY0NU4wUHRaTDZWWkM1bjNud0hNcGRaVEdxVnc2SnNZYVFMdzFhbTdLTGZx?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -1881,7 +2675,7 @@
       "source": "전자신문",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2027-01-01T12:52:22.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiqwlBVV95cUxPTEhrX0F0dVY2Qm1Kb2hQYmw4eGcxdWVWRzhDcTBiQzZKM2xxUWpSV1lKM2pybXQ1ZzgwTXFsdldwZlB4Rmw1eEF3OC11ZnlBU1gycjk4X3l2NlB2WTFmTzJjME1JcktpbWJuSWhrUTdUTGxjbnY0eFpTaFZ2VmZXWkZjQmw3UURXaDhCcmlobGhHQ3ItR1VCbUMxZnBNZW1vczhwaEs2X1YyR09xRVFRcHA5Y3FpbW9fbmktR3Bfai1kWldtckFKQm0zTmYxeF9zY0FPN21RSjBncXRxR21HOTNlc3VjbF9pLWk1X3NYQXZjZXJFOVBSS0YzRlB0MDk1ZG9zdTB2MW80YUpvSmRqUFlsRHlTOTRpbkR6VUhtem9MT3F2T3hZd0VJaEZuSG80d0RLaHQ3bnQ5QU9IZ2pZc0RFMldodFhrRnhTUWdTUkVrdGFYaDVwZ2VmT0ZJZDJPcWVJdnFFX21qUWx0eHBvRGt5QVk1djlqTVNFalpzQnFBTTR1UVZCY1c1cjU3ZHZweExuUE1Hajh5cDRLa0JSdElRdjdqVkdHQkJ3ZkpHSF84ODlvMDIzbWRmd0R4VWVYVUp3Y1JmSXJ1bmlJdW52eWZ4aVQyekhfd1M1ZU04VWhlN2hhVVlpZXBEZndmTmd3YW5zZTZHRklnR0c5OGgzSVN3YTg1b2hjbGtKQWR4bHhVd3ItX0xYdFZ3SzQwRENqZWs2bks2WFE1dGhaYVI0Y2FRODFqV2ZjT1E0UnBoQzFZMmFoR1p0bXN3T2xRUnIzdzJjSDZ3UTBFcWJtcU9wMmVQT2Y2NVV5QmtBOXpycnhaa3cyUHpMYmYtZU50eTJVM29PZDdSdlUtYWNmU1J3YlMxNU94aGRtNTFmem5SMlkyWXllMXJzRWFWMFRqSTJGbndVOFNEQWluRDgyUWVfOUxjaUUxWUNPNFJ2QnlfREZJQUFwcEJjSkNzamRXb3F3T211YkJJY3NYSTV5STNCLUZkUGpjVHdSLWNOeC1GYWpLVDFMcG5UU3BSdWR4TU1mTjB0OUNSc1k2T3Zfb1BSMThRTU12WEVlejVUVUNPd0xpdUFnTmJoNTNNN2Yza2hCcF9HUE5idTBycDhoSWpLblBGTE4tN1BwS3JjbUNmbmdOd3FWZmVfNVI4OHphWG8xZlphbXR3Q1JwZlRJMEh0Q2lCT0tKRlROcnhmRzYwQ216TUxDRGM4OWRsZkFmZTlxb0tYWWlPYVcyeUNra1ctd3RLYkEtN0FiZ3JvSU1SNzJVWkc3b29SMmo5alRzdl9Ka2xSU1o4clloellHTHFUQkFSTzY3cDBZRXJYYUxqdy1ZV1R1dEg3ZkdTN01jekRia2JUQy1DcWZ1aldCQTNzUjhCcWlrZ1prcllQdUZJWEtqb1NnZE5JTHp6QmtGNkN1emRZSEVzWUJPWWtfVEQ5Y2dsYTRHaVoxN21abVF1cTBRZFp2SjdyY25MelBRUFlJdmZncXNnb2xyRVV2b3pGU0htbmt5cDlHR1J3U0hjUmFIOG9XX2ttdW0zd1Brd0t0MTRIWERwdm9adURKUWtESXVfMTBCeWxkN1lN?oc=5",
       "language": "ko",
       "commodity": "ALUMINUM",
@@ -1984,7 +2778,7 @@
       "source": "https://internationalfinance.com/",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2027-01-01T12:48:32.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWI2VzFDVGE5R214cEs0MGpwOGVzb1VtbE40aFF0U2kybmJHU3lyRFYyLUpXVnlEU0sxR1VXQ3ppMGJKWGduLVYxeXUzbHl0a1NzcFZVR0ZReXJZVWFTajRRVFp6TmFBZFdWS1MzSnpRQVlQNWM0eWd2LWdaMjh0ZFplRXNZRmVEY1ZvbVVUNHg0UmZ2T1N6MGloV1hVeTRSXzMtck0xV1Y4aFY1MWVDajZKSXdCRGx4QktQR3dlaDVjamlh?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -2097,7 +2891,7 @@
       "source": "사례뉴스",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2027-01-01T12:45:35.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sdGIzT3dyT2trVFBXT0hLdHExMXhuZFZQejBBUnE1MlVVdDJteERMbzdmX3RVUC1TS3F2eFRxSW9jRDNZb19ZcDdZeW5oak15U1gtYnd1V21vOC1DMWhnV3JpQ3pSdHZiR3JIetIBb0FVX3lxTE9PMHFqR1dLTUY1eGkwdGkyaEtJdXpZWl9mMGwxWVgxXy1fUU9IOXktaUtTbGVmSkJSTlJ6UDMtNTRCMXR5YXJwMmFzOFpITUI3S1g0WU1idHRPZTF3VTZnVGlyWXdhTlB5MUxnTnJwMA?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -2204,7 +2998,7 @@
       "source": "네이버 프리미엄콘텐츠",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2027-01-01T12:19:00.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQay1zSjNkVGNvUlZSZmtwSUx0OXNMdmU1OFlONmY5bVUzWE15OGt2SFNGY1JlNk53azVWQkhtdE01X0hKaUVZT1hQa0U4aG5DZlZQZWlFcGUxQ2JiT2hwSWhUNjBLdjlvVlRnMVYtWk1MQjdicWVreUd0am5HdWVFVkEzWVd5Nk9hYkI0a25qejNjWXVS?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -2314,7 +3108,7 @@
       "source": "Coinpaper",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2027-01-01T12:07:28.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaGpxU005Y0JkRUMxSW5odmhTQXdiTWRXWUZVbUNuaFlLS0p1SU9kMG9tWU5HT3lmbXdYeGJ4S0lNNURCT3pKMzE3ZFVRa3gwS1R5aXpSYkhobDhiRkhRXzJPazdmRDNzZXhSdVk3eWF2RWh3djRvZDBpSGhjanpObThVWlNjVktOWTUyZVQ2Mm1sOGYxdTVEOE5BczFEdlBia3c?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -2411,8 +3205,8 @@
         "urgent": false
       },
       "priority": 34,
-      "codexStatus": null,
-      "codexReviewReason": null,
+      "codexStatus": "PENDING",
+      "codexReviewReason": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
       "sent": false,
       "sentAt": null
     },
@@ -2426,7 +3220,7 @@
       "source": "finchannel",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2027-01-01T11:18:00.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOE84MVVJVFJZZEZMdjFweE9DcWhGODU3OG81aUFhTjd1MXROaW1UZEN2QUtPUnVEa21FM3lUemhGYmFkeWdxMzNQMy1HNWFGQkRPTV9oZ2FhNnh2c0hYenZIbDh6MFNIZmY3MTJwWEN1SlhyeWZBVWRVd2kzbHM0clpjN3U0OG9CQlprSXBYU0RJX1lGQ25sSmF2T0Jyc05YVWlhclRVRFlmZG9LQVlaVGppTlB2dXB0cDNCMzc5OWxrajNDUE5pQlBBMEtVbTJEX1dyTHBn?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -2533,7 +3327,7 @@
       "source": "immigration-analytics.com",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2027-01-01T10:56:53.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHBUb0REMGx1ajJUcklmcDI0RDFvWkVfTlFnSENXcXNxTllldS1xMkJlOUZUZFl4QUUxZ2tZVDFLc3dfcGp6NjloMm1zV3U1NmgzR0VNVlA0SVhMT3ZES1BXd0gwOFBGY0tBZlBPZERicEhFcVRZS2JiVHE5WU93bFloNlk2N0hHRlA3Q2Q5cWlmUVdxSmdGbXJvSQ?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -2646,7 +3440,7 @@
       "source": "Trefis",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2027-01-01T09:50:22.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWRkR1JvMjdnYXI3VG5hQ1hVQ1MtT2haRkkybnJtSGd0bnpOeGhFSl96MG5VejgwRURxaDlyRlFHOXFjNHl5NHhNTGQyMEVMZWFDbjJqdnN3UkxndGlzdnVpRTd2QnByX2l6X05BOXhJbXB2bG85cDNFZVk4MFVrb2JfMVFnWWdUZjNZcDlyTnNsdlRQUDhHUDNwTlpsUUowekhmTXctRVQxVGM?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -2756,7 +3550,7 @@
       "source": "Investing.com",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2027-01-01T09:42:35.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGZFNG9HeVlzTjFyZVBhZTVwZGJiczFkTmpNVEJxeFVYa0dud0dxX3EyLVJiLU1xbUJqMG5nWXotOWlRNXNsR3RGRGNFbnNsck51OEJQM19DNGp5RGdrYnR2aUktMGtuMVRicjgzRVA4YVpGS0lUbWdiSWg5RjdIejBDN2hvZDBQYnNwVUVYdENaU1FmWDBXNml2SEFxejhEb1E?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -3524,7 +4318,7 @@
       "source": "https://www.newscenterkorea.com/",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2027-01-01T06:55:06.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqRXhCR1NpU05HTGlrYm16cWZudUdWNkRpd2w1SGh1S1pOYWNSYjE3R2pTMVpzenBaZkVSWjI2NV9sNGQ0dDFFeWJqbGlLTkFNM3NvY1BRQnFJdXREaFdOaWxjc1dmbXNrR3diQlNUU2t5QQ?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -3634,7 +4428,7 @@
       "source": "코인리더스",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2027-01-01T05:47:03.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zR3lfWGJJS3NYc2pheFg1dHlLc0l3NHU5NGNrWERsV3VLNTM4TlNqZXpCR3VGV0ttQjVUa1JqcGdmQU8yekV0Mjh3?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -3725,7 +4519,120 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 30,
+      "priority": 26,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "4391d90edcdebf3019afbab0b76868f30d41b303a5a2cda1c4c2f4f59740fc17",
+      "titleSourceHash": "3e7ace69c59d56396a5f3d05b8cd7b8d811aa3adc51246ac5c6f328077f9243b",
+      "eventId": "b990fd573abad200c85bf921fe734a4354962e4bc2b5ab66ba2853c1a989af14",
+      "title": "Reaction to US imposing import tariffs on refined copper",
+      "normalizedTitle": "reaction to us imposing import tariffs on refined copper",
+      "description": "Reaction to US imposing import tariffs on refined copper Reuters",
+      "source": "Reuters",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2027-01-01T05:42:27.000Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "import"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "import"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "LOGISTICS",
+        "IMPORT",
+        "TARIFF"
+      ],
+      "primaryCategory": "Tariff",
+      "titleKo": "Reaction to US imposing import tariffs on refined copper",
+      "summaryKo": "Reaction to US imposing import tariffs on refined copper Reuters",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "SHORT_TERM",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": true,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "LOGISTICS",
+          "IMPORT",
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Reaction to US imposing import tariffs on refined copper Reuters",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "LOGISTICS",
+          "IMPORT",
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Reaction to US imposing import tariffs on refined copper Reuters",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 26,
       "codexStatus": null,
       "codexReviewReason": null,
       "sent": false,
@@ -4322,7 +5229,7 @@
       "source": "Al Jazeera",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2027-01-01T01:52:54.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVRyN2RaMUJWdzFrMEgxTGU5UHZSLTVFV29fNU1vZGRjTUVCUVFNeHZFc2FaTV9FRnFSTFZDcFhxQzJDNTNXYURUNFVDdllQeEV2LUdVTllzYW1PYUhQcVQyN2xyd3B1VnlPbVJSWlhQbm4yQ1pWYlRGYkNRZVdIUHNlOXk0VDBJV1FDOXpGT1JRTkc2X0RNekxobW8tRzNRWXfSAacBQVVfeXFMUEt4UUVaNldXMlJHalN2elRyR29ERkRvM3NaMTNSWEhGVnVkdjdmRVBMRVdkMDNhVVdBZjRTWFdLcXB6bnlTc2I4ckdNVmYyb3R3U0NNUGpuTld1bXAxdlJmZkpKcjBMMWNNd0R4ZFlGUl9EbWFRSXFhZ0t1cmhrWk5UdTd6RmZLVG1XcGYwWS1kVmRkWWdlWWpoTmpONVF2NEZvRkRCT0k?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -4419,7 +5326,7 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 30,
+      "priority": 26,
       "codexStatus": null,
       "codexReviewReason": null,
       "sent": false,
@@ -4547,7 +5454,7 @@
       "source": "네이버 프리미엄콘텐츠",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2027-01-01T00:45:00.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQmYxaTlWbURyZkljenN5MlhJamNJZ3hXSHIyNkpOVHRpYjctVk4yalVtWFJNSl9DTFZkR0hKMl9ZOUJYakNkYnZiUnlWbERlbFdJcklZZ0JJQklPcmdfRk1RUUkweWxaalhSbGthZFkwdlh5SWMwa2ZVZHpzQ3pJYXBJQjYtYkdlM0t0TU55dXY?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -4643,7 +5550,7 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 30,
+      "priority": 26,
       "codexStatus": null,
       "codexReviewReason": null,
       "sent": false,
@@ -4992,7 +5899,7 @@
       "source": "글로벌이코노믹",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2027-01-01T00:29:14.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSXBaOHNmZjh1OC1Oc1VHSTB0X1RxdElrMGVOcDNQLVhHbFFER1lzUHpmUzI1bjFoT2JBYnJiQmZWc2dPQWpPOFRpX3psWXJfTm4yTEZTN0w2VkVDNVRRelI5eTdzWko3eF91aXA4MWZZaFNvNXM0eVFVZjAyNS1PZFln?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -5088,7 +5995,7 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 30,
+      "priority": 26,
       "codexStatus": null,
       "codexReviewReason": null,
       "sent": false,
@@ -5104,7 +6011,7 @@
       "source": "Data Center Dynamics",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2027-01-01T00:09:47.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS0R6WmFnMFdZcVlPMUNqZlBiTHJtT0hwUFVTdV81U0kwUHNzVzd6SXotd214NGkzVkpkc0t4VVA0QnhSbWszZF8yWGVQLUc0a0RNcWY1b3E4RVd1WXVfd0p2bHBVdldTTFAyU0xEbVFYWWM2aWlMTzY3Q0RHT1l2SmhFaGFySnlqR1dHNzNycTJJZnc?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -5201,7 +6108,7 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 30,
+      "priority": 26,
       "codexStatus": null,
       "codexReviewReason": null,
       "sent": false,
@@ -5217,7 +6124,7 @@
       "source": "핀포인트뉴스",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T23:35:11.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PNzRPWi0yR25KV1pYVkRvQ3ZBWF92ekpON3huOTBJbkJFNzBVXzBFemdYR0UwRnc0eFhUc291YXpXTTM3dGhld2d4SXl5dlM1clhzc0lJN2lkWUp1b2o5QnFJbG5uZFhwMFdlc19rbVhmMzQ?oc=5",
       "language": "ko",
       "commodity": "ALUMINUM",
@@ -5538,7 +6445,7 @@
       "source": "한국경제",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T23:08:19.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DNHg1VU5TVlNNQm9wb1Yxc0Y2MWhkR0JRRktuUU5tdjZGbndsdlZjVXZyYXFxYUUyZ292UTM3S3lzendQMEhpeGp1a0hUenlDVUtjRktHcG1kdw?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -5650,7 +6557,7 @@
       "source": "오피니언뉴스",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T23:07:25.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4REVkWTdNUmNsOXA1RnVjR1h3aWNkYkwwVGY2a1VvWnlIclkzeU80ZWxnZjRCRjdvS1pRZ2dsNnNrTDk5YTBPUnY3S056aHlUb3U4cHZlVWlUWXFXUEt0ZVhVZ1BwTkRvM3h1eTNHbnNYZw?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -5743,6 +6650,116 @@
         "keyEvidence": [],
         "confidence": "LOW",
         "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 26,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
+    {
+      "id": "bfe406d2fcb7c7cb1ca6f70c2ab948898bbf6f5709c62bce5781030df1d87017",
+      "titleSourceHash": "16b883be05b5aed0d8939f3a248704e144dce15b98ab70c34388e69a20906494",
+      "eventId": "81f47c1aa3281853e4b6148959ff80c6188e130f94532cb2d6d39d9cd6d0f29d",
+      "title": "Trump administration adds 15% tariff on refined copper",
+      "normalizedTitle": "trump administration adds 15% tariff on refined copper",
+      "description": "Trump administration adds 15% tariff on refined copper Fast Company",
+      "source": "Fast Company",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-31T23:06:49.000Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZUHFlTzg0Q2lGd3BfWXpDVzB4andjc1doWjV2cFhLaklTMDhwYW1CYm5NcWpaNjlXcWJYYjdvNVdiWmkxY3Z5VU1XUmFaOFViNkRxRGRvVTZfRURRc1NNUF9KSDVFb2lKTHZuY2xzY21iUXducloyc3A0TjQ?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "tariff"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "tariff"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "TARIFF",
+        "COMPANY"
+      ],
+      "primaryCategory": "Tariff",
+      "titleKo": "Trump administration adds 15% tariff on refined copper",
+      "summaryKo": "Trump administration adds 15% tariff on refined copper Fast Company",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": true,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF",
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Trump administration adds 15% tariff on refined copper Fast Company",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF",
+          "COMPANY"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Trump administration adds 15% tariff on refined copper Fast Company",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
         "signals": [],
         "urgent": false
       },
@@ -6114,7 +7131,7 @@
       "source": "이투데이",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T22:16:00.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HZDhmUEZfR3VPUms5VnhiOWRXcnJwTzY0R0sxTFVuVHZ6Qm52TERoUk5CYjBRQmtDa0pwUExMbE9rWW5kcXMyT3BWWU43VFgwYXVHbQ?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -6441,7 +7458,7 @@
       "source": "CoinDesk",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T21:40:32.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNc0pRaGcxZ0pWb2RKSFJGdFQ3cDA3ZDdkZmkxejhNSWxKRks4VENDVDZxMXRVWmFGVy1QbWplVkQwMXF2X3MtZUpwQms3ZXFib2VQLUpabXQ3TlVreU9xanRLUk1kcTh0aFdLOFloTkxrUDdIQTBrNFNrWTdmUWhkSmFXLXhGMXI2TTN1c0FaemFoQkR0TXJIamxES0FxYTFBeFpzckxNdUlHRmZnQlpRVWdFZjM3UjRJMFVhYkppVW9nXzNsT2Z6UFg5czM5ZjA0ODJjTmFGQy1ua19PblFteUZxMVdlcTlFUVE?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -7219,7 +8236,7 @@
       "source": "연합인포맥스",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T20:22:00.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QV0VranhEdlpzeXBTZ0ltT2hreG91eElmUmdoZWpzalUycHFJV1MwSDJNRmZJN0xJZzl4Ym9zcHVfTlBaSElCemM1OEljZTRma1ROLW9CMjhOSUJDa1FfQkdRSVVDY3BWM216WV9Zd1o?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -7326,7 +8343,7 @@
       "source": "WSJ",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-31T20:02:00.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -7860,6 +8877,116 @@
       "sentAt": "2026-12-31T21:24:53.928Z"
     },
     {
+      "id": "57264f00ec19ddb52fb1c9d6862d393ee1096075badd37c1ae3fbb26b481be45",
+      "titleSourceHash": "09bad025f35d5259905cd71310162040185cb6132898f42d72be5fe7b7c291ab",
+      "eventId": "b6d618ba0bffbe80c4807a719b6ccba4d9a92750a9ad56251254958ace0ce079",
+      "title": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
+      "normalizedTitle": "trump hits copper with a 15% tariff potentially adding to inflationary pressure in housing and tech",
+      "description": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech The Courier of Montgomery County",
+      "source": "The Courier of Montgomery County",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-31T19:22:17.000Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON1UtczBlV00xZ285a0Nta01jQTI4NEVwaUdzQVlwajJ5dEY3dzRKVU12U2h3cUlCY1VRRXlsZk5sVlo5TmI2SFlNSnp3aFJYZUMwZncwMm5tOU1KNkhTblZkT0pXYlJtd2tlYWRPSHpJR0JXaDNqaVlBQUNZQkljZTN2MVh6UEczTDFKeWYtUlp6R3V1T09wQ3pEdE03SXNjWHVQbFdEQktnSUw2akF1aUV3?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "tariff"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "tariff"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "TARIFF",
+        "MACRO"
+      ],
+      "primaryCategory": "Tariff",
+      "titleKo": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
+      "summaryKo": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech The Courier of Montgomery County",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "UNCLEAR",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": true,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF",
+          "MACRO"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech The Courier of Montgomery County",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "TARIFF",
+          "MACRO"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech The Courier of Montgomery County",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "UNCLEAR",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 26,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
+    {
       "id": "33ca3271d957994a363b4188fa00fbc26317bb684a751c714aae09d0785489d7",
       "titleSourceHash": "6dadc15a9a04fbcf60cdcd2bad945388f34ed24225e9a663610505a69103dd01",
       "eventId": "42aebefa0d173fc8f1c927a717f425879ae610b9174633099df9eb5e1c9547bc",
@@ -7869,7 +8996,7 @@
       "source": "블록미디어",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T19:22:06.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlNW9vWmRzdmlWWkFjUTdFWGwtUTBTWU9mb1o0eXBocS1Rc2Q4Nkprb1pmZDFiZVhiQ1pjcTdYLUdxNll2ZDhGRllOb0tPc0EyRnYwYXhUV20?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -8192,7 +9319,7 @@
       "source": "밴쿠버 조선일보",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T18:57:00.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVjd1SUx5QW81TVFvRzlCQ0dRQlVQUkk2VVFwN1RxdHdwZ1NWM1BZWTlnTHY1X2hqYmlXb2FEcmpfRHdVYl9TSGRtTk96SGl0ZTVBV280WV9uVl9Ya28yclpvUWxyX1hqbVN5SnhxcjNBSnJLaVdvQ0hvSGhjZGdZeXg4eFdIbDlQcWc?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -8962,7 +10089,7 @@
       "source": "글로벌이코노믹",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T18:00:00.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWGVSR19vLVQ3ZlpjRDZrc1dncFVDaXlwNU51aFRNRzNlRXpqZDdGLTQ5MUJNd0p5aHVUTnktMjRiME9SQzRvMks5NHF1Ny04Z2dDLXlaenR0Njh2SEhVQVFLeFdKNVJpVXd5WjdGT2lzZ2JuSkZBaXgyQ2NvWDYyTGJB?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -9503,6 +10630,119 @@
       "sentAt": null
     },
     {
+      "id": "db3a055a13c7291d69c543649cf087939ae8b074cb31bf63cbf54bcb19eb9cf2",
+      "titleSourceHash": "2273bd2dd51c2f99b9f1734ec28a6f8539964ceb87732b06617d6aadbc033462",
+      "eventId": "32818c0576b67ca9918ba85ae4ff1374d7d194efea85e91e474e54c04f0adf0a",
+      "title": "Trump Imposes 15% Tariff on Refined Copper Imports Starting January 1",
+      "normalizedTitle": "trump imposes 15% tariff on refined copper imports starting january 1",
+      "description": "Trump Imposes 15% Tariff on Refined Copper Imports Starting January 1 Marine Link",
+      "source": "Marine Link",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-31T17:27:27.000Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13eTM1U3ZEQlVodUxJZ3N4OXJqa1o1ME1LeFY5VUJ1bnR0aG14ZnFHdk04cDZUR2dxay0wakdqTkNURzFPVUgzVTN6STBYSXBUTU5Ybkh3NVc0bmoxUm5uaXNWV09fanpOY0QySGt6b1o0S1BfRGQ3ZmtBelVuLVE?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 9,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [],
+      "matchedMarketTerms": [
+        "tariff"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 9,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [],
+          "matchedMarketTerms": [
+            "tariff"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "LOGISTICS",
+        "IMPORT",
+        "TARIFF"
+      ],
+      "primaryCategory": "Tariff",
+      "titleKo": "Trump Imposes 15% Tariff on Refined Copper Imports Starting January 1",
+      "summaryKo": "Trump Imposes 15% Tariff on Refined Copper Imports Starting January 1 Marine Link",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [],
+      "companies": [],
+      "timeHorizon": "SHORT_TERM",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": true,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "LOGISTICS",
+          "IMPORT",
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Trump Imposes 15% Tariff on Refined Copper Imports Starting January 1 Marine Link",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "LOGISTICS",
+          "IMPORT",
+          "TARIFF"
+        ],
+        "region": "Unclear",
+        "regions": [],
+        "summary": "Trump Imposes 15% Tariff on Refined Copper Imports Starting January 1 Marine Link",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 26,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
+    {
       "id": "697bf824d19df2a00d6783cd16dce49ceba732a1c4918b58f4e558c932d7c6b1",
       "titleSourceHash": "c840a37e276680e8697744b4d4154608911cf3fec3e5cdd64451bc4ddbd46f22",
       "eventId": "037a1e4307e5e3d84589929606333ecb3aa98ef84541ded5c114e4542873f24d",
@@ -9512,7 +10752,7 @@
       "source": "MTN 머니투데이방송",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T17:26:01.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91elJLRlJFaUpZYk4taTEyVDF6VDhFbUZpMC1zZUhCdlhRR2didUQwNDg3NHYyUjNkZFBsekxSWTJ1V1JiRW1KdnU0b0lCeTdCRnhxMUVuNHRwUE5JQmdZ?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -9734,7 +10974,7 @@
       "source": "Yahoo Finance",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-31T17:10:31.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM09XbUZoeFFLbFg1dlRWWDd0cXhIellFS09scURqS3VHVlVNZ3E0YUxpMUE2eV9SOTZfal96alpVUUtfYlk0RTJ2UWZjVzNleEI0VndjTUx6QUhjeldmc1VBbXd2LTkteDA4Y0lvM0hPbFR1ZmdYZU5zMmlOWThDcnJnZDA4RnRwLVVuemRzaHFDWU5ZRWNPRTU1Vlg5eldnY3c?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -10169,7 +11409,7 @@
       "source": "Yahoo Finance",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-31T16:34:44.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcGRNZTNGdndIVjhQSHFTZTR5dlJEam8zUk0xYVJNNHNwRnI1bGNVQ3IxY3hVUTRMeVhHeGs0R2JDU3d0d1JNbkRfemNFWG0zM2MzZmpaMHp5eTl6bkJKMFk3RUhHc0FtbGM2QzNHS3g5cmFJdC1yVEg2a2ZqeXJpZEl5R2xXYW1SV0NJUDJuS0xILXhTYVdLOTBCZnM3ZUVwVGZNdGZMUFBlcXkwYnZFa2diVGp0ZkJVQ2c?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -10504,7 +11744,7 @@
       "source": "파이낸셜뉴스",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T16:24:04.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NQ0ZXVzhjdE5XZ2RMaVhDakgtNmIxWmV4VUwxMUZQUG9CX2hUWVpWUXdPUEFpMkRxSHBQdHJlUXRqT1FHaDduNUpjbzh3NHpVYWo0UGNXMGN3dw?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -11053,7 +12293,7 @@
       "source": "연합인포맥스",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T15:56:31.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzampHUGYtVThfVndIRzNoZXJrZ2hCX2txRXEwVHY5SjVjQUhablkyeEpXTGtfNUxyMnJGaHAwSkhpbzNFSkdFNlBGclUtT2pVUldHdjhxaW0wLWtLNGs2cW02VEJMNDJvRy00dHp0aG4?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -11267,7 +12507,7 @@
       "source": "Reuters",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-31T15:52:36.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -11598,7 +12838,7 @@
       "source": "Proactive financial news",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-31T15:29:00.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMy1MdTlCYUtjNFNMUV9mSDZnUkFRSUVaZUpDRVc5eGY1MkJDOENFTmVrZldlNVJuc2ZfWHhQb3J3U2lXaTBzZFpTNko1a1JlRHlJQnNBWXdPLUdaR0MxaEhpWUhnSVY0b2toNVhGU01FRy15bVpMLVVjNU43T2VZbkIydEtzeU5zZmJIa25vYXdlc0h4LWgzVEtFcXhZYTJpMWpuZnd0LVJxUG9YYVQwWVV1RGlEcndVX09DSUpKS3pZRE5aaG51TEFrVDRDWGNiQWc?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -12378,15 +13618,15 @@
     },
     {
       "id": "01bc7956f8e8d50cf6e5f8e311e1dc652e3510a72b73ae3d64637db927efe39e",
-      "titleSourceHash": "5aa95973dec020196af6317973ab1b8bc9a4878df35dfbd3b4de5f87800ba13d",
+      "titleSourceHash": "83d6608cdda7a95fb2e1fe2dde250526abc01aefafd0110c1cc3c9a296498749",
       "eventId": "a9bce288b4221bb0ac9bf55bd816ef3681f9f69aa86fbb55b923e48029b935fc",
       "title": "Chile Vows to Raise Concerns With US Over Trump’s Copper Tariffs",
       "normalizedTitle": "chile vows to raise concerns with us over trump s copper tariffs",
-      "description": "Chile Vows to Raise Concerns With US Over Trump’s Copper Tariffs Bloomberg",
-      "source": "Bloomberg",
+      "description": "Chile Vows to Raise Concerns With US Over Trump’s Copper Tariffs Bloomberg.com",
+      "source": "Bloomberg.com",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-31T14:50:29.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWmdNaFo5cVdTQUJBcFdfUGdFWXZwUE1ObFJNdGFDX0dXenhqT09rYkVoX2tScHpFYnBMaDR4bEhNUk52S2U0M2U3ZGF4VUR5Y1JZdW51SjliUnVpU2FfUUVpMFFENkFZdnRBNlUzTDdaRWNuUUNiMmprZV9aMG01VDR1WjBHdlp4b0s5Q0NPOFA2aVpkUlNDZDVnanNKbjBjclQ3LXEzTlhISGNHTVJLdXo3a3FsZw?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -12422,7 +13662,7 @@
       ],
       "primaryCategory": "Tariff",
       "titleKo": "Chile Vows to Raise Concerns With US Over Trump’s Copper Tariffs",
-      "summaryKo": "Chile Vows to Raise Concerns With US Over Trump’s Copper Tariffs Bloomberg",
+      "summaryKo": "Chile Vows to Raise Concerns With US Over Trump’s Copper Tariffs Bloomberg.com",
       "marketImpact": "Unclear",
       "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
       "procurementImpact": "UNCLEAR",
@@ -12452,7 +13692,7 @@
         "regions": [
           "Chile"
         ],
-        "summary": "Chile Vows to Raise Concerns With US Over Trump’s Copper Tariffs Bloomberg",
+        "summary": "Chile Vows to Raise Concerns With US Over Trump’s Copper Tariffs Bloomberg.com",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
@@ -12474,7 +13714,7 @@
         "regions": [
           "Chile"
         ],
-        "summary": "Chile Vows to Raise Concerns With US Over Trump’s Copper Tariffs Bloomberg",
+        "summary": "Chile Vows to Raise Concerns With US Over Trump’s Copper Tariffs Bloomberg.com",
         "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
         "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
         "keyEvidence": [],
@@ -13276,7 +14516,7 @@
       "source": "뉴스핌",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T14:26:00.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3Q1NQLUxMUTgtVXhINjJCU1BfR2Q4RnFMOGZmeC1VYWVXT20zc0UyN3B2T3lLNEsxOVl3TEN6R1lOazI0d2dsa1NpTjVmY0JsYjV5QnBFbU9xMVpi?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -14049,7 +15289,7 @@
       "source": "OBC 뉴스",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T13:52:28.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qNC1zSlY2U1VjamxTWWhFMW1mVHFvZjRwcmdSTUtmT1hVUnpwQ0tIaDc4cGN5cFFPMkg2MXp6SnJUdGdPVkYwX2RjQUVFbU5mZGJGOURiSml3dGliM0E1WlBUOWp1cnpySkE?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -15156,7 +16396,7 @@
       "source": "TradingView",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T13:10:59.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oVG5rQk56NzdfUW02V3J2bEdWcmZPVHZXSkF3cWJlOWZWeGhzZHB2VDJJZHJHTHE3SWY2cEY2UE5jeXdMM296eHhjbzVwTU1zYXp2MUd4UUNqNEd1aVlURWVYQjdCWFk3NFBPSllGTDExQVh2UzVr?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -15487,7 +16727,7 @@
       "source": "이데일리",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T13:06:24.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPal9xaS1hYlhfWllscUs2QkhmaHZTNURoVU83d2tnaHUyRlZiazk4YUUwQzZXX1pBZ0hyU0FmUm51WjR3bEJfaUFnc1FHTllYLUkwb01UdEx3bTdBT092ZGh2b0RhcXVIVzdxUzF2eS16RVBJaFNDbUV5amVlMDQ3Vw?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -15811,7 +17051,7 @@
       "source": "CNBC",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-31T12:52:18.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -16031,7 +17271,7 @@
       "source": "Yahoo Finance",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-31T12:37:28.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVlESm1TODV3dW1UU1dnZ2RCS3dFbDFoa1JSS2E3azFJNlEtQmJuM2IzUm1CQ0VRdVdGRGJyeGdpWDR1VkwxdGoyckZvSlFna184enJVSHZNRU9aSDNaYVBaNmtUTi1sbVd4cUNYSmVqcGFkYUdBeHB5TUhfWkU3WjBOaVNXSjNjZHZmRWpLTG9xZTFNUEs1dXBwUE1IeDRsM1k2VEhB?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -16700,7 +17940,7 @@
       "source": "이데일리",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T12:10:30.000Z",
-      "fetchedAt": "2027-01-01T09:49:02.103Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSmNvM0xmbjdhOGh6N0x6SXpOQUs4aUw0VERjU0dacHJPYU1pOVhIVS1HeWFweVRpZDJibDZfN3pYbklSZG44Y19LZG5fS1ZZb29ocjZkNDdCLWhoZTFYdWZGb1BwQnJNNHVoMUh4Wjh4TDVabFJfcW5pZS1LUXQ5Tw?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -16803,7 +18043,7 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 34,
+      "priority": 30,
       "codexStatus": "PENDING",
       "codexReviewReason": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
       "sent": false,
@@ -17909,6 +19149,132 @@
       "sentAt": null
     },
     {
+      "id": "f7aa4a90d243207dff575c5c0c2f0bfa5481ffd7988e93fff4ba5cc81de9e3d1",
+      "titleSourceHash": "89c199b9a17f937232923848e0aaf10502a7f0c97c9b03add4a345ac90d6ec9d",
+      "eventId": "d7e364e63dc35846684b29848d036d8de976ce56fb57b4d59b67c66a7294e089",
+      "title": "Trump slaps 15% tariff on copper imports",
+      "normalizedTitle": "trump slaps 15% tariff on copper imports",
+      "description": "Trump slaps 15% tariff on copper imports South China Morning Post",
+      "source": "South China Morning Post",
+      "feedSource": "Google News Metals EN",
+      "publishedAt": "2026-12-31T10:31:51.000Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRUxhRHM3RmVnNjRuMVpSdy1DN2tXQnNObjJUNm8xVGxPaGJMeTF3cnVVbGc4bHpYQzl3cXV6VFZZOUh5cVBSTTNxR3loR2RVZXo1Y3EtNlJWb2lIS2F0SjQ5TktvSnBwU0dvTnRBblBpUzUtU1habEN1ejVnTTVNYWJHeWQtVFBOOENMZGNPRlplQUlDdjNMMnRPenlEQ281cnVOTm9yNTbSAagBQVVfeXFMUEp2ejNvSDBIZ0hZVjlsSEFTMXF5VjRUNlBGZXE0SEJjaDRERFVEUE9yTWF3dmp3S2FzNVd0d0ZzZUVHalRaYjNiMWR5VmdISzk5cFlGTVBiWmRHc0NNc21aNHNtYXBETEI0Y2JpemtZalUzSVFzZTlaa3ZXemp4b0F5ejFSY09JZGZuXzhIWGZrZVVfV09CZFRFM2NwZkNSa25YcnNFbHNH?oc=5",
+      "language": "en",
+      "commodity": "COPPER",
+      "relevanceScore": 10,
+      "matchedKeywords": [
+        "copper"
+      ],
+      "matchedCompanies": [],
+      "matchedRegions": [
+        "China"
+      ],
+      "matchedMarketTerms": [
+        "tariff"
+      ],
+      "exclusionReason": null,
+      "commodityMatches": [
+        {
+          "commodity": "COPPER",
+          "score": 10,
+          "matchedKeywords": [
+            "copper"
+          ],
+          "matchedCompanies": [],
+          "matchedRegions": [
+            "China"
+          ],
+          "matchedMarketTerms": [
+            "tariff"
+          ],
+          "exclusionReason": null
+        }
+      ],
+      "subCommodity": null,
+      "importance": "MEDIUM",
+      "categories": [
+        "LOGISTICS",
+        "IMPORT",
+        "TARIFF",
+        "CHINA"
+      ],
+      "primaryCategory": "Tariff",
+      "titleKo": "Trump slaps 15% tariff on copper imports",
+      "summaryKo": "Trump slaps 15% tariff on copper imports South China Morning Post",
+      "marketImpact": "Unclear",
+      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+      "procurementImpact": "UNCLEAR",
+      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+      "regions": [
+        "China"
+      ],
+      "companies": [],
+      "timeHorizon": "SHORT_TERM",
+      "confidence": "LOW",
+      "signals": [],
+      "keyEvidence": [],
+      "conflictingSignals": false,
+      "codexReviewEvent": true,
+      "urgent": false,
+      "analysisMode": "RULE_BASED",
+      "analysisSource": "RULE",
+      "ruleAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "LOGISTICS",
+          "IMPORT",
+          "TARIFF",
+          "CHINA"
+        ],
+        "region": "China",
+        "regions": [
+          "China"
+        ],
+        "summary": "Trump slaps 15% tariff on copper imports South China Morning Post",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "codexAnalysis": null,
+      "effectiveAnalysis": {
+        "importance": "MEDIUM",
+        "marketImpact": "Unclear",
+        "procurementImpact": "UNCLEAR",
+        "category": "Tariff",
+        "categories": [
+          "LOGISTICS",
+          "IMPORT",
+          "TARIFF",
+          "CHINA"
+        ],
+        "region": "China",
+        "regions": [
+          "China"
+        ],
+        "summary": "Trump slaps 15% tariff on copper imports South China Morning Post",
+        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
+        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
+        "keyEvidence": [],
+        "confidence": "LOW",
+        "timeHorizon": "SHORT_TERM",
+        "signals": [],
+        "urgent": false
+      },
+      "priority": 27,
+      "codexStatus": null,
+      "codexReviewReason": null,
+      "sent": false,
+      "sentAt": null
+    },
+    {
       "id": "f9d7dad67b7a1d703d5a8b7283ee79a4e90bfbd15132d9382a0deda99a571eed",
       "titleSourceHash": "e51e3fd6e531d313a4a153b1b1ecbd14c19e4868937c010aadfaf83bf55b8b4a",
       "eventId": "779c546b26042cfe13eac961764960043beafbdee6ce909d9006ee996150ecd3",
@@ -17918,7 +19284,7 @@
       "source": "한국경제",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T10:22:53.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pbzBpaWJ5UUI4R1Q3YXl0N3Z6eG1mcXllQzhUOTl4dnlOUmR3VDJxaEdnYkFnU291Mm04TmZoc1hjLUhBZk5GSmROX0tTNVdRUVlSV1pNb0o1dw?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -18252,7 +19618,7 @@
       "source": "매일경제",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T10:14:11.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5taHBNcjB0Z19LUTk1V2t4WU1hcUtHWVRMaHhSdG4zM0xBalc0ZVhxSlFfMnAxZ1hPZVlyM2M5ZXAzLW9uVG1md3FFbnVPZXpETHc?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -18676,119 +20042,6 @@
       "sentAt": null
     },
     {
-      "id": "4391d90edcdebf3019afbab0b76868f30d41b303a5a2cda1c4c2f4f59740fc17",
-      "titleSourceHash": "3e7ace69c59d56396a5f3d05b8cd7b8d811aa3adc51246ac5c6f328077f9243b",
-      "eventId": "b990fd573abad200c85bf921fe734a4354962e4bc2b5ab66ba2853c1a989af14",
-      "title": "Reaction to US imposing import tariffs on refined copper",
-      "normalizedTitle": "reaction to us imposing import tariffs on refined copper",
-      "description": "Reaction to US imposing import tariffs on refined copper Reuters",
-      "source": "Reuters",
-      "feedSource": "Google News Metals EN",
-      "publishedAt": "2026-12-31T09:42:48.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
-      "language": "en",
-      "commodity": "COPPER",
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "copper"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "import"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 9,
-          "matchedKeywords": [
-            "copper"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "import"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "LOGISTICS",
-        "IMPORT",
-        "TARIFF"
-      ],
-      "primaryCategory": "Tariff",
-      "titleKo": "Reaction to US imposing import tariffs on refined copper",
-      "summaryKo": "Reaction to US imposing import tariffs on refined copper Reuters",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "SHORT_TERM",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": true,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Tariff",
-        "categories": [
-          "LOGISTICS",
-          "IMPORT",
-          "TARIFF"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Reaction to US imposing import tariffs on refined copper Reuters",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Tariff",
-        "categories": [
-          "LOGISTICS",
-          "IMPORT",
-          "TARIFF"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Reaction to US imposing import tariffs on refined copper Reuters",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 26,
-      "codexStatus": null,
-      "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
-    },
-    {
       "id": "06215adb736d39005356157b55f747f4355af0b87ccc7fc091b83de780799283",
       "titleSourceHash": "298d37339a6507ada29eef149a9c86702ad79cabc558891b9fd15ab1d2930500",
       "eventId": "bdf2805f3b75cad87f16618ee843f4269e5291b92fcfb6656e58ba73d6616257",
@@ -18912,7 +20165,7 @@
       "source": "TradingView",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T09:16:36.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2Q25SbkRrWnNjLTQ2Zl9yX1p3SklRbE1wQWpoQU5sd1o4ckNhUGZjM0NZNmEyeTY5SGkzTXJFaEVlcU5LX25QUUVOSVdtVVpHZmQ1ekNRb3REeEwtNnlFd1ZaSzFrbWpLLUFYTHU3NHNEZGZsdFB3?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -19471,7 +20724,7 @@
       "source": "The Independent",
       "feedSource": "Google News Metals EN",
       "publishedAt": "2026-12-31T08:15:00.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcmZXamNsSjUtblpjOEJnYmNYVVV1Z1hkekoyMm5TUDVScFRZWVpWZXI4OVdTLUhEby1FRUxKSWxQUFJzTmNweFBRTzd0bjNSNXR4NlU2R21QenJuOWpQUTZhMUNYOEVzQXVrbzMtb2cwbGNpdk1NOGV3UUt1TmVGY0xFbTEtd296OEJoLWdHemVGTi1JNlhqMkxDVF9Fc2dqY2RvdEU5c2ZLM2VycldrSA?oc=5",
       "language": "en",
       "commodity": "COPPER",
@@ -19802,7 +21055,7 @@
       "source": "제민일보",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T07:54:42.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6bHd1dmNXSWtYeVk5MGZETlI3SmVNbWk5TUhCYkpxTmt3cTIyUmFqNzhTZ25kcXgzc1RXbmp4MlozdXB4bDd6eW5mNjR2Q2JmazFqV05tU0ZVVWtwbWpBcWs0c1BLU0k?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -20142,7 +21395,7 @@
       "source": "뉴스핌",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T07:32:00.000Z",
-      "fetchedAt": "2027-01-01T23:48:04.134Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RS3M1TDd0TVlyNkIyQzZhUXVSMDRfRzJUdmxEV1JQcklLb2hZcGYweURlNXNfdUZFVUw1eFVQUTFFeW0tR3hPeU1Ob3NiUl9Yc1FVbXkwcW5mcmdz?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -20596,7 +21849,7 @@
       "source": "넷제로뉴스",
       "feedSource": "Google News Metals KO",
       "publishedAt": "2026-12-31T06:36:23.000Z",
-      "fetchedAt": "2027-01-01T02:11:08.870Z",
+      "fetchedAt": "2027-01-02T06:23:58.545Z",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pWG9yMGMteW9YbzR1YjJGTkl1OVFnTVN2eG5wNk5QMkdPRTJGQmI2bU9Ia1I0LXVsdFVLcXFZa3FwVEFJeS1zanBOcE95OEs2ZVBUTWwtczV3bl9zdWJ6QUlaX2xnQWp2WGdB0gFuQVVfeXFMTzVVa1prRGEyLVlWb0pRRFBUREpvT0FLOUV0aDBPSXY2SVcyOVg2UkgtUlBYOE1TNVhmLTlBYndndWRYWnpsODg2aklfMXRjanhUb0Y1SXNfTmJFbDBUNmFHTzBzZnhDeEpNRmdMN1E?oc=5",
       "language": "ko",
       "commodity": "COPPER",
@@ -20690,11 +21943,11 @@
         "signals": [],
         "urgent": false
       },
-      "priority": 45,
+      "priority": 41,
       "codexStatus": "PENDING",
       "codexReviewReason": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "sent": false,
-      "sentAt": null
+      "sent": true,
+      "sentAt": "2027-01-02T06:23:58.545Z"
     },
     {
       "id": "74d10ddeb09440bc4d1e8d549f8613ea51da7de0bc5bb87317ccb2f14ac61c2c",
@@ -32170,1224 +33423,6 @@
         "urgent": false
       },
       "priority": 26,
-      "codexStatus": null,
-      "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
-    },
-    {
-      "id": "7149c2ffddf835e2a6c079babacd088420ef7f2ae3fba190b995012ef5e6dbc9",
-      "titleSourceHash": "3cf1055505e7d30b7c4dba69d244d9029906bab3da4064b3be4ba812cae8f54e",
-      "eventId": "8598c23b36de092d437d6165d49cff9bf711f0dde22d7267dc207a035732bb4e",
-      "title": "\"풍산 실적, 구리 가격·환율 부담에 부진\"신한證",
-      "normalizedTitle": "풍산 실적 구리 가격·환율 부담에 부진 신한證",
-      "description": "\"풍산 실적, 구리 가격·환율 부담에 부진\"신한證 CNews",
-      "source": "CNews",
-      "feedSource": "Google News Metals KO",
-      "publishedAt": "2026-12-30T01:25:59.000Z",
-      "fetchedAt": "2026-12-31T06:26:24.949Z",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mOHlVUDYyekpDTmI2RU0tQlFMVnFIN2hqdHJ5ZGFmYjZCQloyMk5vVFVReGczaGViRDYzMDdVSjNLU0NhQTd5UGpZTW44Tkw1aUs3UlVWWkVpVXFtZjdRWS1lRzF4WjUtS0lqVTBObHFpTDhDcmVr?oc=5",
-      "language": "ko",
-      "commodity": "COPPER",
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "구리"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "가격"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 9,
-          "matchedKeywords": [
-            "구리"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "가격"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "PRICE",
-        "EARNINGS",
-        "FX"
-      ],
-      "primaryCategory": "General",
-      "titleKo": "\"풍산 실적, 구리 가격·환율 부담에 부진\"신한證",
-      "summaryKo": "\"풍산 실적, 구리 가격·환율 부담에 부진\"신한證 CNews",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "SHORT_TERM",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE",
-          "EARNINGS",
-          "FX"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "\"풍산 실적, 구리 가격·환율 부담에 부진\"신한證 CNews",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE",
-          "EARNINGS",
-          "FX"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "\"풍산 실적, 구리 가격·환율 부담에 부진\"신한證 CNews",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 26,
-      "codexStatus": null,
-      "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
-    },
-    {
-      "id": "58da13d9a353a6fdb1cc7b276381844c72c684b37f9693647850170c3305b637",
-      "titleSourceHash": "21cc739bb9f7a495830e8e05c6784780f1e10d42126b5d43e779f03c0bfab401",
-      "eventId": "ce833f4af79750b6d6572187ec911f25519da03e7bade4a8b13e510f67c8c1ca",
-      "title": "LH, 김포아라·구리건원 등 수도권 신규택지 7만2700가구 공급 속도…2030년 착공 목표",
-      "normalizedTitle": "lh 김포아라·구리건원 등 수도권 신규택지 7만2700가구 공급 속도 2030년 착공 목표",
-      "description": "LH, 김포아라·구리건원 등 수도권 신규택지 7만2700가구 공급 속도…2030년 착공 목표 한국공공정책신문",
-      "source": "한국공공정책신문",
-      "feedSource": "Google News Metals KO",
-      "publishedAt": "2026-12-30T01:18:11.000Z",
-      "fetchedAt": "2026-12-30T03:45:22.618Z",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9NdmQ1a2FwdHh5TTZmdVd3QkM5SkpJWW5pRnFqYnE2MU4wbGVLUEJkWVZySDlWSmZnalA4TExXTk1TdktNemg3NmpB?oc=5",
-      "language": "ko",
-      "commodity": "COPPER",
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "구리"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "공급"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 9,
-          "matchedKeywords": [
-            "구리"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "공급"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "SUPPLY",
-        "POLICY"
-      ],
-      "primaryCategory": "Government Policy",
-      "titleKo": "LH, 김포아라·구리건원 등 수도권 신규택지 7만2700가구 공급 속도…2030년 착공 목표",
-      "summaryKo": "LH, 김포아라·구리건원 등 수도권 신규택지 7만2700가구 공급 속도…2030년 착공 목표 한국공공정책신문",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Government Policy",
-        "categories": [
-          "SUPPLY",
-          "POLICY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "LH, 김포아라·구리건원 등 수도권 신규택지 7만2700가구 공급 속도…2030년 착공 목표 한국공공정책신문",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Government Policy",
-        "categories": [
-          "SUPPLY",
-          "POLICY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "LH, 김포아라·구리건원 등 수도권 신규택지 7만2700가구 공급 속도…2030년 착공 목표 한국공공정책신문",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 34,
-      "codexStatus": null,
-      "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
-    },
-    {
-      "id": "bade5ac7e3fba2a5f2ce65c24d28fdc10b6f42484c80438f3fa382679e8aa4d7",
-      "titleSourceHash": "2ca6468a5d23a964a08a2a7db553d2966c561e0aa4035e5320c8a3c437278f10",
-      "eventId": "e5b716097a9485527886576e43cf20a22f9d672a2014445d1868957134708c79",
-      "title": "Luoyang molybdenum enterprises bid for molybdenum concentrates, transaction price exceeds 5,900 yuan/mtu",
-      "normalizedTitle": "luoyang molybdenum enterprises bid for molybdenum concentrates transaction price exceeds 5 900 yuan mtu",
-      "description": "Luoyang molybdenum enterprises bid for molybdenum concentrates, transaction price exceeds 5,900 yuan/mtu Shanghai Metals Market",
-      "source": "Shanghai Metals Market",
-      "feedSource": "Google News Metals EN",
-      "publishedAt": "2026-12-30T01:18:00.000Z",
-      "fetchedAt": "2026-12-30T18:43:30.414Z",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZkZwSU83RThvUlpHM3pmbDlxT3gxSkJYWG1XMkJmMXh2UTE0WWYySFYtdlAzek9BanJSQTZIMmxJVGliUmNJSlV1cFkycUdUNXk1X3BuMy1MU0JpRFpjTDQ4Tm5LaFR3OExuQ2dQTUphLXMyN3dSWDJQMWJZbmt0U05VRW1NTHcwNk5fTWNwbWVpTUU5U19CZURUUzR1bzRDTzVCVjQ5Yjc1UU5NZUJyMHc5a3dPWXZtSktYbGt5MFJJR2RzYmN2V0ZkTFppSzE4c3dpRGFhTklzTHF6V1hhQWVfZnJIRndXMDNlb1A5ek5pTUlIdTlITWs2YWp4Q1NBUmtDNWFDVQ?oc=5",
-      "language": "en",
-      "commodity": "MOLYBDENUM",
-      "relevanceScore": 11,
-      "matchedKeywords": [
-        "molybdenum"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "price"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "MOLYBDENUM",
-          "score": 11,
-          "matchedKeywords": [
-            "molybdenum"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "price"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "PRICE"
-      ],
-      "primaryCategory": "General",
-      "titleKo": "Luoyang molybdenum enterprises bid for molybdenum concentrates, transaction price exceeds 5,900 yuan/mtu",
-      "summaryKo": "Luoyang molybdenum enterprises bid for molybdenum concentrates, transaction price exceeds 5,900 yuan/mtu Shanghai Metals Market",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "SHORT_TERM",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Luoyang molybdenum enterprises bid for molybdenum concentrates, transaction price exceeds 5,900 yuan/mtu Shanghai Metals Market",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Luoyang molybdenum enterprises bid for molybdenum concentrates, transaction price exceeds 5,900 yuan/mtu Shanghai Metals Market",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 32,
-      "codexStatus": null,
-      "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
-    },
-    {
-      "id": "bb03f99057a4b25578feb2a59d275670ec405936043fb3a7d85b1a1ec6dfe62b",
-      "titleSourceHash": "75520de4a20a8e9c6bf1f80708917cc4bfeb94cd0e857d92076f944e8deeaa95",
-      "eventId": "5ba3a2524f69a6e194900dba4ef8d1d4f31a31cd8121b7649614e3de495e7fe1",
-      "title": "신한증권, 풍산 목표가↓…\"영업실적에 구리 가격·환율 부담\"",
-      "normalizedTitle": "신한증권 풍산 목표가↓ 영업실적에 구리 가격·환율 부담",
-      "description": "신한증권, 풍산 목표가↓…\"영업실적에 구리 가격·환율 부담\" 매일경제 마켓",
-      "source": "매일경제 마켓",
-      "feedSource": "Google News Metals KO",
-      "publishedAt": "2026-12-29T23:29:40.000Z",
-      "fetchedAt": "2026-12-29T23:41:10.177Z",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkUTJfeWZYUHVBY0lfM1ZOd21RVWNUeHRnZ19fdG52NFI4SEdTYkJrNVlzRnZMeVNJX2VIWmNwbS05VHI4VzRmYW1pMEktTmJvaWc?oc=5",
-      "language": "ko",
-      "commodity": "COPPER",
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "구리"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "가격"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 9,
-          "matchedKeywords": [
-            "구리"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "가격"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "PRICE",
-        "EARNINGS",
-        "FX"
-      ],
-      "primaryCategory": "General",
-      "titleKo": "신한증권, 풍산 목표가↓…\"영업실적에 구리 가격·환율 부담\"",
-      "summaryKo": "신한증권, 풍산 목표가↓…\"영업실적에 구리 가격·환율 부담\" 매일경제 마켓",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "SHORT_TERM",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE",
-          "EARNINGS",
-          "FX"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "신한증권, 풍산 목표가↓…\"영업실적에 구리 가격·환율 부담\" 매일경제 마켓",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE",
-          "EARNINGS",
-          "FX"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "신한증권, 풍산 목표가↓…\"영업실적에 구리 가격·환율 부담\" 매일경제 마켓",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 34,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear",
-      "sent": true,
-      "sentAt": "2026-12-29T23:41:10.177Z"
-    },
-    {
-      "id": "58bc3fe0a5707be080467ef89e6fc519bff36255e2b2510bb24e329df4d3df6d",
-      "titleSourceHash": "5832772a4f0761f09053e660d5e8e66fc347fc4508e8b93e0d3d1b19c0939ea8",
-      "eventId": "09bb19fc29354a727291613a8e9ac7746d1dd624250eb0b3da7e5f7ff5aba7a6",
-      "title": "LCU Price Today: Lion Copper Corp. Stock Price, Quote & Chart",
-      "normalizedTitle": "lcu price today lion copper corp stock price quote & chart",
-      "description": "LCU Price Today: Lion Copper Corp. Stock Price, Quote & Chart www.mexc.co",
-      "source": "www.mexc.co",
-      "feedSource": "Google News Metals EN",
-      "publishedAt": "2026-12-29T22:48:59.000Z",
-      "fetchedAt": "2026-12-30T03:45:22.618Z",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OWm91dVBGazl4ZVJYZS1HVV8xcmNNd1NGcWpFd0FSZE9GSzd2X2FFcWY2WFlDY3F3SWlMNldKRWlDd3lyaUhLaUhOM2Y?oc=5",
-      "language": "en",
-      "commodity": "COPPER",
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "copper"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "price"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 9,
-          "matchedKeywords": [
-            "copper"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "price"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "PRICE"
-      ],
-      "primaryCategory": "General",
-      "titleKo": "LCU Price Today: Lion Copper Corp. Stock Price, Quote & Chart",
-      "summaryKo": "LCU Price Today: Lion Copper Corp. Stock Price, Quote & Chart www.mexc.co",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "SHORT_TERM",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "LCU Price Today: Lion Copper Corp. Stock Price, Quote & Chart www.mexc.co",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "LCU Price Today: Lion Copper Corp. Stock Price, Quote & Chart www.mexc.co",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 34,
-      "codexStatus": null,
-      "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
-    },
-    {
-      "id": "7d52427485425edfddea6b9fbebf74ededa04807ecbfa69d348c5e6d7b6ce256",
-      "titleSourceHash": "dbc49a3612f780b629882527eb08dde8ff90226d448188db6b17047f5747cf08",
-      "eventId": "9e43350f35132f6dee3d03c87065071216306c98d5297db4ee896cab244171cb",
-      "title": "Loud bang and flash reported in Tin Shui Wai, no cause found",
-      "normalizedTitle": "loud bang and flash reported in tin shui wai no cause found",
-      "description": "Loud bang and flash reported in Tin Shui Wai, no cause found China Labour Bulletin",
-      "source": "China Labour Bulletin",
-      "feedSource": "Google News Metals EN",
-      "publishedAt": "2026-12-29T22:46:18.000Z",
-      "fetchedAt": "2026-12-30T03:45:22.618Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUzdmQjRVYVBQX05RTG1qSzBYZTM1NjNPRGVWZVIwYXdXVGxQRFYydUJGZmlxLV9TNUE4XzMtMEEyNDNIcTJIeVg1TUNMZ1hHM3k3T0tXYmpxeWhMc3ozNGpzNHdBS3h1Q2M4R18ySFpWelZKN1lVd3Q0UkI2RjNSU09OZlhFamVHdW5pMDdtQ3FpaHNMbmhWNjhZZTVFY1k?oc=5",
-      "language": "en",
-      "commodity": "TIN",
-      "relevanceScore": 8,
-      "matchedKeywords": [
-        "tin"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [
-        "China"
-      ],
-      "matchedMarketTerms": [],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "TIN",
-          "score": 8,
-          "matchedKeywords": [
-            "tin"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [
-            "China"
-          ],
-          "matchedMarketTerms": [],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "HIGH",
-      "categories": [
-        "LOGISTICS",
-        "REGULATION",
-        "CHINA"
-      ],
-      "primaryCategory": "Regulation",
-      "titleKo": "Loud bang and flash reported in Tin Shui Wai, no cause found",
-      "summaryKo": "Loud bang and flash reported in Tin Shui Wai, no cause found China Labour Bulletin",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [
-        "China"
-      ],
-      "companies": [],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "HIGH",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Regulation",
-        "categories": [
-          "LOGISTICS",
-          "REGULATION",
-          "CHINA"
-        ],
-        "region": "China",
-        "regions": [
-          "China"
-        ],
-        "summary": "Loud bang and flash reported in Tin Shui Wai, no cause found China Labour Bulletin",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "HIGH",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Regulation",
-        "categories": [
-          "LOGISTICS",
-          "REGULATION",
-          "CHINA"
-        ],
-        "region": "China",
-        "regions": [
-          "China"
-        ],
-        "summary": "Loud bang and flash reported in Tin Shui Wai, no cause found China Labour Bulletin",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 48,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "HIGH importance; Rule direction is unclear; Material event taxonomy",
-      "sent": true,
-      "sentAt": "2026-12-30T03:45:22.618Z"
-    },
-    {
-      "id": "e654cc892b3d1f8eaef5f39e8ffa61222e76812c5b4087a48725d9b4247744ad",
-      "titleSourceHash": "4b8ced37b09ed1d99b3f21eca52ee665cc1958c9cdce7a9c173ddcf89e2e7ec9",
-      "eventId": "d7c95c4eb1523a617660b3b6a3f9b88bcfca42cc124e9501eff2c962a34d3463",
-      "title": "신한투자증권 \"풍산, 구리 가격·환율 이중고…목표가 하향\"",
-      "normalizedTitle": "신한투자증권 풍산 구리 가격·환율 이중고 목표가 하향",
-      "description": "신한투자증권 \"풍산, 구리 가격·환율 이중고…목표가 하향\" 이투데이",
-      "source": "이투데이",
-      "feedSource": "Google News Metals KO",
-      "publishedAt": "2026-12-29T22:46:00.000Z",
-      "fetchedAt": "2026-12-29T23:41:10.177Z",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XQi1RQlVralJacVFYMnQ5anhOREkwNG5Yazllbmhnd1dFQzU2bERpRjJnZTc3RUVJLXRiS3JzRjBCdWdIYUkwMnhvdHdUMmdkVFJnYw?oc=5",
-      "language": "ko",
-      "commodity": "COPPER",
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "구리"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "가격"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 9,
-          "matchedKeywords": [
-            "구리"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "가격"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "PRICE",
-        "FX"
-      ],
-      "primaryCategory": "General",
-      "titleKo": "신한투자증권 \"풍산, 구리 가격·환율 이중고…목표가 하향\"",
-      "summaryKo": "신한투자증권 \"풍산, 구리 가격·환율 이중고…목표가 하향\" 이투데이",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "SHORT_TERM",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE",
-          "FX"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "신한투자증권 \"풍산, 구리 가격·환율 이중고…목표가 하향\" 이투데이",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "PRICE",
-          "FX"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "신한투자증권 \"풍산, 구리 가격·환율 이중고…목표가 하향\" 이투데이",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 34,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear",
-      "sent": true,
-      "sentAt": "2026-12-29T23:41:10.177Z"
-    },
-    {
-      "id": "31eee5444ebe2f758133b02657ef98867affa7425691de2f2ffc8c2b0b0f0b2c",
-      "titleSourceHash": "8fbac1112490e7903bb87b71ef93a2bb658ab58dff2eea9a0cd40826b33a007a",
-      "eventId": "0ed04589312bb7cd05986a7a38e28d3de1e9acc30333c7cbd0563e841b83e9f6",
-      "title": "Tin’s Selloff Ignores a 66% Drop in Indonesian Tin Shipments to China",
-      "normalizedTitle": "tin s selloff ignores a 66% drop in indonesia tin shipments to china",
-      "description": "Tin’s Selloff Ignores a 66% Drop in Indonesian Tin Shipments to China Crux Investor",
-      "source": "Crux Investor",
-      "feedSource": "Google News Metals EN",
-      "publishedAt": "2026-12-29T22:26:50.000Z",
-      "fetchedAt": "2026-12-29T23:41:10.177Z",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcGV3VERsT1NQV3dDbFpPMDA5TXJDV2RYeURwaTV1MHJsNlhhN1BMR0V1UWZCMHBoVVZMbVYxb2p5TTNEV1Y3XzVDT2c3UWFhX2RaQzlaSm41WWRiM1RVVW1lbHpIS3g2UWxyLWRWYXNyUHdZU2RiOWVZZ3kxcUNOV0lzM3hKLV9PTHk3a002Umw0T0NlNmt2REdFalZsNWZGVUhiNQ?oc=5",
-      "language": "en",
-      "commodity": "TIN",
-      "relevanceScore": 10,
-      "matchedKeywords": [
-        "tin"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [
-        "China"
-      ],
-      "matchedMarketTerms": [],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "TIN",
-          "score": 10,
-          "matchedKeywords": [
-            "tin"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [
-            "China"
-          ],
-          "matchedMarketTerms": [],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "CHINA"
-      ],
-      "primaryCategory": "General",
-      "titleKo": "Tin’s Selloff Ignores a 66% Drop in Indonesian Tin Shipments to China",
-      "summaryKo": "Tin’s Selloff Ignores a 66% Drop in Indonesian Tin Shipments to China Crux Investor",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [
-        "China"
-      ],
-      "companies": [],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "CHINA"
-        ],
-        "region": "China",
-        "regions": [
-          "China"
-        ],
-        "summary": "Tin’s Selloff Ignores a 66% Drop in Indonesian Tin Shipments to China Crux Investor",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "CHINA"
-        ],
-        "region": "China",
-        "regions": [
-          "China"
-        ],
-        "summary": "Tin’s Selloff Ignores a 66% Drop in Indonesian Tin Shipments to China Crux Investor",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 35,
-      "codexStatus": "PENDING",
-      "codexReviewReason": "Rule direction is unclear",
-      "sent": true,
-      "sentAt": "2026-12-29T23:41:10.177Z"
-    },
-    {
-      "id": "2f7ebcb81d75d3a991354be522e4438c466618ea66e3824e4fb355d374efb676",
-      "titleSourceHash": "81132c17b00b37856ef2121391a2b632c334a04a6ff4e146e541ad814edcd04c",
-      "eventId": "33a65cd7d6fa7bea2b34da0a4fd85a65e32d6e1013018798274fa444a7168a8a",
-      "title": "Jeffers vs Copper Island - Girls Junior Varsity Basketball 01/04/2027 | Watch Live & On Demand",
-      "normalizedTitle": "jeffers vs copper island - girls junior varsity basketball 01 04 2027 watch live & on demand",
-      "description": "Jeffers vs Copper Island - Girls Junior Varsity Basketball 01/04/2027 | Watch Live & On Demand NFHS Network",
-      "source": "NFHS Network",
-      "feedSource": "Google News Metals EN",
-      "publishedAt": "2026-12-29T22:17:02.000Z",
-      "fetchedAt": "2026-12-30T18:43:30.414Z",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQm5ld1R1UXg4VmNjNnBBSUFyQk1qQUpEbUZqRk11NS1rWjdxbkJJcTY3dkF3WUh3ckJpcEhZQndja0ZHMGlLb3duOURXUGpPazBFUERxZ3pweTlTRkJTOE0xYjVQazNXOXNVSno5ajdsX0xwQ1g5VnJIaGJhYm03LW5vdVdRelVGakE?oc=5",
-      "language": "en",
-      "commodity": "COPPER",
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "copper"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "demand"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 9,
-          "matchedKeywords": [
-            "copper"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "demand"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "DEMAND"
-      ],
-      "primaryCategory": "Demand",
-      "titleKo": "Jeffers vs Copper Island - Girls Junior Varsity Basketball 01/04/2027 | Watch Live & On Demand",
-      "summaryKo": "Jeffers vs Copper Island - Girls Junior Varsity Basketball 01/04/2027 | Watch Live & On Demand NFHS Network",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Demand",
-        "categories": [
-          "DEMAND"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Jeffers vs Copper Island - Girls Junior Varsity Basketball 01/04/2027 | Watch Live & On Demand NFHS Network",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Demand",
-        "categories": [
-          "DEMAND"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Jeffers vs Copper Island - Girls Junior Varsity Basketball 01/04/2027 | Watch Live & On Demand NFHS Network",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 30,
-      "codexStatus": null,
-      "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
-    },
-    {
-      "id": "356be440c64abc4132a498840291816c734a04e3b72b18c22452d1a7a6e5343c",
-      "titleSourceHash": "5fc575d3124fcc597a0005ede602742aa68e496fd395390795cfdd4994e476f9",
-      "eventId": "40f014d0b7525e4ef5efea2ca01ae7cd60f784e57a93d3dd3117ef75f08d8522",
-      "title": "알루미늄, 공급 과잉 전망에 18개월래 최저치",
-      "normalizedTitle": "알루미늄 공급 과잉 전망에 18개월래 최저치",
-      "description": "알루미늄, 공급 과잉 전망에 18개월래 최저치 TradingView",
-      "source": "TradingView",
-      "feedSource": "Google News Metals KO",
-      "publishedAt": "2026-12-29T22:10:59.000Z",
-      "fetchedAt": "2026-12-30T03:45:22.618Z",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51NWplSjdSejFlUVZZV2VfUkZncWNYVDRBNkd2ZGRsWkdfRk9lS0lPVnpTbHJsY1BBWXFybXVRT2xDR3RPOU1YZUxENmI2dWNWdWk2WjRpemJkRFo3MkFUMFlLMU9sOHJ3VHJFSWdDZnh1RTdubXVCdQ?oc=5",
-      "language": "ko",
-      "commodity": "ALUMINUM",
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "알루미늄"
-      ],
-      "matchedCompanies": [],
-      "matchedRegions": [],
-      "matchedMarketTerms": [
-        "공급"
-      ],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "ALUMINUM",
-          "score": 9,
-          "matchedKeywords": [
-            "알루미늄"
-          ],
-          "matchedCompanies": [],
-          "matchedRegions": [],
-          "matchedMarketTerms": [
-            "공급"
-          ],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "SUPPLY"
-      ],
-      "primaryCategory": "Supply",
-      "titleKo": "알루미늄, 공급 과잉 전망에 18개월래 최저치",
-      "summaryKo": "알루미늄, 공급 과잉 전망에 18개월래 최저치 TradingView",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [],
-      "timeHorizon": "UNCLEAR",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply",
-        "categories": [
-          "SUPPLY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "알루미늄, 공급 과잉 전망에 18개월래 최저치 TradingView",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "Supply",
-        "categories": [
-          "SUPPLY"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "알루미늄, 공급 과잉 전망에 18개월래 최저치 TradingView",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "UNCLEAR",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 34,
-      "codexStatus": null,
-      "codexReviewReason": null,
-      "sent": false,
-      "sentAt": null
-    },
-    {
-      "id": "9bb1139b36c714353e8c3dab14e370dd6d21b39bdb7f8589aecc728b2643e192",
-      "titleSourceHash": "48eef1529ea46deae67e8289c8047b5a4f474c9e177c81b151225f4581ec586b",
-      "eventId": "7b04af38852367f28dd2005fbac6cfd7e1a27f77eeae77073172b238b052e363",
-      "title": "Southern Copper (SCCO) Registers a Bigger Fall Than the Market: Important Facts to Note",
-      "normalizedTitle": "southern copper scco registers a bigger fall than the market important facts to note",
-      "description": "Southern Copper (SCCO) Registers a Bigger Fall Than the Market: Important Facts to Note Yahoo Finance",
-      "source": "Yahoo Finance",
-      "feedSource": "Google News Metals EN",
-      "publishedAt": "2026-12-29T21:50:05.000Z",
-      "fetchedAt": "2026-12-30T18:43:30.414Z",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQazB4bk9lTXBBNFJWdkdPN21uSVRmSGFyM0h6d1FpTTI0ZnFkUndUbTZnanIxbWJoYXF2WmZKQUFvcDFMLVAtUjR1LUhMZHoyZkx0MzNSWm13LVZISmRpUTJjY0gteFJRUkFRN0J2aE5MN3kwSlVZTVc1alhQeHB0aTZDMW1HNFRDb3pqNFJOcFRZQVpnRnI5SWZjc01QMEpZTFNyQg?oc=5",
-      "language": "en",
-      "commodity": "COPPER",
-      "relevanceScore": 9,
-      "matchedKeywords": [
-        "copper"
-      ],
-      "matchedCompanies": [
-        "Southern Copper"
-      ],
-      "matchedRegions": [],
-      "matchedMarketTerms": [],
-      "exclusionReason": null,
-      "commodityMatches": [
-        {
-          "commodity": "COPPER",
-          "score": 9,
-          "matchedKeywords": [
-            "copper"
-          ],
-          "matchedCompanies": [
-            "Southern Copper"
-          ],
-          "matchedRegions": [],
-          "matchedMarketTerms": [],
-          "exclusionReason": null
-        }
-      ],
-      "subCommodity": null,
-      "importance": "MEDIUM",
-      "categories": [
-        "LOGISTICS",
-        "IMPORT"
-      ],
-      "primaryCategory": "General",
-      "titleKo": "Southern Copper (SCCO) Registers a Bigger Fall Than the Market: Important Facts to Note",
-      "summaryKo": "Southern Copper (SCCO) Registers a Bigger Fall Than the Market: Important Facts to Note Yahoo Finance",
-      "marketImpact": "Unclear",
-      "impactReasonKo": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-      "procurementImpact": "UNCLEAR",
-      "procurementReasonKo": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-      "regions": [],
-      "companies": [
-        "Southern Copper"
-      ],
-      "timeHorizon": "SHORT_TERM",
-      "confidence": "LOW",
-      "signals": [],
-      "keyEvidence": [],
-      "conflictingSignals": false,
-      "codexReviewEvent": false,
-      "urgent": false,
-      "analysisMode": "RULE_BASED",
-      "analysisSource": "RULE",
-      "ruleAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "LOGISTICS",
-          "IMPORT"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Southern Copper (SCCO) Registers a Bigger Fall Than the Market: Important Facts to Note Yahoo Finance",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "codexAnalysis": null,
-      "effectiveAnalysis": {
-        "importance": "MEDIUM",
-        "marketImpact": "Unclear",
-        "procurementImpact": "UNCLEAR",
-        "category": "General",
-        "categories": [
-          "LOGISTICS",
-          "IMPORT"
-        ],
-        "region": "Unclear",
-        "regions": [],
-        "summary": "Southern Copper (SCCO) Registers a Bigger Fall Than the Market: Important Facts to Note Yahoo Finance",
-        "marketImpactReason": "기사에 가격 방향을 판단할 충분하고 명확한 사건 근거가 없어 Unclear로 처리했습니다.",
-        "procurementImpactReason": "구매비용, 리드타임 또는 공급 위험에 대한 방향성 근거가 충분하지 않습니다.",
-        "keyEvidence": [],
-        "confidence": "LOW",
-        "timeHorizon": "SHORT_TERM",
-        "signals": [],
-        "urgent": false
-      },
-      "priority": 30,
       "codexStatus": null,
       "codexReviewReason": null,
       "sent": false,

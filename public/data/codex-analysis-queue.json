@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:48:04.134Z",
+  "generatedAt": "2027-01-02T06:23:58.545Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -265,6 +265,16 @@
       "codexStatus": "PENDING",
       "source": "산업일보",
       "publishedAt": "2026-12-16T00:56:27.000Z"
+    },
+    {
+      "id": "6bf0bf233e56a00277f5a0e79aa5bf4d528bcb08d038f032843b182b64ac5819",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "Crypto News | Treasury Yields Surge as Trump Signs 15% Copper Tariff and Weighs Iran Strikes; Bitcoin Falls Below $50,000",
+      "reasonForCodexReview": "HIGH importance; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "TradingView",
+      "publishedAt": "2027-01-01T13:22:12.000Z"
     },
     {
       "id": "36a19f7443088a3c95e8ebe1c9320adc214df9cd69498b1ec5e40ff0804bd7f9",
@@ -827,16 +837,6 @@
       "publishedAt": "2026-12-28T15:12:00.000Z"
     },
     {
-      "id": "d65e02e248238fb996e829e2069b728aad1b2967622e3091403f5684aca23cce",
-      "commodity": "COPPER",
-      "importance": "HIGH",
-      "title": "구리 가격 반등해도 공급 증가에 상승폭 제한될 듯—ANZ By Investing.com",
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy",
-      "codexStatus": "PENDING",
-      "source": "Investing.com 한국어",
-      "publishedAt": "2026-12-03T04:29:00.000Z"
-    },
-    {
       "id": "92d6d91cb1eeac3f72410c95bb21aafa4c16d468a3c9b284723c432030666bce",
       "commodity": "COPPER",
       "importance": "HIGH",
@@ -895,16 +895,6 @@
       "codexStatus": "PENDING",
       "source": "금융소비자뉴스",
       "publishedAt": "2026-12-31T07:19:00.000Z"
-    },
-    {
-      "id": "28537ea1d68f924422ef66359d2d36cdab7005051f553b132cc92154d2ee9a09",
-      "commodity": "COPPER",
-      "importance": "HIGH",
-      "title": "美, 중국車 美 시장 진입 15년간 차단…구리 관세 30%까지",
-      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "넷제로뉴스",
-      "publishedAt": "2026-12-31T06:36:23.000Z"
     },
     {
       "id": "e978e391492535489087d37b9f8d87dbdbdec609542c4c047524768f200fa382",
@@ -1165,6 +1155,26 @@
       "codexStatus": "PENDING",
       "source": "AL Circle",
       "publishedAt": "2026-12-29T05:24:23.000Z"
+    },
+    {
+      "id": "c7edce706cf0532fb0fb57211249b8126d6202f59f8ec0084f1c685636e40bac",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Oil And Copper Rally On Iran Strike Fears And New US Tariffs",
+      "reasonForCodexReview": "Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "InsuranceNewsNet",
+      "publishedAt": "2027-01-02T02:26:18.000Z"
+    },
+    {
+      "id": "28537ea1d68f924422ef66359d2d36cdab7005051f553b132cc92154d2ee9a09",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "美, 중국車 美 시장 진입 15년간 차단…구리 관세 30%까지",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "넷제로뉴스",
+      "publishedAt": "2026-12-31T06:36:23.000Z"
     },
     {
       "id": "012649e798b50e3c04b99fdca89952d46f79b68e515baf4669cb1c01ebaced8b",
@@ -3287,16 +3297,6 @@
       "publishedAt": "2027-01-01T22:21:32.000Z"
     },
     {
-      "id": "67b6a54eb13695920887ffa8bab47d9fd57d403beb60d236f1e377574275c94c",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "[마켓톡스]구리 재고 방출 기대 꺾은 트럼프 관세…BMO \"내년 공급 반등도 불투명\"",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "이데일리",
-      "publishedAt": "2026-12-31T12:10:30.000Z"
-    },
-    {
       "id": "c9629527db181a57360f4a7983ebf4d245a90ccbae2ac55082e2af02b1e0620c",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -3445,16 +3445,6 @@
       "codexStatus": "PENDING",
       "source": "Mining Weekly",
       "publishedAt": "2026-12-03T06:59:00.000Z"
-    },
-    {
-      "id": "3691d19f321e79a231dea344c42c37d4ebc35a2cfbf188fbb1e69974bfef013e",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "AI 데이터센터가 끌어올린 구리 수요…풍산·이구산업도 펄펄 끓는다",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "핀포인트뉴스",
-      "publishedAt": "2026-12-03T06:12:40.000Z"
     },
     {
       "id": "7aed99aa93bf73b6fd05a49a337d85e8ae2045db387cad6ece3df69821c47766",
@@ -4957,6 +4947,56 @@
       "publishedAt": "2027-01-01T09:13:19.000Z"
     },
     {
+      "id": "3c684d0765be8ab8114a8b339d53a81e68e3f324f9a7ec344d0fbe3fab0cce3e",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "트럼프, 정제구리에 15% 관세…내년 30%로 인상",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "재경일보",
+      "publishedAt": "2027-01-02T05:08:53.000Z"
+    },
+    {
+      "id": "6a51cd58a822c1f02d579ce642bb7948934e9041fac663cf20967a73297f377e",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "금·구리 강세에도 니켈에 발목 스미토모금속광산, 2026년 주가 2.28% 하락",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "www.thecommoditiesnews.com",
+      "publishedAt": "2027-01-02T01:06:35.000Z"
+    },
+    {
+      "id": "c023dbacc6ec03ce22fa2b7db7bd53bbdb6dc5b8e70288f935d0fcd002a9b62f",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "금과 구리 가격은 2027년 초에 상승할 것으로 예상됩니다.",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Vietnam.vn",
+      "publishedAt": "2027-01-02T00:41:20.000Z"
+    },
+    {
+      "id": "4786c20beeed78fbf28ad3a4331de0e53f36790003e242c537f395f2f8f66701",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper Price Forecast: Will Trump's Tariffs Make the Metal More Expensive?",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "Coinpaper",
+      "publishedAt": "2027-01-01T12:07:28.000Z"
+    },
+    {
+      "id": "67b6a54eb13695920887ffa8bab47d9fd57d403beb60d236f1e377574275c94c",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "[마켓톡스]구리 재고 방출 기대 꺾은 트럼프 관세…BMO \"내년 공급 반등도 불투명\"",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "이데일리",
+      "publishedAt": "2026-12-31T12:10:30.000Z"
+    },
+    {
       "id": "3f1224cbcc4cef3a42d5d9087dd063fbc46c3395ad1db39fe5fc231a02704337",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -4965,46 +5005,6 @@
       "codexStatus": "PENDING",
       "source": "토큰포스트",
       "publishedAt": "2027-01-01T21:56:21.000Z"
-    },
-    {
-      "id": "db53b4f5172dde13440751f7be2724f7b847fce024b2a55dbed7567352a6c912",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "US imposes 15% copper tariff, risking a split in the global market",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "CEO Magazyn",
-      "publishedAt": "2027-01-01T21:16:31.000Z"
-    },
-    {
-      "id": "00cbd72abbe41c66cfecd81c164944e6988d1b3dde25b896dbfdd24e25dde44b",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Which ETFs Give You Hudbay After Copper Tariff News?",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "Yahoo Finance",
-      "publishedAt": "2027-01-01T21:07:17.000Z"
-    },
-    {
-      "id": "e7b9746c62ae17489e01cbe901b75d5cb879acd2ab63507b55443f277bc45dfd",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Copper tariff begins today; builders watch for rising material costs",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "KEYE",
-      "publishedAt": "2027-01-01T20:33:04.000Z"
-    },
-    {
-      "id": "8a41cfc1173ffdf39298dc0b17f4d0c0f97e276f9dfa8b15cbb2924671da0011",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "Investing.com",
-      "publishedAt": "2027-01-01T19:13:02.000Z"
     }
   ]
 }
