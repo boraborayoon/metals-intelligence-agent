@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:23:58.545Z",
+  "generatedAt": "2027-01-02T14:05:09.401Z",
   "counts": {
     "PENDING": 500,
     "ANALYZED": 0,
@@ -25,16 +25,6 @@
       "codexStatus": "PENDING",
       "source": "FXEmpire",
       "publishedAt": "2026-12-24T10:47:27.000Z"
-    },
-    {
-      "id": "f891dcbc97efa6ba50c099c3eed4cbdd6a9f5496bb48582f144fd19481846202",
-      "commodity": "COPPER",
-      "importance": "HIGH",
-      "title": "Lundin Mining, BHP Sanction Stage 1 of Vicuna Copper-Gold-Silver Project",
-      "reasonForCodexReview": "HIGH importance; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "marketscreener.com",
-      "publishedAt": "2026-12-03T10:55:21.000Z"
     },
     {
       "id": "ae993f774a6fe6bc47525c93693b58155450b52be10d87b21744241d6a3606b1",
@@ -707,6 +697,16 @@
       "publishedAt": "2027-01-01T07:29:37.000Z"
     },
     {
+      "id": "6359da3990c1392075c221413ed9439ae93b1360b729699c99b12a27556385a0",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "Freeport-McMoRan (FCX) Jumps On Copper Tariffs, Is It Still 24% Undervalued?",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "Simply Wall St",
+      "publishedAt": "2027-01-02T12:10:17.000Z"
+    },
+    {
       "id": "d6c0ab155a5b3ea55724c02887246dcc1f97c849dabc735436808e8cace6a576",
       "commodity": "COPPER",
       "importance": "HIGH",
@@ -945,6 +945,16 @@
       "codexStatus": "PENDING",
       "source": "Garowe Online",
       "publishedAt": "2027-01-01T13:37:31.000Z"
+    },
+    {
+      "id": "1b3e1cbaaff3a6d92dce1c9b2d6530bd2c42e77e9fc4fb64737743dbced88287",
+      "commodity": "COPPER",
+      "importance": "HIGH",
+      "title": "트럼프, 중국산 자동차·커넥티드카 소프트웨어 '최소 15년 금지법' 전격 서명... 1월 1일부터 정련 구리 15% 관세도 발효",
+      "reasonForCodexReview": "HIGH importance; Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "유스연합",
+      "publishedAt": "2027-01-02T01:25:00.000Z"
     },
     {
       "id": "5984cbc588bdaf46331b737109645979334f8a578983a706adc94af3ebbc4f1b",
@@ -1485,16 +1495,6 @@
       "codexStatus": "PENDING",
       "source": "Simply Wall St",
       "publishedAt": "2027-01-01T18:07:01.000Z"
-    },
-    {
-      "id": "601f7c6c6dc397f2ba2d29892ace77fc9c8a8e905fdbae472226e49ca7b3d4b6",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Chile's Collahuasi copper mine says it has regained environmental authorisation for its desalination plant following regulatory approval",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Newsquawk",
-      "publishedAt": "2026-12-03T12:21:22.000Z"
     },
     {
       "id": "aab85464a36d5145da2fd44c1d8e78e534fa841c2595b3e5ae20ac4ce90a3400",
@@ -2427,16 +2427,6 @@
       "publishedAt": "2026-12-31T15:30:00.000Z"
     },
     {
-      "id": "01de97ef6ddc3f9a318fb3ac9ea0b93173560f56c5d68d2e9415335fe63f3400",
-      "commodity": "MOLYBDENUM",
-      "importance": "MEDIUM",
-      "title": "China's Jinduicheng Molybdenum buys 35% stake in Jincang Mining for 2.43 billion yuan, gaining access to 799-million-tonne molybdenum deposit",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "finance.biggo.com",
-      "publishedAt": "2026-12-03T10:55:00.000Z"
-    },
-    {
       "id": "2d3c6f3df28042ba941ae809b78ff7ba9e9d12bee14e47a1641d081ccfecc528",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -2575,36 +2565,6 @@
       "codexStatus": "PENDING",
       "source": "Investing.com 한국어",
       "publishedAt": "2026-12-08T22:39:00.000Z"
-    },
-    {
-      "id": "8fa28368f66c3ce4cf67240099c94cd7c7109747e96e858a1dc32ad382fe86fd",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BHP, Lundin Mining approve $8.7B Argentina copper project (BHP:NYSE)",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Seeking Alpha",
-      "publishedAt": "2026-12-03T12:27:37.000Z"
-    },
-    {
-      "id": "9ee64b54d011864f32b12f7fd16abd429725ad21e41e009fe67a5077ab9260b1",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BHP approves $4.3bn investment in Argentina copper-gold project targeting 2030 production",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Proactive financial news",
-      "publishedAt": "2026-12-03T07:54:00.000Z"
-    },
-    {
-      "id": "b175423eb9f7858076a2c77d82777402fdfa2a1ef25de4bb5ab1e255e90f0e8b",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BHP and Lundin Greenlight $8.7 Billion Argentine Copper Mine",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-03T07:50:00.000Z"
     },
     {
       "id": "8ca8541af2e2bd41509e873fae45a6c757b2d9cdd730a0f2ee95755729dc952a",
@@ -2997,16 +2957,6 @@
       "publishedAt": "2027-01-01T19:11:00.000Z"
     },
     {
-      "id": "78d0bc2ba7b7621a64494e74bd073b1c12ce30dfadd576dfcad184d7034d20d8",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Copper chugs higher on tight China supply, tech rebound",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "marketscreener.com",
-      "publishedAt": "2026-12-03T08:33:25.000Z"
-    },
-    {
       "id": "3fbcab93ea74c221c4fa911ad0c80c2de8b7806e8d0f2723680a10f5af19fd93",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -3277,16 +3227,6 @@
       "publishedAt": "2026-12-31T04:21:00.000Z"
     },
     {
-      "id": "bfe3b254922f191ec878107fcd2eaa480cceabb2ffe8bdacd5c4e704c98087d0",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Copper Price Alert: Copper Is on Track for Its Best Day in History as Trump Levies New Tariffs",
-      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
-      "codexStatus": "PENDING",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-31T19:47:19.000Z"
-    },
-    {
       "id": "87e84aa9307ddfedfa7166fd45426f041b5192af46bd8e04e8806233f6379c9c",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -3325,126 +3265,6 @@
       "codexStatus": "PENDING",
       "source": "The Media Line",
       "publishedAt": "2026-12-07T08:56:50.000Z"
-    },
-    {
-      "id": "c12dcd5e07d22fd86665036dd5de8b61b17647799cd0254db3da373e6e0bc931",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BHP, Lundin Greenlight $8.7 Billion First Phase of Argentina Copper-Gold Project",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-03T12:55:00.000Z"
-    },
-    {
-      "id": "7b6c74ce4e6f3d6b76191f28cdc183431d0ae35b4dc30e59a65a4b6b7f49ac74",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "LH, 서울 인접 구리 갈매역세권 125필지 공급…5년 무이자 분납 적용",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "베타뉴스",
-      "publishedAt": "2026-12-03T12:54:56.000Z"
-    },
-    {
-      "id": "0eb3c9755f29f9f67732a15defa73e509600e24b3d63a4353478f2ac25595ec6",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BHP’s $13b copper bet comes with a brutal warning for Australia",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "AFR",
-      "publishedAt": "2026-12-03T12:31:05.000Z"
-    },
-    {
-      "id": "852047aba58c9a74f0937079a3ed030ca64be0cdb8997460306a23641cc9cff3",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "AIC Mines’ Brumby copper-gold hits: resource and design notes for mine planners",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Geomechanics.io",
-      "publishedAt": "2026-12-03T12:16:52.000Z"
-    },
-    {
-      "id": "1f8bcdd571f0ac54bd60fb1b8d10836ef6a502669b14bab2d7c61b3558bcdc12",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Lundin, BHP greenlight costlier US$8.7-billion investment in Argentina copper project",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "The Globe and Mail",
-      "publishedAt": "2026-12-03T12:07:36.000Z"
-    },
-    {
-      "id": "e11fb193565e647da0b11419caf7ffc4718bc06004c8d56d1b7591ed87da35e4",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Copper rises as tech rebound, Asia stock outflows point to tight supply",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "TradingView",
-      "publishedAt": "2026-12-03T11:48:34.000Z"
-    },
-    {
-      "id": "0fa944e0f4baa27f860f596aafa20d363ab5f90afac4ae6e830a50d7c239dbbb",
-      "commodity": "ALUMINUM",
-      "importance": "MEDIUM",
-      "title": "Tekna Signs Long-Term Titanium and Aluminum Powder Supply Agreement with Safran",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "3D Printing Industry",
-      "publishedAt": "2026-12-03T10:14:28.000Z"
-    },
-    {
-      "id": "f33a59d1b25f7588d5790dc3df9bdb4dfefc47aa03008f6a8ec41c7a72f2e497",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BHP approves $8.7 billion Vicuña copper project",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "grafa.com",
-      "publishedAt": "2026-12-03T09:14:32.000Z"
-    },
-    {
-      "id": "09b30e8966c42181e34bbe95d6e8f8df6a8881b8e04723bddb1739c651d250c7",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "BHP Group Approves $4.3 Billion Investment in Argentina Copper-Gold Project",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "marketscreener.com",
-      "publishedAt": "2026-12-03T08:49:19.000Z"
-    },
-    {
-      "id": "b00e7e0d454d9a04ba9ba6088aee45f469236260ce27059b513961a87da2434d",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Great Southern Copper Raises £850,000 Via Placing & Subscription At 1.5 Pence Per Share",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "TradingView",
-      "publishedAt": "2026-12-03T08:32:32.000Z"
-    },
-    {
-      "id": "c463801be96afbe9362e20da3911cb5418cd51048c8fc71d19e335cd6fe1e3e4",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Great Southern Copper Targets £750,000 Fundraise to Expand Chilean Drilling Programmes",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Yahoo Finance UK",
-      "publishedAt": "2026-12-03T08:13:59.000Z"
-    },
-    {
-      "id": "aa176ddde2e2eeb7894a3ddc0f196f6ed1f38666b58739d6d6697790de434366",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "Aurubis' Hamburg copper smelter to shut for 50-day maintenance in mid-2027",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Mining Weekly",
-      "publishedAt": "2026-12-03T06:59:00.000Z"
     },
     {
       "id": "7aed99aa93bf73b6fd05a49a337d85e8ae2045db387cad6ece3df69821c47766",
@@ -4967,16 +4787,6 @@
       "publishedAt": "2027-01-02T01:06:35.000Z"
     },
     {
-      "id": "c023dbacc6ec03ce22fa2b7db7bd53bbdb6dc5b8e70288f935d0fcd002a9b62f",
-      "commodity": "COPPER",
-      "importance": "MEDIUM",
-      "title": "금과 구리 가격은 2027년 초에 상승할 것으로 예상됩니다.",
-      "reasonForCodexReview": "Rule direction is unclear",
-      "codexStatus": "PENDING",
-      "source": "Vietnam.vn",
-      "publishedAt": "2027-01-02T00:41:20.000Z"
-    },
-    {
       "id": "4786c20beeed78fbf28ad3a4331de0e53f36790003e242c537f395f2f8f66701",
       "commodity": "COPPER",
       "importance": "MEDIUM",
@@ -4985,6 +4795,86 @@
       "codexStatus": "PENDING",
       "source": "Coinpaper",
       "publishedAt": "2027-01-01T12:07:28.000Z"
+    },
+    {
+      "id": "f36c9c611128b3374ba0a6cab63982c25a7978ba1dec71032016ebd4e4078c90",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Gold, Copper and Critical Minerals: 14 Mining Companies to Watch in 2027 (Part 1)",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Share Talk",
+      "publishedAt": "2027-01-02T13:48:24.000Z"
+    },
+    {
+      "id": "53b54e60dab8f93ecf1ee5234e2de5be52721080194734fee0e2698b54c506f2",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "美구리 관세 15% 부과에 골드만삭스가 꼽은 최대 수혜주는",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "글로벌이코노믹",
+      "publishedAt": "2027-01-02T10:48:39.000Z"
+    },
+    {
+      "id": "24d1cb2bc9810367ac5147b577dc9360dc7b60b85278f3049e5becb47b47e8f7",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Mining shares rally as Trump’s copper tariffs send prices rising",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "London Evening Standard",
+      "publishedAt": "2027-01-02T10:48:32.000Z"
+    },
+    {
+      "id": "df06b8e4598dfe35c08458fbb1692c1bc5eff455e7f7341b1184afbf11608271",
+      "commodity": "ALUMINUM",
+      "importance": "MEDIUM",
+      "title": "ADC12 알루미늄 소폭 상승, 현물 부담 속 약보합 마감 [ADC12 가격 일일 리뷰]",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Shanghai Metals Market",
+      "publishedAt": "2027-01-02T09:16:15.000Z"
+    },
+    {
+      "id": "b01b28a756ad9845995f343c312a56d8e61646f4f6d064e0718e86d590614db7",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper Soars 8 Percent as Trump Unveils 15 Percent Import Tariff",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "MenaFN",
+      "publishedAt": "2027-01-02T09:11:04.000Z"
+    },
+    {
+      "id": "80931473311763e55f600f130abbae96d136cfdf8fed00c4ddb75257a74fada4",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "구리 관세가 하이크로프트 주식 투자자들에게 미칠 영향",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "Simply Wall St",
+      "publishedAt": "2027-01-02T09:08:58.000Z"
+    },
+    {
+      "id": "bfe3b254922f191ec878107fcd2eaa480cceabb2ffe8bdacd5c4e704c98087d0",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper Price Alert: Copper Is on Track for Its Best Day in History as Trump Levies New Tariffs",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-31T19:47:19.000Z"
+    },
+    {
+      "id": "c023dbacc6ec03ce22fa2b7db7bd53bbdb6dc5b8e70288f935d0fcd002a9b62f",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "금과 구리 가격은 2027년 초에 상승할 것으로 예상됩니다.",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Vietnam.vn",
+      "publishedAt": "2027-01-02T00:41:20.000Z"
     },
     {
       "id": "67b6a54eb13695920887ffa8bab47d9fd57d403beb60d236f1e377574275c94c",
@@ -5005,6 +4895,116 @@
       "codexStatus": "PENDING",
       "source": "토큰포스트",
       "publishedAt": "2027-01-01T21:56:21.000Z"
+    },
+    {
+      "id": "8a2250acb4bcbf1396857164cc73a5d8d011f0c4b4004d6bcfd1f001b081a9bb",
+      "commodity": "TIN",
+      "importance": "MEDIUM",
+      "title": "또 럼 서기장 겸 주석 \"2027년은 가속의 해… GDP 10% 이상 성장·생산성 8.6% 제고 추진\"",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "씬짜오베트남",
+      "publishedAt": "2027-01-02T01:07:51.000Z"
+    },
+    {
+      "id": "5f5002d3f37568c7d99f31ef10ecd0c0571ef97dc145150fcd4efa2f8d21bfdb",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "골드만삭스, 미국 구리 관세 수혜주로 프리포트맥모란 지목…목표주가 83달러",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "제민일보",
+      "publishedAt": "2027-01-02T00:03:34.000Z"
+    },
+    {
+      "id": "00cbd72abbe41c66cfecd81c164944e6988d1b3dde25b896dbfdd24e25dde44b",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Which ETFs Give You Hudbay After Copper Tariff News?",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "Yahoo Finance",
+      "publishedAt": "2027-01-01T21:07:17.000Z"
+    },
+    {
+      "id": "e7b9746c62ae17489e01cbe901b75d5cb879acd2ab63507b55443f277bc45dfd",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper tariff begins today; builders watch for rising material costs",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "KEYE",
+      "publishedAt": "2027-01-01T20:37:25.000Z"
+    },
+    {
+      "id": "8a41cfc1173ffdf39298dc0b17f4d0c0f97e276f9dfa8b15cbb2924671da0011",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "Investing.com",
+      "publishedAt": "2027-01-01T19:13:02.000Z"
+    },
+    {
+      "id": "cfe45c78951f667cff42a96392abb8d25fef3d74db1548c17be3699b3f66e4e1",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "The New U.S. Copper Tariff Starts Today. Why Silver Investors Are Watching",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "GoldSilver",
+      "publishedAt": "2027-01-01T16:34:52.000Z"
+    },
+    {
+      "id": "1f234785ce13c0f91ffa3f1e34cd0cef5877c82d31f814a5ef2940ed296c6112",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Trump ends the year with new tariffs on copper pushing up price by 10%",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "The Maltese Herald",
+      "publishedAt": "2027-01-01T16:08:07.000Z"
+    },
+    {
+      "id": "ea6e912f2b2a33b6c2e2f5b64da289bf160e680819ab671a40fcfe9d0900dbbc",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "트럼프, 구리 수입 관세 부과…글로벌 가격 상승",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "IDNFinancials",
+      "publishedAt": "2027-01-01T15:00:00.000Z"
+    },
+    {
+      "id": "590bf3a0c167dd79ad5736d3a909833f998ee0adf8610432c3c7a57544561239",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "Copper Price January 29 2027",
+      "reasonForCodexReview": "Rule direction is unclear",
+      "codexStatus": "PENDING",
+      "source": "Robinhood",
+      "publishedAt": "2026-12-31T18:57:51.000Z"
+    },
+    {
+      "id": "0a07db3ddee6f5fc88f6c8e83a7ad5da80f56b552175afa1b4ad3e4429429ac7",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "골드만삭스, 구리 관세 수혜 기대에 Freeport-McMoRan 매수 의견 유지",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "Investing.com 한국어",
+      "publishedAt": "2026-12-31T20:29:00.000Z"
+    },
+    {
+      "id": "33ca3271d957994a363b4188fa00fbc26317bb684a751c714aae09d0785489d7",
+      "commodity": "COPPER",
+      "importance": "MEDIUM",
+      "title": "트럼프, 정제구리 15% 관세…구리 선물 18% 폭등",
+      "reasonForCodexReview": "Rule direction is unclear; Material event taxonomy; High-impact event requires evidence review",
+      "codexStatus": "PENDING",
+      "source": "블록미디어",
+      "publishedAt": "2026-12-31T19:22:06.000Z"
     }
   ]
 }
